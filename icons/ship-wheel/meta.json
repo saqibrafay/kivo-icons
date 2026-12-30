@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ship-wheel",
+  "component": "ShipWheel",
+  "category": "Games and sports",
+  "aliases": [
+    "helm",
+    "steer boat",
+    "captain"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ship-wheel-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

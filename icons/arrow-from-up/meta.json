@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "arrow-from-up",
+  "component": "ArrowFromUp",
+  "category": "Arrows",
+  "aliases": [
+    "up from line",
+    "send",
+    "push"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "arrow-from-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

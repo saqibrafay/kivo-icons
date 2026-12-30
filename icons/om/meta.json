@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "om",
+  "component": "Om",
+  "category": "Faith and worship",
+  "aliases": [
+    "aum",
+    "hinduism",
+    "mantra",
+    "sacred syllable"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "om-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

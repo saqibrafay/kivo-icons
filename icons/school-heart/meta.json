@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "school-heart",
+  "component": "SchoolHeart",
+  "category": "Buildings",
+  "aliases": [
+    "school favourite",
+    "liked",
+    "love",
+    "education"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "school-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

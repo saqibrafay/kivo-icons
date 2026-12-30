@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "distribute-bottom",
+  "component": "DistributeBottom",
+  "category": "Editing",
+  "aliases": [
+    "space bottom edges",
+    "spread",
+    "arrange"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "distribute-bottom-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

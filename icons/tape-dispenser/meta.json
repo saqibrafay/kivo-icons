@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "tape-dispenser",
+  "component": "TapeDispenser",
+  "category": "Tools",
+  "aliases": [
+    "sticky tape",
+    "office",
+    "wrap gift"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "tape-dispenser-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

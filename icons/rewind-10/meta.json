@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "rewind-10",
+  "component": "Rewind10",
+  "category": "Media",
+  "aliases": [
+    "ten seconds back",
+    "replay",
+    "skip",
+    "go backward 10 seconds"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "rewind-10-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

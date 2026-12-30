@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "pulse-circle",
+  "component": "PulseCircle",
+  "category": "Business",
+  "aliases": [
+    "round activity",
+    "health",
+    "heartbeat",
+    "pulse round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "pulse-circle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

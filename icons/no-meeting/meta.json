@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "no-meeting",
+  "component": "NoMeeting",
+  "category": "Business",
+  "aliases": [
+    "cancelled meeting",
+    "free time",
+    "do not schedule"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "no-meeting-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

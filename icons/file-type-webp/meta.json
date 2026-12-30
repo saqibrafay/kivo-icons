@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "file-type-webp",
+  "component": "FileTypeWebp",
+  "category": "Files and folders",
+  "aliases": [
+    "webp file",
+    "web image",
+    "webp format",
+    "extension"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "file-type-webp-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

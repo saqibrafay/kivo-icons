@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "book-headphones",
+  "component": "BookHeadphones",
+  "category": "Education",
+  "aliases": [
+    "book audio",
+    "listen",
+    "music",
+    "headphones book"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "book-headphones-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

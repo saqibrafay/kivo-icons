@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "contract",
+  "component": "Contract",
+  "category": "Legal",
+  "aliases": [
+    "agreement",
+    "sign",
+    "legal",
+    "legal document",
+    "terms"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "contract-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

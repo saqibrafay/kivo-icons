@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dj-mixer",
+  "component": "DjMixer",
+  "category": "Media",
+  "aliases": [
+    "mixing console",
+    "sound desk",
+    "audio mixer",
+    "sound board",
+    "fader",
+    "party"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dj-mixer-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

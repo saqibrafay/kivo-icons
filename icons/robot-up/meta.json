@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "robot-up",
+  "component": "RobotUp",
+  "category": "People and users",
+  "aliases": [
+    "robot upload",
+    "increase",
+    "send",
+    "bot"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "robot-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wifi-edit",
+  "component": "WifiEdit",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "wifi change",
+    "write",
+    "rename",
+    "wireless"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wifi-edit-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

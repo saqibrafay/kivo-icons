@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "heart-up",
+  "component": "HeartUp",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "heart upload",
+    "increase",
+    "send",
+    "like"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "heart-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

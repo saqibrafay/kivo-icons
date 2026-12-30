@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "receipt-text",
+  "component": "ReceiptText",
+  "category": "Money and payments",
+  "aliases": [
+    "content",
+    "details",
+    "text receipt"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "receipt-text-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

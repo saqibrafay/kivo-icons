@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "calendar-cross-medical",
+  "component": "CalendarCrossMedical",
+  "category": "Date and time",
+  "aliases": [
+    "calendar health",
+    "hospital",
+    "aid",
+    "cross medical calendar"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "calendar-cross-medical-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

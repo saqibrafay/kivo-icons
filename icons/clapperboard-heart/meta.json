@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "clapperboard-heart",
+  "component": "ClapperboardHeart",
+  "category": "Media",
+  "aliases": [
+    "clapperboard favourite",
+    "liked",
+    "love",
+    "movie"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "clapperboard-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

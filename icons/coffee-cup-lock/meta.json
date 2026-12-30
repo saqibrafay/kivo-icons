@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "coffee-cup-lock",
+  "component": "CoffeeCupLock",
+  "category": "Food and drink",
+  "aliases": [
+    "coffee cup private",
+    "secure",
+    "locked",
+    "coffee"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "coffee-cup-lock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

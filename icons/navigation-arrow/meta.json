@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "navigation-arrow",
+  "component": "NavigationArrow",
+  "category": "Maps",
+  "aliases": [
+    "direction",
+    "gps arrow",
+    "heading",
+    "navigator",
+    "mobile navigator"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "navigation-arrow-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

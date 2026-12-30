@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "memory-card-minus",
+  "component": "MemoryCardMinus",
+  "category": "Devices",
+  "aliases": [
+    "memory card remove",
+    "subtract",
+    "less",
+    "sd card"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "memory-card-minus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

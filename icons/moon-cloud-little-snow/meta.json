@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "moon-cloud-little-snow",
+  "component": "MoonCloudLittleSnow",
+  "category": "Weather",
+  "aliases": [
+    "light snow at night",
+    "flurry",
+    "night forecast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "moon-cloud-little-snow-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

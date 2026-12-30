@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "face-silenced",
+  "component": "FaceSilenced",
+  "category": "Emojis",
+  "aliases": [
+    "silenced emoji",
+    "emotion",
+    "mood",
+    "reaction",
+    "silence",
+    "quiet"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "face-silenced-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

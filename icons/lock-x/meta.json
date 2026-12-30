@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "lock-x",
+  "component": "LockX",
+  "category": "Security",
+  "aliases": [
+    "lock cancel",
+    "delete",
+    "failed",
+    "secure",
+    "circle lock remove",
+    "square lock remove"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "lock-x-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

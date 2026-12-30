@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "motorcycle-edit",
+  "component": "MotorcycleEdit",
+  "category": "Transport and logistics",
+  "aliases": [
+    "motorcycle change",
+    "write",
+    "rename",
+    "motorbike"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "motorcycle-edit-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

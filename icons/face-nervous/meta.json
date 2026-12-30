@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "face-nervous",
+  "component": "FaceNervous",
+  "category": "Emojis",
+  "aliases": [
+    "nervous emoji",
+    "emotion",
+    "mood",
+    "reaction"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "face-nervous-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "arrow-dash-right",
+  "component": "ArrowDashRight",
+  "category": "Arrows",
+  "aliases": [
+    "right dashed",
+    "pending move",
+    "direction"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "arrow-dash-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

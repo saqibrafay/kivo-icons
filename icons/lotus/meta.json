@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "lotus",
+  "component": "Lotus",
+  "category": "Faith and worship",
+  "aliases": [
+    "padma",
+    "purity",
+    "hinduism",
+    "buddhism",
+    "flower"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "lotus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

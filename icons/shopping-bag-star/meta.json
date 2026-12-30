@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shopping-bag-star",
+  "component": "ShoppingBagStar",
+  "category": "Shopping",
+  "aliases": [
+    "shopping bag favourite",
+    "featured",
+    "rated",
+    "bag"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shopping-bag-star-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

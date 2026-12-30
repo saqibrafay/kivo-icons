@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "laptop-globe",
+  "component": "LaptopGlobe",
+  "category": "Devices",
+  "aliases": [
+    "laptop web",
+    "internet",
+    "world",
+    "globe laptop"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "laptop-globe-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

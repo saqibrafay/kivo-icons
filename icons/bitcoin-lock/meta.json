@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bitcoin-lock",
+  "component": "BitcoinLock",
+  "category": "Crypto",
+  "aliases": [
+    "bitcoin private",
+    "secure",
+    "locked",
+    "btc"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bitcoin-lock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

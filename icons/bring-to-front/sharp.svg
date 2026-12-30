@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="shape-1">
+    <path d="M7.5 7.5H16.5V16.5H7.5Z"/>
+  </g>
+  <g id="shape-2">
+    <path d="M4.75 12V5.5A.75 .75 0 0 1 5.5 4.75H12M12 19.25H18.5A.75 .75 0 0 0 19.25 18.5V12"/>
+  </g>
+</svg>

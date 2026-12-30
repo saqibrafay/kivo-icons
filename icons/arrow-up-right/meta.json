@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "arrow-up-right",
+  "component": "ArrowUpRight",
+  "category": "Arrows",
+  "aliases": [
+    "up right arrow",
+    "direction",
+    "move"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "arrow-up-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "credit-card-percent",
+  "component": "CreditCardPercent",
+  "category": "Money and payments",
+  "aliases": [
+    "credit card discount",
+    "rate",
+    "sale",
+    "debit card"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "credit-card-percent-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

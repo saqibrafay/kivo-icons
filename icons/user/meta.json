@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "user",
+  "component": "User",
+  "category": "People and users",
+  "aliases": [
+    "person",
+    "profile",
+    "account",
+    "avatar"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "user-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

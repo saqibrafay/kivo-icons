@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="shape-1">
+    <path d="M12 3.75V20.25M3.75 12H20.25"/>
+  </g>
+  <g id="shape-2">
+    <path fill="currentColor" stroke="none" d="M5.15 4.25a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-3">
+    <path fill="currentColor" stroke="none" d="M8.9 4.25a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-4">
+    <path fill="currentColor" stroke="none" d="M16.9 4.25a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-5">
+    <path fill="currentColor" stroke="none" d="M20.65 4.25a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-6">
+    <path fill="currentColor" stroke="none" d="M5.15 19.75a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-7">
+    <path fill="currentColor" stroke="none" d="M8.9 19.75a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-8">
+    <path fill="currentColor" stroke="none" d="M16.9 19.75a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-9">
+    <path fill="currentColor" stroke="none" d="M20.65 19.75a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-10">
+    <path fill="currentColor" stroke="none" d="M5.15 8a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-11">
+    <path fill="currentColor" stroke="none" d="M5.15 16a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-12">
+    <path fill="currentColor" stroke="none" d="M20.65 8a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-13">
+    <path fill="currentColor" stroke="none" d="M20.65 16a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+</svg>

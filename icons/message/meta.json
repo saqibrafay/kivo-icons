@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "message",
+  "component": "Message",
+  "category": "Communication",
+  "aliases": [
+    "chat",
+    "comment",
+    "conversation",
+    "sms"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "message-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

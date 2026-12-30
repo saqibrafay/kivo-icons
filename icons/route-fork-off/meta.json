@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "route-fork-off",
+  "component": "RouteForkOff",
+  "category": "Arrows",
+  "aliases": [
+    "route fork disabled",
+    "hidden",
+    "none",
+    "junction"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "route-fork-off-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

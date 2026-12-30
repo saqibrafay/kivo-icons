@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" data-page="home">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kivo Icons: icons in motion</title>
+    <meta name="description" content="Original, MIT-licensed icons with moving parts, for React, Expo, Android and any language that reads SVG or PNG." />
+    <meta name="theme-color" content="#faf7f1" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./app-icon.png" />
+    <script>
+      // Links to an icon or a search used to live on this page.
+      if (/[?&](icon|q|style|category|motion|saved)=/.test(location.search)) location.replace('icons' + location.search)
+      try { let t = localStorage.getItem('kivo-theme'); if (!['merlot', 'fig'].includes(t)) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'fig' : 'merlot'; document.documentElement.dataset.theme = t } catch { document.documentElement.dataset.theme = 'merlot' }
+    </script>
+  </head>
+  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>

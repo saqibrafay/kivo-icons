@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ship-clock",
+  "component": "ShipClock",
+  "category": "Transport and logistics",
+  "aliases": [
+    "ship pending",
+    "scheduled",
+    "history",
+    "cruise"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ship-clock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

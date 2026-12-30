@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ai-gesture",
+  "component": "AiGesture",
+  "category": "Hands and gestures",
+  "aliases": [
+    "gesture ai",
+    "smart",
+    "generate",
+    "hello"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ai-gesture-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

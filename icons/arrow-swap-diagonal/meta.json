@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "arrow-swap-diagonal",
+  "component": "ArrowSwapDiagonal",
+  "category": "Arrows",
+  "aliases": [
+    "transfer",
+    "exchange",
+    "data"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "arrow-swap-diagonal-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

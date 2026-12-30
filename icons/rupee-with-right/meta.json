@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "rupee-with-right",
+  "component": "RupeeWithRight",
+  "category": "Money and payments",
+  "aliases": [
+    "rupee next",
+    "forward",
+    "move",
+    "inr"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "rupee-with-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

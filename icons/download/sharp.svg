@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="arrow">
+    <path d="M12 4V14M7.25 10.25 12 15 16.75 10.25"/>
+  </g>
+  <g id="tray">
+    <path d="M4 16V20.25H20V16"/>
+  </g>
+</svg>

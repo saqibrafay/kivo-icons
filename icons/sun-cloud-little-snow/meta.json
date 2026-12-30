@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sun-cloud-little-snow",
+  "component": "SunCloudLittleSnow",
+  "category": "Weather",
+  "aliases": [
+    "light snow by day",
+    "flurry",
+    "sunny spells"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sun-cloud-little-snow-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

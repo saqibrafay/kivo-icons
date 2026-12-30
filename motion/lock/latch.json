@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "lock",
+  "id": "latch",
+  "name": "Latch",
+  "description": "The shackle lifts out of the body and clicks back in.",
+  "duration": 600,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shackle",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": -1.75
+        },
+        {
+          "at": 0.6,
+          "value": -1.75
+        },
+        {
+          "at": 0.82,
+          "value": 0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "rounded": {
+      "shackle": {
+        "paths": [
+          "M7.75 15V7.5A4.25 4.25 0 0 1 16.25 7.5V15"
+        ],
+        "clip": "M0 0H24V10.25H0Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "number-zero-circle",
+  "component": "NumberZeroCircle",
+  "category": "Letters and numbers",
+  "aliases": [
+    "0",
+    "zero",
+    "digit",
+    "round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "number-zero-circle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wifi-medium",
+  "component": "WifiMedium",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "fair wifi",
+    "two bars",
+    "okay signal"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wifi-medium-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

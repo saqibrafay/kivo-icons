@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "zodiac-virgo",
+  "component": "ZodiacVirgo",
+  "category": "Shapes and symbols",
+  "aliases": [
+    "maiden",
+    "star sign",
+    "august september"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "zodiac-virgo-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

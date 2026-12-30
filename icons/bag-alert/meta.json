@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bag-alert",
+  "component": "BagAlert",
+  "category": "Shopping",
+  "aliases": [
+    "shopping bag warning",
+    "problem",
+    "important",
+    "alert shopping bag"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bag-alert-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

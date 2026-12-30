@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "calculator",
+  "component": "Calculator",
+  "category": "Mathematics",
+  "aliases": [
+    "math",
+    "accounts",
+    "compute",
+    "calculate",
+    "sums"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "calculator-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

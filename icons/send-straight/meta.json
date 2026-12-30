@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "send-straight",
+  "component": "SendStraight",
+  "category": "Communication",
+  "aliases": [
+    "submit message",
+    "paper plane",
+    "forward now"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "send-straight-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

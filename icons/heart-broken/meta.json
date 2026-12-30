@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "heart-broken",
+  "component": "HeartBroken",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "breakup",
+    "sad love",
+    "split",
+    "heart crack",
+    "heartbreak"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "heart-broken-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

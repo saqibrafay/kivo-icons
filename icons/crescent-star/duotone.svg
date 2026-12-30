@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="crescent">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M13.6 4.05A8.25 8.25 0 1 0 19.3 14.9 6.9 6.9 0 0 1 13.6 4.05Z"/>
+    <path d="M13.6 4.05A8.25 8.25 0 1 0 19.3 14.9 6.9 6.9 0 0 1 13.6 4.05Z"/>
+  </g>
+  <g id="star">
+    <path fill="currentColor" stroke="none" d="M17.38 5.02Q17.5 4.75 17.62 5.02L18.2 6.35Q18.32 6.62 18.62 6.65L20.05 6.79Q20.35 6.82 20.13 7.02L19.05 7.98Q18.83 8.18 18.89 8.47L19.2 9.89Q19.26 10.18 19 10.03L17.76 9.3Q17.5 9.15 17.24 9.3L16 10.03Q15.74 10.18 15.8 9.89L16.11 8.47Q16.17 8.18 15.95 7.98L14.87 7.02Q14.65 6.82 14.95 6.79L16.38 6.65Q16.68 6.62 16.8 6.35Z"/>
+  </g>
+</svg>

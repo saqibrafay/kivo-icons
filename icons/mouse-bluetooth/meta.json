@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "mouse-bluetooth",
+  "component": "MouseBluetooth",
+  "category": "Mouse and cursor",
+  "aliases": [
+    "mouse wireless",
+    "pair",
+    "connect",
+    "computer mouse"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "mouse-bluetooth-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

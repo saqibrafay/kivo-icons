@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "caduceus-staff",
+  "component": "CaduceusStaff",
+  "category": "Medical",
+  "aliases": [
+    "medicine symbol",
+    "pharmacy",
+    "healing"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "caduceus-staff-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

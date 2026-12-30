@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "newspaper-minus",
+  "component": "NewspaperMinus",
+  "category": "Files and folders",
+  "aliases": [
+    "newspaper remove",
+    "subtract",
+    "less",
+    "news"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "newspaper-minus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

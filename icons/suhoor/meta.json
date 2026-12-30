@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "suhoor",
+  "component": "Suhoor",
+  "category": "Faith and worship",
+  "aliases": [
+    "sehri",
+    "pre dawn meal",
+    "ramadan",
+    "sunrise"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "suhoor-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

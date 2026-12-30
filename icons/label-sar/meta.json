@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "label-sar",
+  "component": "LabelSar",
+  "category": "Money and payments",
+  "aliases": [
+    "sar",
+    "saudi riyal",
+    "text label",
+    "badge",
+    "riyal",
+    "riyal rectangle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "label-sar-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

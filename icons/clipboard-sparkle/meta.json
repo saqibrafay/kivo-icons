@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "clipboard-sparkle",
+  "component": "ClipboardSparkle",
+  "category": "Notes and tasks",
+  "aliases": [
+    "clipboard ai",
+    "smart",
+    "magic",
+    "sparkle clipboard"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "clipboard-sparkle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

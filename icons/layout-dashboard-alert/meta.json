@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "layout-dashboard-alert",
+  "component": "LayoutDashboardAlert",
+  "category": "Dashboard",
+  "aliases": [
+    "layout dashboard warning",
+    "problem",
+    "important",
+    "widgets"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "layout-dashboard-alert-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

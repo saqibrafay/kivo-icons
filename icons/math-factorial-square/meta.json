@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "math-factorial-square",
+  "component": "MathFactorialSquare",
+  "category": "Mathematics",
+  "aliases": [
+    "box exclamation",
+    "permutation",
+    "maths",
+    "factorial box"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "math-factorial-square-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

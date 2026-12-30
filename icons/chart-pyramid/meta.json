@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "chart-pyramid",
+  "component": "ChartPyramid",
+  "category": "Business",
+  "aliases": [
+    "levels",
+    "needs",
+    "priority",
+    "pyramid structure"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "chart-pyramid-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

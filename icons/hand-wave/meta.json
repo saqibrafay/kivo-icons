@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "hand-wave",
+  "component": "HandWave",
+  "category": "Hands and gestures",
+  "aliases": [
+    "hello",
+    "bye",
+    "greeting",
+    "palm",
+    "waving hand"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "hand-wave-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

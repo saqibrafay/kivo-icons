@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="basket">
+    <path d="M5.75 7H20.75L18.75 15.75H7.5Z"/>
+    <path d="M3.25 3.75H5L5.75 7"/>
+  </g>
+  <g id="wheels">
+    <path fill="currentColor" stroke="none" d="M8.1 17.85h2.8v2.8h-2.8ZM15.6 17.85h2.8v2.8h-2.8Z"/>
+  </g>
+</svg>

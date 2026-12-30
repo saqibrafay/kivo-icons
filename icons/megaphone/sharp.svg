@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="horn">
+    <path d="M3.75 9L9.5 9L17.25 4.75L17.25 18.25L9.5 14L3.75 14Z"/>
+  </g>
+  <g id="handle">
+    <path d="M6.5 14V19.25H10.25V14.75"/>
+  </g>
+  <g id="sound">
+    <path d="M20.25 9.75V13.25"/>
+  </g>
+</svg>

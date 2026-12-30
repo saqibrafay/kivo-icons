@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "eclipse",
+  "component": "Eclipse",
+  "category": "Space",
+  "aliases": [
+    "solar eclipse",
+    "lunar",
+    "astronomy",
+    "moon eclipse"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "eclipse-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

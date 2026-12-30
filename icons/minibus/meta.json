@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "minibus",
+  "component": "Minibus",
+  "category": "Transport and logistics",
+  "aliases": [
+    "van",
+    "shuttle",
+    "tempo traveller"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "minibus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

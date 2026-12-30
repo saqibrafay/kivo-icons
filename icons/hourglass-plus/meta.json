@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "hourglass-plus",
+  "component": "HourglassPlus",
+  "category": "Date and time",
+  "aliases": [
+    "hourglass add",
+    "new",
+    "create",
+    "wait"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "hourglass-plus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

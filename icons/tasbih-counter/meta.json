@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "tasbih-counter",
+  "component": "TasbihCounter",
+  "category": "Faith and worship",
+  "aliases": [
+    "digital tasbih",
+    "dhikr",
+    "japa counter",
+    "tally"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "tasbih-counter-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

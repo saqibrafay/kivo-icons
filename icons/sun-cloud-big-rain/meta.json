@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sun-cloud-big-rain",
+  "component": "SunCloudBigRain",
+  "category": "Weather",
+  "aliases": [
+    "heavy rain by day",
+    "downpour",
+    "sunny spells"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sun-cloud-big-rain-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

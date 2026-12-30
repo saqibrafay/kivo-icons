@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wallet-question",
+  "component": "WalletQuestion",
+  "category": "Money and payments",
+  "aliases": [
+    "wallet help",
+    "unknown",
+    "support",
+    "payment",
+    "wallet not found"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wallet-question-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

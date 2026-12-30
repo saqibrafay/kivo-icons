@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "board-sparkle",
+  "component": "BoardSparkle",
+  "category": "Presentation",
+  "aliases": [
+    "board ai",
+    "smart",
+    "magic",
+    "sparkle board"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "board-sparkle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

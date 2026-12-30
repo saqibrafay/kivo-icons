@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "wallet",
+  "id": "card-slide",
+  "name": "Card slide",
+  "description": "The card drops into the pocket, rises out and settles.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "card",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.28,
+          "value": 5
+        },
+        {
+          "at": 0.64,
+          "value": -2.25
+        },
+        {
+          "at": 0.74,
+          "value": -2.25
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "rounded": {
+      "card": {
+        "paths": [
+          "M6 16V6.25a2 2 0 0 1 2-2H16a2 2 0 0 1 2 2V16"
+        ],
+        "clip": "M0 0H24V9.25H0Z"
+      }
+    }
+  }
+}

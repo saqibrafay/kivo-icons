@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "call",
+  "id": "buzz",
+  "name": "Buzz",
+  "description": "The handset shakes while the signal stays still.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "handset",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.12,
+          "value": -7
+        },
+        {
+          "at": 0.28,
+          "value": 7
+        },
+        {
+          "at": 0.44,
+          "value": -6
+        },
+        {
+          "at": 0.6,
+          "value": 5
+        },
+        {
+          "at": 0.78,
+          "value": -2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

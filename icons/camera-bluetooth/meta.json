@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "camera-bluetooth",
+  "component": "CameraBluetooth",
+  "category": "Image and camera",
+  "aliases": [
+    "camera wireless",
+    "pair",
+    "connect",
+    "photo"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "camera-bluetooth-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

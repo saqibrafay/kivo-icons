@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dashed-circle-minus",
+  "component": "DashedCircleMinus",
+  "category": "Add and remove",
+  "aliases": [
+    "dashed circle remove",
+    "subtract",
+    "minus dashed circle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dashed-circle-minus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

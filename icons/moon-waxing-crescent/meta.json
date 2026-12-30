@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "moon-waxing-crescent",
+  "component": "MoonWaxingCrescent",
+  "category": "Space",
+  "aliases": [
+    "waxing crescent",
+    "moon phase",
+    "lunar"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "moon-waxing-crescent-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

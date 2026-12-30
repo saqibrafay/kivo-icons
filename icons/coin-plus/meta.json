@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "coin-plus",
+  "component": "CoinPlus",
+  "category": "Money and payments",
+  "aliases": [
+    "coin add",
+    "new",
+    "create",
+    "money",
+    "add money circle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "coin-plus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

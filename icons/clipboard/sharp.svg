@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="board">
+    <path d="M8 5H5V20.5H19V5H16"/>
+  </g>
+  <g id="clip">
+    <path d="M8.75 3.25H15.25V7H8.75Z"/>
+  </g>
+  <g id="lines">
+    <path d="M9 12H15M9 16H12.5"/>
+  </g>
+</svg>

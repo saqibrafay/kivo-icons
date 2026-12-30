@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "cloud-mid-snow",
+  "component": "CloudMidSnow",
+  "category": "Weather",
+  "aliases": [
+    "snow",
+    "snowfall",
+    "forecast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "cloud-mid-snow-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

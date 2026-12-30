@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "router-heart",
+  "component": "RouterHeart",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "router favourite",
+    "liked",
+    "love",
+    "wifi router"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "router-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

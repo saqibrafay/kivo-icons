@@ -1,0 +1,102 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "message",
+  "id": "typing",
+  "name": "Typing",
+  "description": "Three dots hop one after another, like someone writing back.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "dot-1",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.2,
+          "value": -1.75
+        },
+        {
+          "at": 0.4,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "dot-2",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.12,
+          "value": 0
+        },
+        {
+          "at": 0.32,
+          "value": -1.75
+        },
+        {
+          "at": 0.52,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "dot-3",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.24,
+          "value": 0
+        },
+        {
+          "at": 0.44,
+          "value": -1.75
+        },
+        {
+          "at": 0.64,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

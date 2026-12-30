@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="cap">
+    <path d="M12 4.75L16.25 8.75L7.75 8.75Z"/>
+    <path d="M12 4.75V3"/>
+  </g>
+  <g id="glass">
+    <path d="M7.75 8.75L16.25 8.75L17.75 13L15.25 17.5L8.75 17.5L6.25 13Z"/>
+    <path d="M9 8.75H15"/>
+  </g>
+  <g id="flame">
+    <path fill="currentColor" stroke="none" d="M12 10.75 13.5 13.15 12 15.5 10.5 13.15Z"/>
+  </g>
+  <g id="base">
+    <path d="M9 17.5L15 17.5L16.25 20.75L7.75 20.75Z"/>
+    <path d="M9.75 17.5H14.25"/>
+  </g>
+</svg>

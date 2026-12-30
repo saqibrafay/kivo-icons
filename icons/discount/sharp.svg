@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="badge">
+    <path d="M12 2.75L14.77 5.3L18.54 5.46L18.7 9.23L21.25 12L18.7 14.77L18.54 18.54L14.77 18.7L12 21.25L9.23 18.7L5.46 18.54L5.3 14.77L2.75 12L5.3 9.23L5.46 5.46L9.23 5.3Z"/>
+  </g>
+  <g id="percent">
+    <path d="M15 9 9 15"/>
+    <path fill="currentColor" stroke="none" d="M8.05 8.05h2.4v2.4h-2.4ZM13.55 13.55h2.4v2.4h-2.4Z"/>
+  </g>
+</svg>

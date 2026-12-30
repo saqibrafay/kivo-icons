@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path d="M6.72 14.98Q6.5 14 7.5 14L16.5 14Q17.5 14 17.28 14.98L16.22 19.77Q16 20.75 15 20.75L9 20.75Q8 20.75 7.78 19.77Z"/>
+  </g>
+  <g id="shape-2">
+    <path d="M12 14V8.5"/>
+  </g>
+  <g id="shape-3">
+    <path d="M12 9C12 5.5 9.5 3.5 5.5 3.5 5.5 7.5 8 9.5 12 9Z"/>
+  </g>
+  <g id="shape-4">
+    <path d="M12 11C12 8 14.5 6.5 18.5 6.5 18.5 10 16 11.75 12 11Z"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "map-pin",
+  "component": "MapPin",
+  "category": "Maps",
+  "aliases": [
+    "location",
+    "place",
+    "address",
+    "marker"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "map-pin-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

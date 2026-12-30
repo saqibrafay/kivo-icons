@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sms-hash",
+  "component": "SmsHash",
+  "category": "Communication",
+  "aliases": [
+    "phone message number",
+    "tag",
+    "channel",
+    "hash phone message",
+    "sms code",
+    "one time code"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sms-hash-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

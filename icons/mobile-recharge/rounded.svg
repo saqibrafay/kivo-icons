@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="phone">
+    <path d="M8.5 3H15.5a2.5 2.5 0 0 1 2.5 2.5V18.5a2.5 2.5 0 0 1 -2.5 2.5H8.5a2.5 2.5 0 0 1 -2.5 -2.5V5.5a2.5 2.5 0 0 1 2.5 -2.5Z"/>
+  </g>
+  <g id="bolt">
+    <path fill="currentColor" stroke="none" d="M12.84 6.64Q12.9 6.25 12.67 6.58L9.48 11.17Q9.25 11.5 9.65 11.5L11.2 11.5Q11.6 11.5 11.54 11.9L11.06 15.1Q11 15.5 11.23 15.17L14.52 10.33Q14.75 10 14.35 10L12.7 10Q12.3 10 12.36 9.61Z"/>
+  </g>
+  <g id="button">
+    <path d="M10.75 18H13.25"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "face-joyful",
+  "component": "FaceJoyful",
+  "category": "Emojis",
+  "aliases": [
+    "joyful emoji",
+    "emotion",
+    "mood",
+    "reaction"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "face-joyful-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "truck-with-left",
+  "component": "TruckWithLeft",
+  "category": "Transport and logistics",
+  "aliases": [
+    "truck back",
+    "previous",
+    "left",
+    "lorry"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "truck-with-left-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

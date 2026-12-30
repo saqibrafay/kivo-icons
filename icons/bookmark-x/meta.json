@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bookmark-x",
+  "component": "BookmarkX",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "bookmark cancel",
+    "delete",
+    "failed",
+    "save"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bookmark-x-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

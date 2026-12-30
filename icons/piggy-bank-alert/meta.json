@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "piggy-bank-alert",
+  "component": "PiggyBankAlert",
+  "category": "Money and payments",
+  "aliases": [
+    "piggy bank warning",
+    "problem",
+    "important",
+    "savings"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "piggy-bank-alert-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

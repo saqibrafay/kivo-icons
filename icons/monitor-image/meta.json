@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "monitor-image",
+  "component": "MonitorImage",
+  "category": "Devices",
+  "aliases": [
+    "monitor picture",
+    "photo",
+    "gallery",
+    "image monitor"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "monitor-image-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

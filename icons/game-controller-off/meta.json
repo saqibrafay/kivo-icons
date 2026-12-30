@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "game-controller-off",
+  "component": "GameControllerOff",
+  "category": "Games and sports",
+  "aliases": [
+    "game controller disabled",
+    "hidden",
+    "none",
+    "gaming"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "game-controller-off-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

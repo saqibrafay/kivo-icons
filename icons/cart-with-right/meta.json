@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "cart-with-right",
+  "component": "CartWithRight",
+  "category": "Shopping",
+  "aliases": [
+    "cart next",
+    "forward",
+    "move",
+    "shopping",
+    "shopping cart check out"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "cart-with-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

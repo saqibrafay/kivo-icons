@@ -1,0 +1,15 @@
+node_modules/
+dist/
+export/
+review/
+apps/web/public/downloads/
+apps/web/src/generated/
+packages/*/src/generated/
+examples/python/report.png
+examples/rust/target/
+apps/web/public/art/
+.expo/
+.env*
+# Notes on other icon libraries, kept on this computer only
+Hugeicons-*.md
+Kivo-Fintech-GCC-Icons.md

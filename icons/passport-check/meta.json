@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "passport-check",
+  "component": "PassportCheck",
+  "category": "Transport and logistics",
+  "aliases": [
+    "passport done",
+    "approved",
+    "verified",
+    "travel document",
+    "passport valid"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "passport-check-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "heart",
+  "id": "beat",
+  "name": "Beat",
+  "description": "Two pulses from the centre, the second one softer.",
+  "duration": 600,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "heart",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.2,
+          "value": 1.14
+        },
+        {
+          "at": 0.4,
+          "value": 1
+        },
+        {
+          "at": 0.6,
+          "value": 1.08
+        },
+        {
+          "at": 0.85,
+          "value": 1
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

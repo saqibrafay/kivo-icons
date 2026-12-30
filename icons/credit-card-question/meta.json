@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "credit-card-question",
+  "component": "CreditCardQuestion",
+  "category": "Money and payments",
+  "aliases": [
+    "credit card help",
+    "unknown",
+    "support",
+    "debit card",
+    "credit card not found"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "credit-card-question-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

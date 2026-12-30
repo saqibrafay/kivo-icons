@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M12 6.75A7 7 0 1 1 11.9 6.75Z"/>
+    <path d="M12 6.75A7 7 0 1 1 11.9 6.75Z"/>
+  </g>
+  <g id="shape-2">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M9.75 7Q9.5 7 9.45 6.75L8.8 3.25Q8.75 3 8.97 3.12L11.78 4.63Q12 4.75 12.22 4.63L15.03 3.12Q15.25 3 15.2 3.25L14.55 6.75Q14.5 7 14.25 7Z"/>
+    <path d="M9.75 7Q9.5 7 9.45 6.75L8.8 3.25Q8.75 3 8.97 3.12L11.78 4.63Q12 4.75 12.22 4.63L15.03 3.12Q15.25 3 15.2 3.25L14.55 6.75Q14.5 7 14.25 7Z"/>
+  </g>
+  <g id="shape-3">
+    <path fill="currentColor" stroke="none" d="M10.9 12.5a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-4">
+    <path fill="currentColor" stroke="none" d="M14.9 12.5a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+  <g id="shape-5">
+    <path fill="currentColor" stroke="none" d="M12.9 16a0.9 0.9 0 1 1 -1.8 0 0.9 0.9 0 0 1 1.8 0Z"/>
+  </g>
+</svg>

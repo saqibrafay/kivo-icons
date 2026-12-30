@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ai-chemistry",
+  "component": "AiChemistry",
+  "category": "Science",
+  "aliases": [
+    "chemistry ai",
+    "smart",
+    "generate",
+    "chemistry"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ai-chemistry-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

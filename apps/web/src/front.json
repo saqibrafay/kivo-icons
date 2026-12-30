@@ -1,0 +1,11 @@
+{
+  "shelves": [
+    { "title": "On the move", "category": "Transport and logistics", "text": "The ride across town, the flight home and everything you pack for it.", "size": 88, "ids": ["auto-rickshaw", "airplane", "bicycle", "hot-air-balloon", "sailboat", "steam-train", "scooter", "tent", "lighthouse", "backpack", "suitcase", "map"] },
+    { "title": "Faith and worship", "category": "Faith and worship", "text": "Places, objects and practices from many of the world's religions.", "size": 40, "ids": ["church", "mosque", "hindu-temple", "gurdwara", "pagoda", "torii", "lotus-temple", "fire-temple", "diya", "rosary", "prayer-beads", "prayer-wheel"] },
+    { "title": "Money and payments", "category": "Money and payments", "text": "Transfers, market orders, refunds and the cart, drawn as their own things.", "size": 40, "ids": ["wallet", "bank-transfer", "market-order", "qr-payment", "credit-card", "piggy-bank", "receipt", "safe", "cart", "storefront-stall", "gift", "delivery"] }
+  ],
+  "samples": ["auto-rickshaw", "chai", "owl", "guitar", "camera", "shield"],
+  "shows": ["wallet", "trash", "qibla-compass", "lock", "market-order"],
+  "lead": ["bell", "wallet", "auto-rickshaw", "qibla-compass", "prayer-beads", "market-order", "bank-transfer", "portfolio-allocation"],
+  "wall": 160
+}

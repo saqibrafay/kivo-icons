@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "comment-check-double",
+  "component": "CommentCheckDouble",
+  "category": "Communication",
+  "aliases": [
+    "comment read",
+    "all done",
+    "confirmed",
+    "check double comment"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "comment-check-double-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shape-oval",
+  "component": "ShapeOval",
+  "category": "Shapes and symbols",
+  "aliases": [
+    "oval",
+    "geometry",
+    "outline",
+    "ellipse"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shape-oval-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

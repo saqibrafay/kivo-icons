@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "padlock-dollar",
+  "component": "PadlockDollar",
+  "category": "Security",
+  "aliases": [
+    "padlock usd",
+    "money",
+    "currency",
+    "dollar padlock"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "padlock-dollar-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

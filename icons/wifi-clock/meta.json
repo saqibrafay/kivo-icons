@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wifi-clock",
+  "component": "WifiClock",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "wifi pending",
+    "scheduled",
+    "history",
+    "wireless"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wifi-clock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

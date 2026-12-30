@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+  <g id="ribbon">
+    <path fill-rule="evenodd" d="M8  2.75L16  2.75Q17.24  2.75  18.12  3.63Q19  4.51  19  5.75L19  19.4Q18.99  20.43  18.07  20.87Q17.15  21.32  16.34  20.69L12  17.44L7.65  20.7Q6.85  21.32  5.93  20.87Q5.01  20.43  5  19.41L5  5.75Q5  4.51  5.88  3.63Q6.76  2.75  8  2.75Z"/>
+  </g>
+</svg>

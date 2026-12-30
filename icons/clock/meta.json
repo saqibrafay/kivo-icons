@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "clock",
+  "component": "Clock",
+  "category": "Date and time",
+  "aliases": [
+    "four o'clock",
+    "time",
+    "schedule",
+    "history",
+    "pending"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "clock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

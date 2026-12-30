@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "math-intersection-square",
+  "component": "MathIntersectionSquare",
+  "category": "Mathematics",
+  "aliases": [
+    "box set",
+    "common",
+    "and",
+    "intersection box"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "math-intersection-square-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

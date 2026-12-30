@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "tax-calculator",
+  "component": "TaxCalculator",
+  "category": "Money and payments",
+  "aliases": [
+    "work out tax",
+    "duty",
+    "percent",
+    "taxes",
+    "calculate tax"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "tax-calculator-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

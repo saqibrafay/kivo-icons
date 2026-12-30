@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wifi-heart",
+  "component": "WifiHeart",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "wifi favourite",
+    "liked",
+    "love",
+    "wireless"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wifi-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

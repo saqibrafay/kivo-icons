@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "browser-bolt",
+  "component": "BrowserBolt",
+  "category": "Programming",
+  "aliases": [
+    "browser fast",
+    "energy",
+    "instant",
+    "bolt browser"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "browser-bolt-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

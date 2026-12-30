@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "portfolio-allocation",
+  "id": "rebalance",
+  "name": "Rebalance",
+  "description": "One slice of the portfolio grows, then returns to its share.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "slice",
+      "property": "scale",
+      "pivot": [
+        14.25,
+        9.75
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 1.14
+        },
+        {
+          "at": 0.55,
+          "value": 1.14
+        },
+        {
+          "at": 0.82,
+          "value": 0.96
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "credit-card-star",
+  "component": "CreditCardStar",
+  "category": "Money and payments",
+  "aliases": [
+    "credit card favourite",
+    "featured",
+    "rated",
+    "debit card"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "credit-card-star-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

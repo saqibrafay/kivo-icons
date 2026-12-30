@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "usb-plug-check",
+  "component": "UsbPlugCheck",
+  "category": "Devices",
+  "aliases": [
+    "usb plug done",
+    "approved",
+    "verified",
+    "connector"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "usb-plug-check-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

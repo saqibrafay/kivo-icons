@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "card-unfreeze",
+  "component": "CardUnfreeze",
+  "category": "Money and payments",
+  "aliases": [
+    "unfreeze heat",
+    "degrees",
+    "warm",
+    "debit card",
+    "credit card defrost"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "card-unfreeze-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

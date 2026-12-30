@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bookmark-down",
+  "component": "BookmarkDown",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "bookmark download",
+    "decrease",
+    "receive",
+    "save"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bookmark-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

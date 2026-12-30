@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "circle-to-left",
+  "component": "CircleToLeft",
+  "category": "Arrows",
+  "aliases": [
+    "round left to line",
+    "limit",
+    "edge",
+    "to left round"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "circle-to-left-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

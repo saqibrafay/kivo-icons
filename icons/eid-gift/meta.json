@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "eid-gift",
+  "component": "EidGift",
+  "category": "Faith and worship",
+  "aliases": [
+    "eidi",
+    "festival envelope",
+    "shagun",
+    "lifafa"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "eid-gift-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

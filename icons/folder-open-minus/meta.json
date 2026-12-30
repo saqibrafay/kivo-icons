@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "folder-open-minus",
+  "component": "FolderOpenMinus",
+  "category": "Files and folders",
+  "aliases": [
+    "folder open remove",
+    "subtract",
+    "less",
+    "directory"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "folder-open-minus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

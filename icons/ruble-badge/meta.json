@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ruble-badge",
+  "component": "RubleBadge",
+  "category": "Money and payments",
+  "aliases": [
+    "seal rub",
+    "money",
+    "currency",
+    "ruble seal"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ruble-badge-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

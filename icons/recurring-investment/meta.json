@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "recurring-investment",
+  "component": "RecurringInvestment",
+  "category": "Money and payments",
+  "aliases": [
+    "sip",
+    "mutual fund",
+    "auto invest",
+    "growth",
+    "monthly"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "recurring-investment-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "initial-pilot"
+    }
+  ]
+}

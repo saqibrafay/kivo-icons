@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "align-box-bottom-right",
+  "component": "AlignBoxBottomRight",
+  "category": "Editing",
+  "aliases": [
+    "place bottom right",
+    "position",
+    "anchor"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "align-box-bottom-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

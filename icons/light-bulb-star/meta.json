@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "light-bulb-star",
+  "component": "LightBulbStar",
+  "category": "Home",
+  "aliases": [
+    "light bulb favourite",
+    "featured",
+    "rated",
+    "idea"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "light-bulb-star-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

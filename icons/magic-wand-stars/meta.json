@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "magic-wand-stars",
+  "component": "MagicWandStars",
+  "category": "AI",
+  "aliases": [
+    "auto enhance",
+    "generate",
+    "effect",
+    "wand sparkles",
+    "ai magic"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "magic-wand-stars-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

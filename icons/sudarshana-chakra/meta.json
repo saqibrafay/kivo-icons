@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sudarshana-chakra",
+  "component": "SudarshanaChakra",
+  "category": "Faith and worship",
+  "aliases": [
+    "vishnu",
+    "discus",
+    "wheel",
+    "hinduism"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sudarshana-chakra-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

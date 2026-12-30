@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "zodiac-taurus",
+  "component": "ZodiacTaurus",
+  "category": "Shapes and symbols",
+  "aliases": [
+    "bull",
+    "star sign",
+    "april may"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "zodiac-taurus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "duffel-bag",
+  "component": "DuffelBag",
+  "category": "Clothing and beauty",
+  "aliases": [
+    "gym bag",
+    "sports bag",
+    "weekend bag"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "duffel-bag-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bicycle-bolt",
+  "component": "BicycleBolt",
+  "category": "Transport and logistics",
+  "aliases": [
+    "bicycle fast",
+    "energy",
+    "instant",
+    "cycle"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bicycle-bolt-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

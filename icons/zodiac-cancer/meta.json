@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "zodiac-cancer",
+  "component": "ZodiacCancer",
+  "category": "Shapes and symbols",
+  "aliases": [
+    "crab",
+    "star sign",
+    "june july"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "zodiac-cancer-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

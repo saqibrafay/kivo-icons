@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "question-rhombus",
+  "component": "QuestionRhombus",
+  "category": "Alerts",
+  "aliases": [
+    "diamond help",
+    "unknown",
+    "support",
+    "question diamond"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "question-rhombus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

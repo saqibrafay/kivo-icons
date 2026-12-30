@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "unfold-more",
+  "component": "UnfoldMore",
+  "category": "Editing",
+  "aliases": [
+    "expand rows",
+    "open lines",
+    "show",
+    "chevrons left right",
+    "chevron up and down"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "unfold-more-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="collar">
+    <path d="M7.75 7.75V4.75A1 1 0 0 1 8.75 3.75H15.25A1 1 0 0 1 16.25 4.75V7.75"/>
+  </g>
+  <g id="valve">
+    <path d="M12 7.75V6.5"/>
+  </g>
+  <g id="tank">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M8.75 7.75H15.25a4 4 0 0 1 4 4V14.5a4 4 0 0 1 -4 4H8.75a4 4 0 0 1 -4 -4V11.75a4 4 0 0 1 4 -4Z"/>
+    <path d="M8.75 7.75H15.25a4 4 0 0 1 4 4V14.5a4 4 0 0 1 -4 4H8.75a4 4 0 0 1 -4 -4V11.75a4 4 0 0 1 4 -4Z"/>
+  </g>
+  <g id="flame">
+    <path fill="currentColor" stroke="none" d="M12.7 9.4C12.7 11.1 14.7 11.8 14.7 13.9A2.7 2.7 0 0 1 9.3 13.9C9.3 12.8 9.8 12.1 10.4 11.6 10.5 12.2 10.8 12.6 11.3 12.7 11.4 11.5 11.7 10.3 12.7 9.4Z"/>
+  </g>
+  <g id="foot">
+    <path d="M8 21H16"/>
+  </g>
+</svg>

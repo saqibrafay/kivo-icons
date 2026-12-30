@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "pathfinder-intersect",
+  "component": "PathfinderIntersect",
+  "category": "Editing",
+  "aliases": [
+    "boolean overlap",
+    "common area",
+    "shapes"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "pathfinder-intersect-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

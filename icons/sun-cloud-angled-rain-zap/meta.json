@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sun-cloud-angled-rain-zap",
+  "component": "SunCloudAngledRainZap",
+  "category": "Weather",
+  "aliases": [
+    "thunderstorm by day",
+    "storm rain",
+    "sunny spells"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sun-cloud-angled-rain-zap-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "qibla-compass",
+  "id": "seek",
+  "name": "Seek",
+  "description": "The needle swings both ways, then settles on the Kaaba.",
+  "duration": 1200,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "needle",
+      "property": "rotate",
+      "pivot": [
+        12,
+        15.25
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": 42
+        },
+        {
+          "at": 0.5,
+          "value": -24
+        },
+        {
+          "at": 0.7,
+          "value": 11
+        },
+        {
+          "at": 0.86,
+          "value": -4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

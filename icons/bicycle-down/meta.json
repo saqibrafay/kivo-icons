@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bicycle-down",
+  "component": "BicycleDown",
+  "category": "Transport and logistics",
+  "aliases": [
+    "bicycle download",
+    "decrease",
+    "receive",
+    "cycle"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bicycle-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

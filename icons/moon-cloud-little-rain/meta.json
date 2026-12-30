@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "moon-cloud-little-rain",
+  "component": "MoonCloudLittleRain",
+  "category": "Weather",
+  "aliases": [
+    "light rain at night",
+    "drizzle",
+    "night forecast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "moon-cloud-little-rain-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

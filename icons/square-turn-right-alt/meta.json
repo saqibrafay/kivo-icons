@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "square-turn-right-alt",
+  "component": "SquareTurnRightAlt",
+  "category": "Arrows",
+  "aliases": [
+    "box turn right other way",
+    "corner",
+    "redirect",
+    "turn right alt box"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "square-turn-right-alt-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

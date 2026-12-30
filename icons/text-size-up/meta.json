@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "text-size-up",
+  "component": "TextSizeUp",
+  "category": "Editing",
+  "aliases": [
+    "bigger text",
+    "increase font",
+    "larger",
+    "larger letters",
+    "increase font size"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "text-size-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

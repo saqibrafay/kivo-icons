@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "alarm-clock-minus",
+  "component": "AlarmClockMinus",
+  "category": "Date and time",
+  "aliases": [
+    "alarm clock remove",
+    "subtract",
+    "less",
+    "wake up"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "alarm-clock-minus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

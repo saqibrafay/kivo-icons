@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sun-cloud-angled-rain",
+  "component": "SunCloudAngledRain",
+  "category": "Weather",
+  "aliases": [
+    "windy rain by day",
+    "slanted rain",
+    "sunny spells"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sun-cloud-angled-rain-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

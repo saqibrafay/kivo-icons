@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "file-type-rtf",
+  "component": "FileTypeRtf",
+  "category": "Files and folders",
+  "aliases": [
+    "rtf file",
+    "rich text",
+    "rtf format",
+    "extension"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "file-type-rtf-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

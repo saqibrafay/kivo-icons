@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "right-arrow-card",
+  "component": "RightArrowCard",
+  "category": "Arrows",
+  "aliases": [
+    "card right arrow",
+    "direction",
+    "move",
+    "right card"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "right-arrow-card-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

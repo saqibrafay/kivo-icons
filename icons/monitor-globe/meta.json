@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "monitor-globe",
+  "component": "MonitorGlobe",
+  "category": "Devices",
+  "aliases": [
+    "monitor web",
+    "internet",
+    "world",
+    "globe monitor"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "monitor-globe-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "goal-dollar",
+  "component": "GoalDollar",
+  "category": "Business",
+  "aliases": [
+    "goal money",
+    "price",
+    "pay",
+    "target",
+    "target dollar"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "goal-dollar-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

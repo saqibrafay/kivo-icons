@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "hub",
+  "component": "Hub",
+  "category": "Hierarchy",
+  "aliases": [
+    "center",
+    "spokes",
+    "connected",
+    "centralized network",
+    "star network",
+    "affiliate network"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "hub-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

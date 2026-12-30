@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "lock-check",
+  "component": "LockCheck",
+  "category": "Security",
+  "aliases": [
+    "lock done",
+    "approved",
+    "verified",
+    "secure",
+    "circle lock check",
+    "square lock check"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "lock-check-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

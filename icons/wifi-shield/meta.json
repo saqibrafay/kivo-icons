@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "wifi-shield",
+  "component": "WifiShield",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "wifi protected",
+    "safe",
+    "security",
+    "wireless"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "wifi-shield-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

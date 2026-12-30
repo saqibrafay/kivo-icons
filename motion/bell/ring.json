@@ -1,0 +1,91 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "bell",
+  "id": "ring",
+  "name": "Ring",
+  "description": "The bell swings from its crown and the clapper follows.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "bell-body",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.12,
+          "value": -13
+        },
+        {
+          "at": 0.3,
+          "value": 11
+        },
+        {
+          "at": 0.48,
+          "value": -8
+        },
+        {
+          "at": 0.66,
+          "value": 5
+        },
+        {
+          "at": 0.82,
+          "value": -2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "clapper",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.15,
+          "value": -16
+        },
+        {
+          "at": 0.33,
+          "value": 14
+        },
+        {
+          "at": 0.51,
+          "value": -10
+        },
+        {
+          "at": 0.69,
+          "value": 6.5
+        },
+        {
+          "at": 0.85,
+          "value": -3
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

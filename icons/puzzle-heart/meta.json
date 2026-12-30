@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "puzzle-heart",
+  "component": "PuzzleHeart",
+  "category": "Games and sports",
+  "aliases": [
+    "puzzle favourite",
+    "liked",
+    "love",
+    "game"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "puzzle-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

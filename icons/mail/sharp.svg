@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="envelope">
+    <path d="M3.25 5H20.75V19H3.25Z"/>
+  </g>
+  <g id="flap">
+    <path d="M3.9 7 12 13 20.1 7"/>
+  </g>
+</svg>

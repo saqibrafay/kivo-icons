@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "label-four-g",
+  "component": "LabelFourG",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "4g",
+    "mobile network",
+    "text label",
+    "badge"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "label-four-g-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

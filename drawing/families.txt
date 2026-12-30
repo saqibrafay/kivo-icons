@@ -1,0 +1,249 @@
+# pattern = frame or +badge | category | noun | signs or objects, each as name or name>new-name. * is replaced by the name.
+# Category = keeps the object's own category; noun - leaves the noun out.
+
+# Signs alone, and in a circle, square, badge, rhombus, hexagon, octagon or card
+* = bare | Money and payments | - | franc won lira ruble cent peso baht naira dong cedi kip tenge hryvnia lari real
+* = bare | Crypto | - | ethereum litecoin>litecoin-sign tether
+math-* = bare | Mathematics | - | equal not-equal approximate congruent tilde greater less greater-equal less-equal plus-minus minus-plus divide pi alpha beta gamma delta theta lambda mu sigma phi psi omega infinity function function-x integral root cube-root parentheses brackets angle-brackets absolute variable superscript subscript union intersection subset element-of for-all exists empty-set factorial therefore perpendicular parallel angle-acute angle-right angle-obtuse plus minus percent
+*-circle = circle | Money and payments | coin | dollar euro pound yen rupee ethereum litecoin tether franc won lira ruble cent peso baht naira dong cedi kip tenge hryvnia lari real
+*-square = square | Money and payments | box | dollar euro pound yen rupee bitcoin ethereum litecoin tether franc won lira ruble cent peso baht naira dong cedi kip tenge hryvnia lari real
+*-badge = badge | Money and payments | seal | dollar euro pound yen rupee bitcoin ethereum litecoin tether franc won lira ruble cent peso baht naira dong cedi kip tenge hryvnia lari real
+math-*-circle = circle | Mathematics | round | equal not-equal approximate congruent tilde greater less greater-equal less-equal plus-minus minus-plus divide pi alpha beta gamma delta theta lambda mu sigma phi psi omega infinity function function-x integral root cube-root parentheses brackets angle-brackets absolute variable superscript subscript union intersection subset element-of for-all exists empty-set factorial therefore perpendicular parallel angle-acute angle-right angle-obtuse
+math-*-square = square | Mathematics | box | equal not-equal approximate congruent tilde greater less greater-equal less-equal plus-minus minus-plus divide pi alpha beta gamma delta theta lambda mu sigma phi psi omega infinity function function-x integral root cube-root parentheses brackets angle-brackets absolute variable superscript subscript union intersection subset element-of for-all exists empty-set factorial therefore perpendicular parallel angle-acute angle-right angle-obtuse
+circle-* = circle | Add and remove | round | plus minus x slash
+square-* = square | Add and remove | box | plus minus x slash
+badge-* = badge | Add and remove | seal | plus minus x slash
+rhombus-* = rhombus | Add and remove | diamond | plus minus x
+hexagon-* = hexagon | Add and remove | hexagon | plus minus x
+dashed-circle-* = dashed | Add and remove | dashed circle | plus minus x
+dashed-square-* = dashed-square | Add and remove | dashed box | plus minus x
+circle-* = circle | Check and validation | round | check check-double
+square-* = square | Check and validation | box | check check-double
+*-hexagon = hexagon | Check and validation | hexagon | check check-double
+*-octagon = octagon | Check and validation | octagon | check
+*-rhombus = rhombus | Check and validation | diamond | check
+*-dashed = dashed | Check and validation | dashed circle | check
+*-dashed-square = dashed-square | Check and validation | dashed box | check
+*-card = card | Check and validation | card | check check-double
+*-circle = circle | Alerts | round | alert bell bolt block flame bug
+*-square = square | Alerts | box | alert question info bell bolt flame bug
+*-badge = badge | Alerts | seal | alert question info bell
+*-rhombus = rhombus | Alerts | diamond | alert question info bell bolt
+*-octagon = octagon | Alerts | octagon | alert question info x minus pause
+*-hexagon = hexagon | Alerts | hexagon | alert question info
+*-dashed = dashed | Alerts | dashed circle | alert question info
+circle-* = circle | Arrows | round | double-up double-down double-left double-right from-up from-down from-left from-right to-up to-down to-left to-right dash-up dash-down dash-left dash-right out-up-right out-down-right out-down-left out-up-left turn-up turn-up-alt turn-down turn-down-alt turn-left turn-left-alt turn-right turn-right-alt vertical horizontal diagonal swap swap-vertical swap-diagonal reload reload-back expand shrink fold-in
+square-* = square | Arrows | box | double-up double-down double-left double-right from-up from-down from-left from-right to-up to-down to-left to-right dash-up dash-down dash-left dash-right chevron-up chevron-down chevron-left chevron-right out-up-right out-down-right out-down-left out-up-left turn-up turn-up-alt turn-down turn-down-alt turn-left turn-left-alt turn-right turn-right-alt vertical horizontal diagonal swap swap-vertical swap-diagonal reload reload-back expand shrink fold-in
+*-arrow-rhombus = rhombus | Arrows | road sign | up left right turn-left turn-right horizontal vertical swap
+*-arrow-badge = badge | Arrows | seal | up down left right
+*-arrow-hexagon = hexagon | Arrows | hexagon | up down left right
+*-arrow-dashed = dashed | Arrows | dashed circle | up down left right
+*-arrow-dashed-square = dashed-square | Arrows | dashed box | up down left right
+*-arrow-card = card | Arrows | card | up down left right horizontal
+arrow-* = bare | Arrows | - | from-up from-down from-left from-right dash-up dash-down dash-left dash-right turn-up turn-up-alt turn-down turn-down-alt turn-left turn-left-alt turn-right turn-right-alt out-up-right out-down-right out-down-left out-up-left swap-vertical swap-diagonal reload reload-back diagonal
+*-badge = badge | Awards | seal | trophy crown star heart graduation gift
+*-circle = circle | Bookmarks and favourites | round | heart star bookmark flag pin
+*-square = square | Bookmarks and favourites | box | heart star bookmark flag pin
+*-circle = circle | Menu | round | menu dots dots-vertical list grid
+*-square = square | Menu | box | menu dots dots-vertical list grid
+*-dashed = dashed | Menu | dashed circle | menu dots
+*-hexagon = hexagon | Menu | hexagon | menu dots
+menu-* = bare | Menu | - | list dots>dots-wide
+*-circle = circle | Media | round | play pause stop music skip-forward skip-back forward rewind volume mic headphones wave video
+*-square = square | Media | box | play pause stop music skip-forward skip-back forward rewind volume mic headphones wave video
+*-hexagon = hexagon | Media | hexagon | play music
+*-circle = circle | Business | round | chart-bars chart-line chart-pie trend-up trend-down pulse target
+*-square = square | Business | box | chart-bars chart-line chart-pie trend-up trend-down pulse target kanban tree
+*-badge = badge | Shopping | seal | percent tag cart bag
+*-circle = circle | Shopping | round | percent tag cart bag gift truck box
+*-square = square | Shopping | box | percent tag cart bag gift truck box
+*-card = card | Shopping | card | percent tag
+*-circle = circle | Programming | round | code terminal braces git database>database-disc
+*-square = square | Programming | box | code terminal braces git database>database-disc
+*-hexagon = hexagon | Programming | hexagon | code braces git
+*-circle = circle | Security | round | lock unlock key shield fingerprint
+*-square = square | Security | box | lock unlock key shield fingerprint
+*-hexagon = hexagon | Security | hexagon | lock key shield
+*-circle = circle | People and users | round | user users
+*-square = square | People and users | box | user users
+*-hexagon = hexagon | People and users | hexagon | user users
+*-dashed = dashed | People and users | dashed circle | user users
+*-dashed-square = dashed-square | People and users | dashed box | user users
+*-badge = badge | People and users | seal | user
+*-circle = circle | Links | round | link share clip
+*-square = square | Links | box | link share clip
+*-circle = circle | Search | round | search
+*-square = square | Search | box | search
+*-circle = circle | Communication | round | at hash quote phone mail globe translate signature
+*-square = square | Communication | box | at hash quote phone mail globe translate signature
+*-circle = circle | Editing | round | edit letter-t letter-a scissors anchor-point crosshair paint refresh undo
+*-square = square | Editing | box | edit letter-t letter-a scissors anchor-point crosshair paint refresh undo
+*-circle = circle | Settings | round | gear sliders tool
+*-square = square | Settings | box | gear sliders tool
+*-hexagon = hexagon | Settings | hexagon | gear tool
+*-circle = circle | Energy | round | plug leaf drop
+*-square = square | Energy | box | plug leaf drop
+*-circle = circle | Weather | round | sun moon snow wind
+*-square = square | Weather | box | sun moon snow wind
+*-circle = circle | AI | round | sparkle brain robot bulb
+*-square = square | AI | box | sparkle brain robot bulb
+*-circle = circle | Medical | round | cross-medical
+*-square = square | Medical | box | cross-medical
+*-hexagon = hexagon | Medical | hexagon | cross-medical
+*-circle = circle | Maps | round | plane car home fork
+*-square = square | Maps | box | plane car home fork
+*-circle = circle | Image and camera | round | image camera
+*-square = square | Image and camera | box | image camera
+*-circle = circle | Files and folders | round | file folder cloud
+*-square = square | Files and folders | box | file folder cloud
+*-circle = circle | Date and time | round | calendar
+*-square = square | Date and time | box | calendar clock
+*-circle = circle | Games and sports | round | game
+*-square = square | Games and sports | box | game
+*-circle = circle | Download and upload | round | download upload
+*-square = square | Download and upload | box | download upload
+*-circle = circle | Emojis | round | paw
+
+# Files, folders and pages
+file-* = file | Files and folders | file | plus minus x check check-double heart star question alert info dots lines>text list search lock unlock key user users edit code braces terminal gear sliders play music image video camera mic volume headphones wave link clip>attachment clock calendar download upload refresh undo>restore share swap bolt sparkle flag pin globe mail bell bookmark tag cart percent hash at quote letter-t>type translate chart-bars>chart chart-line chart-pie trend-up trend-down pulse shield fingerprint block slash bug git cloud database box zip tree table brain robot signature wifi cursor target crown smile sad left right up down dollar euro pound yen rupee bitcoin cross-medical graduation game paint home function-x scissors
+folder-* = folder | Files and folders | folder | plus minus x check heart star question alert info dots lines>text list search lock unlock key user users edit code terminal gear play music image video mic headphones link clip>attachment clock calendar download upload refresh undo>restore share swap bolt sparkle flag pin home globe mail bell bookmark hash at chart-bars>chart shield block slash bug git cloud database box zip tree kanban left right up down dollar bitcoin cross-medical graduation game paint dot
+clipboard-* = clipboard | Notes and tasks | clipboard | plus minus x check heart star question alert info lines>text list search lock user edit code clock calendar download upload refresh link chart-bars>chart chart-line chart-pie pulse left right letter-t>type signature cross-medical shield dollar sparkle bolt image dots
+note-* = note | Notes and tasks | note | plus minus x check heart star question alert lines>text list search lock user edit clock link pin music image sparkle bolt dots dollar flag
+book-* = book | Education | book | plus minus x check heart star question alert info lines>text search lock key user users edit code clock music image globe volume headphones bookmark letter-a>dictionary letter-t>type translate chart-bars>chart brain bulb cross-medical graduation sparkle pi function-x percent leaf paw flame crown download upload dots
+board-* = board | Presentation | board | plus minus x check star question alert lines>text list user users edit code play image chart-bars chart-line chart-pie trend-up trend-down dollar bitcoin sparkle bulb graduation function-x pi clock globe video letter-a>lesson target
+
+# Messages
+bubble-* = bubble | Communication | chat bubble | plus minus x check check-double heart star question alert info dots lines>text search lock unlock key user users edit code gear play pause music image video mic phone volume wave link clip>attachment clock calendar download upload refresh undo>reply share swap bolt sparkle flag pin home globe mail bell bookmark tag cart percent hash at quote letter-t>type translate shield block slash bug robot smile sad left right up down dollar bitcoin gift cross-medical graduation
+comment-* = message | Communication | comment | plus minus x check check-double heart star question alert info dots lines>text search lock unlock user users edit code gear play image video mic phone wave link clip>attachment clock calendar download upload refresh undo>reply share bolt sparkle flag pin bell bookmark tag hash at quote letter-t>type translate shield block slash bug robot smile sad left right up down dot dollar
+bubble-dashed-* = dashed | Communication | draft | edit mail
+sms-* = smartphone | Communication | phone message | mail at dots quote hash
+
+# Protection
+shield-* = shield | Security | shield | plus minus x check question alert info dots lines>text search lock key user users edit code gear link clock download upload refresh share bolt sparkle flag pin home globe mail star heart hash at percent fingerprint block slash bug wifi cloud database brain robot dollar rupee bitcoin crown cross-medical flame drop leaf letter-t>type git terminal phone car plane
+padlock-* = lock | Security | padlock | plus minus x check question alert dots key user edit code clock refresh bolt sparkle star globe wifi fingerprint hash slash dollar bitcoin
+safe-* = safe | Security | safe | lock key dollar euro pound yen rupee bitcoin star check x dots gear
+
+# Dates
+calendar-* = calendar | Date and time | calendar | plus minus x check heart star question alert info dots list user clock download upload refresh link bolt sparkle flag pin home bell gear slash left right up down graduation dollar cross-medical gift plane moon sun paw swap dot
+
+# Devices
+monitor-* = monitor | Devices | monitor | plus minus x check heart question alert info dots lines>text list search lock unlock key user users edit code terminal gear sliders play pause stop music image video mic volume link clock calendar download upload refresh share swap bolt sparkle pin home globe mail bell chart-bars>chart chart-line pulse shield fingerprint block bug git cloud database wifi cursor dollar bitcoin graduation game paint left right up down dot target
+laptop-* = laptop | Devices | laptop | plus minus x check heart question alert info lines>text search lock key user edit code terminal gear play video music image mic link clock download upload refresh share bolt sparkle globe mail bell chart-bars>chart chart-line pulse shield bug cloud wifi cursor dollar bitcoin graduation game paint slash
+smartphone-* = smartphone | Devices | phone | plus minus x check heart question alert info lines>text search lock unlock key user edit code gear play music image video camera mic volume link clock calendar download upload refresh share swap bolt sparkle pin home globe bell chart-bars>chart chart-line pulse shield fingerprint block bug cloud wifi cursor dollar rupee bitcoin cart bag game left right up down slash wave plug percent
+tablet-* = tablet | Devices | tablet | plus minus x check heart question alert lines>text search lock user edit code gear play music image video link clock download upload refresh sparkle globe mail chart-bars>chart pulse shield cloud wifi paint graduation game bolt
+tv-* = tv | Devices | television | plus minus x check heart question alert lock gear play pause music video link clock download refresh sparkle globe star game wifi volume slash bolt
+chip-* = chip | Devices | processor | plus minus x check alert gear bolt sparkle brain lock shield code flame bitcoin clock search bug wifi user refresh percent pulse
+
+# Cloud and web
+cloud-* = cloud | Files and folders | cloud | plus minus x check heart star question alert info dots search lock unlock key user users edit code gear play music image link clock download upload refresh share swap bolt sparkle globe shield bug database wifi bitcoin dollar left right up down slash zip percent pause mail
+browser-* = browser | Programming | browser | plus minus x check heart star question alert info dots lines>text search lock key user edit code terminal gear sliders play image video link clock download upload refresh share bolt sparkle globe mail bookmark cart chart-bars>chart chart-line pulse shield fingerprint bug git cloud database robot cursor dollar bitcoin paint graduation letter-t>type left right
+window-* = window | Programming | app window | plus minus x check code terminal gear search lock user play image sparkle bug swap refresh cursor braces function-x list tree table kanban letter-t>type left right
+search-* = lens | Search | search | plus minus x check question alert info lines>text list user users code image video music file folder dollar bitcoin globe mail pin home cart bag tag percent sparkle bolt heart star clock calendar link lock shield bug chart-bars>chart chart-line pulse slash car truck box graduation cross-medical hash letter-t>type cloud refresh
+scan-* = scan | Search | scan | plus x check heart star user image lines>text search file code box percent dollar bitcoin brain sparkle globe mail lock shield bug letter-t>type cross-medical fingerprint smile car paw leaf database fork wave cursor alert question
+
+# Money and shopping
+receipt-* = receipt | Money and payments | receipt | plus minus x check question alert dollar euro pound yen rupee bitcoin franc lira ruble cent won peso lines>text list search percent heart star clock download upload refresh tag user lock dots edit
+bag-* = bag | Shopping | shopping bag | plus minus x check heart star question alert percent dollar rupee bitcoin clock search tag lock user refresh sparkle bolt gift smile leaf left right dots
+wallet-* = wallet | Money and payments | wallet | plus minus x check heart star question alert lock dollar euro pound yen rupee bitcoin clock refresh percent up down
+card-* = card | Money and payments | banknote | dollar>note-dollar euro>note-euro pound>note-pound yen>note-yen rupee>note-rupee bitcoin>note-bitcoin
+
+# Places
+house-* = house | Home | house | plus minus x check heart star question alert info search lock key user users gear link clock refresh bolt sparkle wifi shield plug drop flame leaf dollar percent bell camera cross-medical wind sun moon paw car tool snow slash
+place-* = pin | Maps | place | plus minus x check heart star question alert info search lock user users edit clock refresh share bolt sparkle home globe wifi block slash flag camera car plane fork bag cart cross-medical graduation dollar bitcoin leaf paw plug drop music tool truck dot target game moon sun
+mind-* = head | AI | mind | brain sparkle bulb gear bolt question alert heart check x plus dots code lock key globe music bitcoin dollar flame leaf smile sad target chart-line search clock graduation function-x
+gear-* = gear | Settings | settings | check x plus minus alert question lock user code bolt sparkle refresh clock heart dollar bitcoin percent play search link globe leaf tool pulse
+picture-* = picture | Image and camera | picture | plus minus x check heart star search lock download upload play sparkle sun moon clock share edit link user
+
+# Badges on objects
+ai-* = +spark | AI | ai | book browser camera cloud code processor>chip component>elements laptop monitor>computer phone tablet smartwatch database server document>file folder calendar search image camera-video>video microphone speaker>audio headphones globe>web mail message>chat user people>team lock shield key settings>setting sliders paint-brush palette pen edit eraser crop wand t-shirt>clothes face-smile>expression flask>chemistry dna graduation-cap>learning translate text list table>furniture spreadsheet>sheet layers copy>duplicate filter chart-bar>analytics chart-line>forecast trend-up presentation game-controller>game cart>shopping credit-card>payment car robot light-bulb>idea magnet map-pin>place puzzle>solution rocket stethoscope>health telescope>discovery terminal printer briefcase>work calculator music-note>music guitar film clipboard>notes newspaper>news contract home building factory leaf>nature bug>debug eye>vision hand-wave>gesture
+*-plus = +plus | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook sticky-note pen eraser code terminal git-branch component cube sitemap spreadsheet table list filter layout-dashboard sidebar layers copy link flower tree plate burger pizza apple medal ribbon-award diamond watch t-shirt dress hammer wrench paint-brush light-bulb door sofa bathtub robot face-smile brain-idea dna stethoscope syringe heart-health tooth flask microscope graduation-cap abacus magnet
+*-minus = +minus | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook code terminal component cube spreadsheet list filter layout-dashboard copy link medal t-shirt light-bulb door robot flask graduation-cap satellite-dish keyboard mouse headset syringe tooth contract certificate parking tractor scooter motorcycle helicopter delivery safe piggy-bank
+*-x = +x | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook code terminal component cube spreadsheet list filter layout-dashboard copy link medal t-shirt light-bulb door robot flask graduation-cap satellite-dish keyboard mouse headset syringe tooth contract certificate parking tractor scooter motorcycle helicopter delivery safe piggy-bank
+*-check = +check | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook code terminal component cube spreadsheet list filter layout-dashboard copy link medal t-shirt light-bulb door robot flask graduation-cap satellite-dish keyboard mouse headset syringe tooth contract certificate parking tractor scooter motorcycle helicopter delivery safe piggy-bank
+*-alert = +alert | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook code terminal component cube spreadsheet list filter layout-dashboard copy link medal t-shirt light-bulb door robot flask graduation-cap satellite-dish keyboard mouse headset syringe tooth contract certificate parking tractor scooter motorcycle helicopter delivery safe piggy-bank
+*-off = +off | = | - | processor hard-drive memory-card usb-drive router smartwatch game-controller sim-card folder-open archive notebook code terminal component cube spreadsheet list filter layout-dashboard copy link medal t-shirt light-bulb door robot flask graduation-cap satellite-dish keyboard mouse headset syringe tooth contract certificate parking tractor scooter motorcycle helicopter delivery safe piggy-bank
+*-search = +search | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-heart = +heart | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-star = +star | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-lock = +lock | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-question = +question | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-edit = +edit | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-clock = +clock | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-up = +up | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-down = +down | = | - | processor hard-drive memory-card router smartwatch game-controller sim-card folder-open archive notebook code component spreadsheet list filter link light-bulb robot contract certificate motorcycle delivery
+*-with-left = +left | = | - | call mail message truck package user cart
+*-with-right = +right | = | - | call mail message truck package user cart
+*-with-dots = +dots | = | - | mail call user lock home image cart package server database
+*-refresh = +refresh | = | - | user people cart mail call document clock camera image database server globe map-pin home lock key bell bookmark phone printer wifi credit-card package truck car battery
+*-gear = +gear | = | - | user people mail call document clock camera image database server globe home lock bell phone printer wifi credit-card car building store briefcase
+*-user = +user | = | - | mail call document clock camera image database server globe map-pin home lock key bell phone wifi credit-card wallet store briefcase building
+*-key = +key | = | - | user document database server globe home phone wifi credit-card car building
+*-link = +link | = | - | user people mail document image database server globe map-pin phone wifi credit-card briefcase
+*-eye = +eye | = | - | user document image database server package credit-card lock key book briefcase
+*-bolt = +bolt | = | - | call mail database server home phone wifi car truck delivery bell
+*-pause = +pause | = | - | call clock database server bell download upload music-note
+*-play = +play | = | - | document image database server phone camera book
+*-block = +block | = | - | user mail call document camera image phone wifi credit-card map-pin bell globe
+*-dollar = +dollar | = | - | user cart document clock home phone credit-card briefcase building store truck hand-money search
+*-percent = +percent | = | - | cart document home credit-card store package bank ticket gift
+*-flag = +flag | = | - | user mail message document image map-pin book
+*-pin = +pin | = | - | user message document image package truck car building store briefcase camera hotel hospital school bank
+*-shield = +shield | = | - | user people mail message document camera image database server globe home phone wifi credit-card wallet package car building store briefcase bank key
+*-code = +code | = | - | message document database server globe phone mail
+*-music = +music | = | - | document phone heart home cloud headphones
+*-chart = +chart | = | - | document clock user people database briefcase store phone cart home
+*-wifi = +wifi | = | - | home car printer camera television laptop phone tablet speaker building hotel light-bulb keyboard mouse pen
+*-bluetooth = +bluetooth | = | - | car printer camera laptop phone tablet speaker headphones keyboard mouse pen smartwatch game-controller
+*-bitcoin = +bitcoin | = | - | database wallet key user bank piggy-bank credit-card hand-money pickaxe usb-drive
+*-temperature = +temperature | = | - | home car cloud sun droplet server battery earth
+*-dot = +dot | = | - | bell mail message call calendar user phone inbox
+
+# Versions people look for that the lists above missed
+*-off = +off | = | - | alarm-clock hourglass stopwatch radio repeat shuffle flashlight-torch lightning webcam cctv ear dna leaf umbrella-rain megaphone locate rss-feed hotspot subtitles touchpad signal-bars screen-share steering-wheel engine-part grid-dots eraser paperclip headphones television refresh route-fork
+*-free = +off | Food and drink | - | milk egg fish-food>fish peanut>nut wheat shrimp>shellfish beer candy>sweets chicken-leg>meat sugarcane-juice>sugar peas>bean corn salt mushroom honey soda-can>soda
+*-plus = +plus | = | - | banknote alarm-clock hourglass stopwatch playlist man woman crown thermometer umbrella-rain fingerprint server-stack repository pen-tool property-list swatches checklist label-important
+*-minus = +minus | = | - | banknote alarm-clock playlist man woman crown fingerprint pen-tool property-list repository swatches checklist git-branch usb-plug
+*-x = +x | = | - | banknote alarm-clock playlist fingerprint property-list repository checklist usb-plug television hotspot rss-feed locate passport boarding-pass seat
+*-check = +check | = | - | banknote alarm-clock playlist fingerprint property-list repository checklist usb-plug television hotspot rss-feed locate boarding-pass seat
+*-up = +up | = | - | banknote wave thermometer desktop-tower
+*-down = +down | = | - | banknote wave wind thermometer desktop-tower
+*-lock = +lock | = | - | bitcoin fingerprint rss-feed hotspot earth repository property-list banknote touchpad
+*-edit = +edit | = | - | property-list repository playlist road swatches banknote
+*-heart = +heart | = | - | playlist repository banknote passport calendar-stack
+*-refresh = +refresh | = | - | banknote stopwatch hotspot rss-feed bitcoin network
+*-search = +search | = | - | property-list repository banknote bluetooth-waves car truck fingerprint
+*-gear = +gear | = | - | cloud monitor processor television wifi shield calendar database shield-half columns
+*-swap = +swap | = | - | bitcoin banknote dollar credit-card storefront-stall
+*-with-left = +left | = | - | bitcoin banknote dollar euro pound yen rupee database document folder inbox
+*-with-right = +right | = | - | bitcoin banknote dollar euro pound yen rupee database document folder inbox
+*-wifi = +wifi | = | - | smart-plug doorbell-camera washing-machine refrigerator light-switch thermostat
+*-bolt = +bolt | = | - | truck motorcycle stove kettle oven bicycle
+
+# Fintech and Gulf banking
+iban-* = +copy | = | - | iban>copy
+iban-* = +check | = | - | iban>verified
+beneficiary-* = +clock | = | - | beneficiary>pending
+beneficiary-* = +check | = | - | beneficiary>verified
+beneficiary-* = +plus | = | - | beneficiary>add
+transfer-* = +right | Money and payments | - | at-sign>by-alias
+transfer-* = +swap | Money and payments | - | globe>international
+request-* = +dollar | Money and payments | - | link>by-link
+utility-bill-* = +check | = | - | utility-bill>paid
+card-* = +snow | Money and payments | - | credit-card>freeze
+card-* = +temperature | Money and payments | - | credit-card>unfreeze
+card-pin-* = +refresh | = | - | card-pin>change
+tax-* = +pin | = | - | tax>residency
+fund-* = +plus | Business | - | pie-savings>subscribe
+fund-* = +minus | Business | - | pie-savings>redeem
+order-* = +clock | Business | - | market-order>pending
+trade-* = +check | Business | - | candlestick-chart>settled
+gold-* = +plus | Money and payments | - | gold-bar>buy
+gold-* = +minus | Money and payments | - | gold-bar>sell
+password-* = +question | = | - | password>forgot
+password-* = +refresh | = | - | password>reset
+password-* = +check | = | - | password>accepted
+*-lock = +lock | = | - | coins
+*-dollar = +dollar | = | - | coins cashback goal
+*-bitcoin = +bitcoin | = | - | coins cashback goal filter mail map-pin store atm
+*-up = +up | = | - | dollar euro pound yen rupee bitcoin
+*-down = +down | = | - | dollar euro pound yen rupee bitcoin

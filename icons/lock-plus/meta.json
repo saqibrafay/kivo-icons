@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "lock-plus",
+  "component": "LockPlus",
+  "category": "Security",
+  "aliases": [
+    "lock add",
+    "new",
+    "create",
+    "secure",
+    "circle lock add",
+    "square lock add"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "lock-plus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

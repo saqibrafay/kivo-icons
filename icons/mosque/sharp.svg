@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="minarets">
+    <path d="M3.75 20.25V9.5M20.25 20.25V9.5"/>
+  </g>
+  <g id="dome">
+    <path d="M7 13V9.75L9.5 7.25 12 5.25 14.5 7.25 17 9.75V13Z"/>
+    <path d="M12 5V3"/>
+  </g>
+  <g id="hall">
+    <path d="M6.75 13H17.25V20.25H6.75Z"/>
+    <path d="M10 20.25V16.5H14V20.25Z"/>
+  </g>
+</svg>

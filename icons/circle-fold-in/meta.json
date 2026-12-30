@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "circle-fold-in",
+  "component": "CircleFoldIn",
+  "category": "Arrows",
+  "aliases": [
+    "round compress",
+    "close",
+    "minimize",
+    "fold in round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "circle-fold-in-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

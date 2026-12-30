@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+  <g id="bell-body">
+    <path d="M12 2.25a7 7 0 0 0-7 7v3.1a2.2 2.2 0 0 1-.4 1.27l-1 1.42A2.25 2.25 0 0 0 5.43 18.6H18.57a2.25 2.25 0 0 0 1.84-3.56l-1-1.42a2.2 2.2 0 0 1-.41-1.27V9.25a7 7 0 0 0-7-7Z"/>
+  </g>
+  <g id="clapper">
+    <path d="M9 19.85h6a3.25 3.25 0 0 1-6 0Z"/>
+  </g>
+</svg>

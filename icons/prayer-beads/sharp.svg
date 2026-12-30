@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="beads">
+    <path fill="currentColor" stroke="none" d="M12 12.51L13.69 14.2L12 15.89L10.31 14.2ZM15.06 10.93L16.75 12.62L15.06 14.31L13.37 12.62ZM17.07 8.06L18.76 9.75L17.07 11.44L15.38 9.75ZM17.6 4.65L19.29 6.34L17.6 8.03L15.91 6.34ZM15.41 2.05L17.1 3.74L15.41 5.43L13.72 3.74ZM11.98 1.31L13.67 3L11.98 4.69L10.29 3ZM8.58 2.06L10.27 3.75L8.58 5.44L6.89 3.75ZM6.39 4.67L8.08 6.36L6.39 8.05L4.7 6.36ZM6.94 8.08L8.63 9.77L6.94 11.46L5.25 9.77ZM8.95 10.94L10.64 12.63L8.95 14.32L7.26 12.63Z"/>
+  </g>
+  <g id="tassel">
+    <path d="M12 15.5V18"/>
+    <path fill="currentColor" stroke="none" d="M11 17.5L13 17.5L14.5 21.5L9.5 21.5Z"/>
+  </g>
+</svg>

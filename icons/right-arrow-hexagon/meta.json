@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "right-arrow-hexagon",
+  "component": "RightArrowHexagon",
+  "category": "Arrows",
+  "aliases": [
+    "hexagon right arrow",
+    "direction",
+    "move",
+    "right hexagon"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "right-arrow-hexagon-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

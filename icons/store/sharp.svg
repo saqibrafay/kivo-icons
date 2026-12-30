@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="building">
+    <path d="M5 11.25V20.25H19V11.25"/>
+  </g>
+  <g id="awning">
+    <path d="M3.25 8.5 5.5 3.75H18.5L20.75 8.5V11.25H3.25Z"/>
+  </g>
+  <g id="door">
+    <path d="M9.75 20.25V15.5H14.25V20.25"/>
+  </g>
+</svg>

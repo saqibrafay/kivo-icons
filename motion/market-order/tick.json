@@ -1,0 +1,102 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "market-order",
+  "id": "tick",
+  "name": "Tick",
+  "description": "The candles move up and down out of step, like live prices.",
+  "duration": 1000,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "candle-1",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": -2
+        },
+        {
+          "at": 0.6,
+          "value": 1.25
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "candle-2",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.12,
+          "value": 0
+        },
+        {
+          "at": 0.4,
+          "value": 2
+        },
+        {
+          "at": 0.72,
+          "value": -1
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "candle-3",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.24,
+          "value": 0
+        },
+        {
+          "at": 0.52,
+          "value": -2
+        },
+        {
+          "at": 0.8,
+          "value": 0.75
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

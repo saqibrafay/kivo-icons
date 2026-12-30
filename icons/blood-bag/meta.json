@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "blood-bag",
+  "component": "BloodBag",
+  "category": "Medical",
+  "aliases": [
+    "donation",
+    "transfusion",
+    "iv",
+    "give blood",
+    "blood bottle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "blood-bag-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

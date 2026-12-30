@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "question-dashed",
+  "component": "QuestionDashed",
+  "category": "Alerts",
+  "aliases": [
+    "dashed circle help",
+    "unknown",
+    "support",
+    "question dashed circle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "question-dashed-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

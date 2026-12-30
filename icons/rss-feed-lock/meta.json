@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "rss-feed-lock",
+  "component": "RssFeedLock",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "rss feed private",
+    "secure",
+    "locked",
+    "subscribe"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "rss-feed-lock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

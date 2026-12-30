@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="roof">
+    <path d="M12 3.75 18.75 8.5H5.25Z"/>
+  </g>
+  <g id="columns">
+    <path d="M6.5 11.75V16.5M12 11.75V16.5M17.5 11.75V16.5"/>
+  </g>
+  <g id="base">
+    <path d="M4 20H20"/>
+  </g>
+</svg>

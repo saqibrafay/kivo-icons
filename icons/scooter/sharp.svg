@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="body">
+    <path d="M3.75 15V10.5H11.5V15H15.5L16.75 10.75M10.25 18H14.75"/>
+  </g>
+  <g id="column">
+    <path d="M13.75 4.5H15.9L18.1 14.5"/>
+  </g>
+  <g id="seat">
+    <path d="M5.75 7.75H10.75"/>
+  </g>
+  <g id="wheels">
+    <path d="M9 18a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0ZM20.25 18a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0Z"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "beneficiary-pending",
+  "component": "BeneficiaryPending",
+  "category": "Money and payments",
+  "aliases": [
+    "pending pending",
+    "scheduled",
+    "history",
+    "payee"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "beneficiary-pending-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

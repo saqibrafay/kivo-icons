@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naming test results</title>
+<style>
+/*FONT*/
+/*TOKENS*/
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--kivo-page); color: var(--kivo-ink); font: 400 var(--kivo-body)/1.5 var(--kivo-font); -webkit-font-smoothing: antialiased; }
+main { max-width: 960px; margin: 0 auto; padding: 40px 20px 96px; }
+h1 { margin: 0 0 12px; font-size: var(--kivo-heading-page); line-height: 1; font-weight: 700; letter-spacing: -0.02em; }
+h2 { margin: 0; font-size: 20px; line-height: 1.2; font-weight: 700; }
+p { margin: 0; text-wrap: pretty; } .muted { color: var(--kivo-muted); }
+button, textarea { font: inherit; color: inherit; }
+button { min-height: 44px; padding: 4px 20px; border: 0; border-radius: 12px; background: none; box-shadow: inset 0 0 0 1px var(--kivo-control); cursor: pointer; font-size: var(--kivo-label); font-weight: 700; }
+button:hover { background: var(--kivo-tint); }
+.main { background: var(--kivo-action); color: var(--kivo-on-action); box-shadow: none; } .main:hover { background: var(--kivo-hover); }
+:focus-visible { outline: 3px solid var(--kivo-action); outline-offset: 2px; }
+label { display: block; margin-top: 32px; font-weight: 700; }
+textarea { display: block; width: 100%; height: 112px; margin: 8px 0 12px; padding: 12px; border: 1px solid var(--kivo-control); border-radius: 12px; background: var(--kivo-surface); font: 14px/1.4 ui-monospace, Consolas, monospace; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+#people { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; }
+#people li { display: flex; align-items: center; gap: 8px; padding-left: 16px; border-radius: 12px; background: var(--kivo-tint); overflow-wrap: anywhere; }
+#people button { box-shadow: none; padding-inline: 12px; color: var(--kivo-action); }
+#summary { margin: 40px 0 16px; font-size: 20px; font-weight: 700; }
+#icons { display: grid; gap: 12px; }
+article { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px 24px; padding: 20px 24px; border-radius: 20px; background: var(--kivo-surface); box-shadow: inset 0 0 0 1px var(--kivo-line); }
+article > svg { width: 72px; height: 72px; margin: 4px auto; }
+.verdict { padding: 0 12px; border-radius: 14px; background: var(--kivo-accent); color: var(--kivo-on-accent); font-size: var(--kivo-small); line-height: 28px; }
+.verdict[data-v='Redraw'] { background: var(--kivo-action); color: var(--kivo-on-action); }
+article ul { list-style: none; margin: 12px 0 0; padding: 0; }
+article li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 8px 0; border-top: 1px solid var(--kivo-line); }
+article li > span { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+.marks { display: flex; gap: 6px; } .marks button { min-height: 40px; padding: 0 14px; }
+.marks button[aria-pressed='true'] { background: var(--kivo-ink); color: var(--kivo-surface); box-shadow: none; }
+@media (max-width: 560px) { article { grid-template-columns: 1fr; padding: 16px; } article > svg { margin: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Naming test results</h1>
+  <p class="muted">Keep this page to yourself: it names every icon. Replies are stored only in this browser.</p>
+  <label>Paste the replies you received, one or many<textarea id="in" spellcheck="false"></textarea></label>
+  <div class="row"><button type="button" class="main" id="add">Add replies</button><button type="button" id="copy">Copy summary</button><p role="status" id="said"></p></div>
+  <ul id="people" aria-label="People who replied"></ul>
+  <p id="summary"></p>
+  <div id="icons"></div>
+</main>
+<script>
+const DATA = /*DATA*/;
+const $ = (id) => document.getElementById(id);
+const KEY = 'naming-results-' + DATA.version;
+const NEED = 5; // people, before an icon gets a verdict
+let s = { replies: {}, marks: {} };
+try { s = JSON.parse(localStorage.getItem(KEY)) ?? s; } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+function unpack(code) {
+  const raw = atob(code.replaceAll('-', '+').replaceAll('_', '/'));
+  const r = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(raw, (c) => c.charCodeAt(0))));
+  if (typeof r.id !== 'string' || typeof r.n !== 'string' || !Array.isArray(r.f) || !r.a || !Object.values(r.a).every((x) => Array.isArray(x) && typeof x[0] === 'string' && Number.isFinite(x[1]))) throw new Error('shape');
+  return r;
+}
+$('add').onclick = () => {
+  let added = 0, again = 0, old = 0, bad = 0;
+  // Chat apps may wrap the text, so spaces and line breaks inside a reply are ignored.
+  const all = $('in').value.replace(/\s+/g, '');
+  const starts = all.split('ICONS1:').length - 1, codes = [...all.matchAll(/ICONS1:([\w-]+):END/g)];
+  bad = starts - codes.length;
+  for (const [, code] of codes) {
+    try {
+      const r = unpack(code);
+      if (r.v !== DATA.version) { old++; continue; }
+      if (s.replies[r.id]) { again++; for (const k in r.a) if (s.replies[r.id].a[k]?.[0] !== r.a[k][0]) delete s.marks[r.id + k]; } else added++;
+      s.replies[r.id] = r;
+    } catch { bad++; }
+  }
+  const say = [];
+  if (added) say.push(`${added} added.`);
+  if (again) say.push(`${again} updated.`);
+  if (old) say.push(`${old} skipped: made with older drawings.`);
+  if (bad) say.push(`${bad} could not be read. Ask for the whole text, from ICONS1 to END.`);
+  $('said').textContent = say.join(' ') || 'No reply found. A reply starts with ICONS1.';
+  if (!bad && !old && codes.length) $('in').value = '';
+  save(); draw();
+};
+
+// A first guess at the score from known words. The person reading can always change it.
+function guess(k, text) {
+  if (!text) return 'wrong';
+  const t = text.toLowerCase();
+  if (new RegExp(DATA.icons[k].right, 'u').test(t)) return 'right';
+  if (DATA.icons[k].close && new RegExp(DATA.icons[k].close, 'u').test(t)) return 'close';
+  return '';
+}
+function tally() {
+  return Object.entries(DATA.icons).map(([k, icon]) => {
+    const list = Object.values(s.replies).filter((r) => r.a[k]).map((r) => ({ r, text: r.a[k][0], mark: s.marks[r.id + k] ?? guess(k, r.a[k][0]) }));
+    const c = (m) => list.filter((x) => x.mark === m).length;
+    const right = c('right'), open = c(''), know = icon.know == null ? [] : list.filter((x) => x.r.f[icon.know]);
+    const share = list.length ? right / list.length : 1;
+    const verdict = !list.length ? '' : open ? `${open} to mark` : list.length < NEED ? 'Too few people' : share >= 2 / 3 ? 'Clear' : (right + c('close')) / list.length >= 2 / 3 ? 'Nearly' : 'Redraw';
+    return { k, icon, list, right, close: c('close'), open, share, verdict, know: know.length ? `${know.filter((x) => x.mark === 'right').length} of ${know.length}` : '' };
+  }).sort((a, b) => a.share - b.share || a.close - b.close);
+}
+const line = (t) => `${t.right} of ${t.list.length} right${t.close ? `, ${t.close} close` : ''}`;
+const knows = ['who have lived in India', 'who know Muslim practices'];
+function draw() {
+  const people = Object.values(s.replies), rows = tally();
+  $('people').replaceChildren(...people.map((r) => el('li', {}, r.n, el('button', { type: 'button', textContent: 'Remove', ariaLabel: `Remove ${r.n}`, onclick: () => { if (!confirm(`Remove ${r.n}'s reply?`)) return; delete s.replies[r.id]; for (const m in s.marks) if (m.startsWith(r.id)) delete s.marks[m]; save(); draw(); } }))));
+  $('copy').hidden = !people.length;
+  const v = (n) => rows.filter((t) => t.verdict === n).length, open = rows.reduce((n, t) => n + t.open, 0);
+  $('summary').textContent = !people.length ? 'No replies yet.' : people.length < NEED ? `${people.length} of ${NEED} people so far. Verdicts appear at ${NEED}.` : `${people.length} people: ${v('Clear')} icons clear, ${v('Nearly')} nearly, ${v('Redraw')} to redraw.` + (open ? ` ${open} answers still need a mark.` : '');
+  $('icons').replaceChildren(...(people.length ? rows : []).map((t) => {
+    const a = el('article'); a.innerHTML = t.icon.svg; a.id = t.k;
+    const head = el('div', { className: 'row' }, el('h2', { textContent: t.icon.name }));
+    if (t.verdict) { const b = el('span', { className: 'verdict', textContent: t.verdict }); b.dataset.v = t.verdict; head.append(b); }
+    const ul = el('ul');
+    for (const x of t.list) {
+      const marks = el('div', { className: 'marks', role: 'group', ariaLabel: `Mark ${x.r.n}'s answer for ${t.icon.name}` });
+      for (const m of ['right', 'close', 'wrong']) marks.append(el('button', { type: 'button', id: `${x.r.id}-${t.k}-${m}`, textContent: m[0].toUpperCase() + m.slice(1), ariaPressed: String(x.mark === m), onclick: (e) => { const y = a.getBoundingClientRect().top, id = e.target.id; s.marks[x.r.id + t.k] = m; save(); draw(); document.getElementById(id).focus({ preventScroll: true }); scrollBy(0, $(t.k).getBoundingClientRect().top - y); } }));
+      ul.append(el('li', {}, el('span', {}, x.text || "Couldn't tell", el('span', { className: 'muted', textContent: ` (${x.r.n}, ${x.r.a[t.k][1]} s)` })), marks));
+    }
+    a.append(el('div', {}, head, el('p', { className: 'muted', textContent: line(t) + (t.know ? `. Among people ${knows[t.icon.know]}: ${t.know}` : '') }), ul));
+    return a;
+  }));
+}
+$('copy').onclick = async () => {
+  const text = [$('summary').textContent, ...tally().map((t) => `${t.icon.name}: ${line(t)}${t.verdict ? ` (${t.verdict})` : ''}. Answers: ${t.list.map((x) => x.text || "couldn't tell").join('; ')}`)].join('\n');
+  try { await navigator.clipboard.writeText(text); $('said').textContent = 'Summary copied, without names.'; } catch { $('said').textContent = 'Copying is blocked in this browser.'; }
+};
+draw();
+</script>
+</body>
+</html>

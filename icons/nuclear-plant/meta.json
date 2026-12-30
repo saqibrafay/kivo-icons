@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "nuclear-plant",
+  "component": "NuclearPlant",
+  "category": "Energy",
+  "aliases": [
+    "power station",
+    "cooling tower",
+    "reactor",
+    "atomic power"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "nuclear-plant-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

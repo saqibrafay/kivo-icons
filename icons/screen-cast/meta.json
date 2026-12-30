@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "screen-cast",
+  "component": "ScreenCast",
+  "category": "Devices",
+  "aliases": [
+    "stream to tv",
+    "wireless display",
+    "mirror",
+    "mirroring screen",
+    "cast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "screen-cast-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

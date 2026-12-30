@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "inbox-with-left",
+  "component": "InboxWithLeft",
+  "category": "Communication",
+  "aliases": [
+    "inbox back",
+    "previous",
+    "left",
+    "tray"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "inbox-with-left-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

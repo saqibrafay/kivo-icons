@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "file-type-txt",
+  "component": "FileTypeTxt",
+  "category": "Files and folders",
+  "aliases": [
+    "txt file",
+    "plain text",
+    "txt format",
+    "extension"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "file-type-txt-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

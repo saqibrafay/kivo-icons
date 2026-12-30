@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "briefcase-chart",
+  "component": "BriefcaseChart",
+  "category": "Business",
+  "aliases": [
+    "briefcase statistics",
+    "analytics",
+    "report",
+    "job"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "briefcase-chart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

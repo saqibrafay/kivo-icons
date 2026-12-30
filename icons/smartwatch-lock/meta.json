@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "smartwatch-lock",
+  "component": "SmartwatchLock",
+  "category": "Devices",
+  "aliases": [
+    "smartwatch private",
+    "secure",
+    "locked",
+    "watch"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "smartwatch-lock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

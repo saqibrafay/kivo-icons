@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "cloud-swap",
+  "component": "CloudSwap",
+  "category": "Files and folders",
+  "aliases": [
+    "cloud exchange",
+    "transfer",
+    "switch",
+    "swap cloud"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "cloud-swap-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

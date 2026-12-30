@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "circle-reload-back",
+  "component": "CircleReloadBack",
+  "category": "Arrows",
+  "aliases": [
+    "round rotate back",
+    "undo",
+    "counterclockwise",
+    "reload back round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "circle-reload-back-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

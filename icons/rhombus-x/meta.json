@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "rhombus-x",
+  "component": "RhombusX",
+  "category": "Add and remove",
+  "aliases": [
+    "diamond cancel",
+    "close",
+    "failed",
+    "x diamond"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "rhombus-x-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

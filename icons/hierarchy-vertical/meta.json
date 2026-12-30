@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "hierarchy-vertical",
+  "component": "HierarchyVertical",
+  "category": "Hierarchy",
+  "aliases": [
+    "parent and child",
+    "tree",
+    "structure",
+    "scheme"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "hierarchy-vertical-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

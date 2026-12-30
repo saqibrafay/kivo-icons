@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "trash",
+  "id": "lid-lift",
+  "name": "Lid lift",
+  "description": "The lid tips open on its right edge and drops shut.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "lid",
+      "property": "rotate",
+      "pivot": [
+        20,
+        6.75
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.32,
+          "value": 12
+        },
+        {
+          "at": 0.55,
+          "value": 12
+        },
+        {
+          "at": 0.8,
+          "value": 0
+        },
+        {
+          "at": 0.89,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

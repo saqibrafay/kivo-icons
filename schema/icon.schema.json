@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Icon metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "component",
+    "category",
+    "aliases",
+    "rtl",
+    "credits"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+    },
+    "component": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Za-z0-9]*$"
+    },
+    "category": {
+      "enum": [
+        "Add and remove",
+        "AI",
+        "Alerts",
+        "Animals",
+        "Animation",
+        "Arrows",
+        "Awards",
+        "Bookmarks and favourites",
+        "Buildings",
+        "Business",
+        "Check and validation",
+        "Clothing and beauty",
+        "Communication",
+        "Crypto",
+        "Dashboard",
+        "Date and time",
+        "Devices",
+        "Download and upload",
+        "Editing",
+        "Education",
+        "Emojis",
+        "Energy",
+        "Faith and worship",
+        "Files and folders",
+        "Filter and sort",
+        "Food and drink",
+        "Furniture",
+        "Games and sports",
+        "Git",
+        "Gym and fitness",
+        "Hands and gestures",
+        "Hierarchy",
+        "Home",
+        "Image and camera",
+        "Kitchen",
+        "Layout",
+        "Legal",
+        "Letters and numbers",
+        "Links",
+        "Login and logout",
+        "Maps",
+        "Mathematics",
+        "Media",
+        "Medical",
+        "Menu",
+        "Money and payments",
+        "Mouse and cursor",
+        "Nature",
+        "Notes and tasks",
+        "People and users",
+        "Presentation",
+        "Programming",
+        "Science",
+        "Search",
+        "Security",
+        "Settings",
+        "Shapes and symbols",
+        "Shopping",
+        "Space",
+        "Tools",
+        "Transport and logistics",
+        "Weather",
+        "Wi-Fi and signal"
+      ]
+    },
+    "aliases": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "rtl": {
+      "enum": [
+        "mirror",
+        "none"
+      ]
+    },
+    "credits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "creatorId",
+          "name",
+          "workId",
+          "role",
+          "source",
+          "license",
+          "change"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "creatorId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "workId": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "change": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

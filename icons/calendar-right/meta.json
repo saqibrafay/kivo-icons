@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "calendar-right",
+  "component": "CalendarRight",
+  "category": "Date and time",
+  "aliases": [
+    "calendar right arrow",
+    "direction",
+    "move",
+    "right calendar"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "calendar-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

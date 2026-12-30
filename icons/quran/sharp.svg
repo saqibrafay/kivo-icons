@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="book">
+    <path d="M12 6.75 8 4.5H3.5V13H8L12 15.25 16 13H20.5V4.5H16Z"/>
+  </g>
+  <g id="spine">
+    <path d="M12 7.25V14.75"/>
+  </g>
+  <g id="stand">
+    <path d="M8 17.25 16 21M16 17.25 8 21"/>
+  </g>
+</svg>

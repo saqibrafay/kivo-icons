@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="card">
+    <path d="M6 9.25V4.25H18V9.25"/>
+  </g>
+  <g id="pocket">
+    <path d="M3.25 9.25H20.75V20.25H3.25Z"/>
+  </g>
+  <g id="clasp">
+    <path d="M20.75 13H15.5V16.5H20.75"/>
+  </g>
+</svg>

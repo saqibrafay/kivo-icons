@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bitcoin-square",
+  "component": "BitcoinSquare",
+  "category": "Money and payments",
+  "aliases": [
+    "box btc",
+    "crypto",
+    "coin",
+    "bitcoin box",
+    "bitcoin rectangle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bitcoin-square-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

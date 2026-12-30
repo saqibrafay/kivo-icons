@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "math-congruent-circle",
+  "component": "MathCongruentCircle",
+  "category": "Mathematics",
+  "aliases": [
+    "round identical",
+    "equal",
+    "geometry",
+    "congruent round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "math-congruent-circle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

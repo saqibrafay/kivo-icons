@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "circle-horizontal",
+  "component": "CircleHorizontal",
+  "category": "Arrows",
+  "aliases": [
+    "round left and right",
+    "width",
+    "resize",
+    "horizontal round"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "circle-horizontal-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "saudi-riyal",
+  "component": "SaudiRiyal",
+  "category": "Money and payments",
+  "aliases": [
+    "sar",
+    "sr",
+    "saudi currency",
+    "riyal sign",
+    "gulf currency"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "saudi-riyal-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

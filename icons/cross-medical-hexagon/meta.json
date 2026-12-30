@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "cross-medical-hexagon",
+  "component": "CrossMedicalHexagon",
+  "category": "Medical",
+  "aliases": [
+    "hexagon health",
+    "hospital",
+    "aid"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "cross-medical-hexagon-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

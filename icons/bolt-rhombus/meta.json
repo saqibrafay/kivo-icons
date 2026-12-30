@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bolt-rhombus",
+  "component": "BoltRhombus",
+  "category": "Alerts",
+  "aliases": [
+    "diamond fast",
+    "energy",
+    "instant",
+    "bolt diamond"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bolt-rhombus-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

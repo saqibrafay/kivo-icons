@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="lens">
+    <path d="M15.25 10.6 19.5 7.95A.8.8 0 0 1 20.75 8.65V15.35A.8.8 0 0 1 19.5 16.05L15.25 13.4Z"/>
+  </g>
+  <g id="camera">
+    <path d="M5.75 6H12.75a2.5 2.5 0 0 1 2.5 2.5V15.5a2.5 2.5 0 0 1 -2.5 2.5H5.75a2.5 2.5 0 0 1 -2.5 -2.5V8.5a2.5 2.5 0 0 1 2.5 -2.5Z"/>
+  </g>
+</svg>

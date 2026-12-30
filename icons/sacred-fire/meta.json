@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sacred-fire",
+  "component": "SacredFire",
+  "category": "Faith and worship",
+  "aliases": [
+    "atash",
+    "zoroastrian",
+    "parsi",
+    "eternal flame"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sacred-fire-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

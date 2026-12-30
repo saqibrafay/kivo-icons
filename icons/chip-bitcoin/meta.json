@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "chip-bitcoin",
+  "component": "ChipBitcoin",
+  "category": "Devices",
+  "aliases": [
+    "processor btc",
+    "crypto",
+    "coin",
+    "bitcoin processor"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "chip-bitcoin-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

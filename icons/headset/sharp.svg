@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="band">
+    <path d="M5.5 13V7.5L8.5 4.5H15.5L18.5 7.5V13"/>
+  </g>
+  <g id="cups">
+    <path d="M3.5 13H7.5V18.5H3.5ZM16.5 13H20.5V18.5H16.5Z"/>
+  </g>
+  <g id="mic">
+    <path d="M18.5 18.5V20.75H13"/>
+  </g>
+</svg>

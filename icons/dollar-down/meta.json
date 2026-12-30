@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dollar-down",
+  "component": "DollarDown",
+  "category": "Money and payments",
+  "aliases": [
+    "dollar download",
+    "decrease",
+    "receive",
+    "usd",
+    "dollar receive"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dollar-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

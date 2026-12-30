@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="triangle">
+    <path d="M12 4.5 20.25 19.5H3.75Z"/>
+  </g>
+  <g id="mark">
+    <path d="M12 9.5V13.25"/>
+    <path fill="currentColor" stroke="none" d="M11 15.5h2v2h-2Z"/>
+  </g>
+</svg>

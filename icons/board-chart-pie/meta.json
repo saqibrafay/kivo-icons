@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "board-chart-pie",
+  "component": "BoardChartPie",
+  "category": "Presentation",
+  "aliases": [
+    "board share",
+    "report",
+    "analytics",
+    "chart pie board"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "board-chart-pie-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

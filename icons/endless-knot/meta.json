@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "endless-knot",
+  "component": "EndlessKnot",
+  "category": "Faith and worship",
+  "aliases": [
+    "eternal knot",
+    "buddhism",
+    "infinity",
+    "auspicious"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "endless-knot-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

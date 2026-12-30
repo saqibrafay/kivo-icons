@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "banknote-up",
+  "component": "BanknoteUp",
+  "category": "Money and payments",
+  "aliases": [
+    "banknote upload",
+    "increase",
+    "send",
+    "cash",
+    "banknote arrow up"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "banknote-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

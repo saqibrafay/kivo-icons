@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="coin">
+    <path d="M16.4 7a3.9 3.9 0 1 1 -7.8 0 3.9 3.9 0 0 1 7.8 0Z"/>
+    <path fill="currentColor" stroke="none" d="M12.5 5.3 14.2 7 12.5 8.7 10.8 7Z"/>
+  </g>
+  <g id="hand">
+    <path d="M3.5 13.5H8.5L11.5 15H15.5V18H11.5M15.5 16.75 20 14.25 21 16.75 15 20.5H3.5"/>
+  </g>
+</svg>

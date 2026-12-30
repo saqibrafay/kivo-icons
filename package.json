@@ -1,0 +1,33 @@
+{
+  "name": "kivo-icons-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "scripts": {
+    "build:assets": "node scripts/build.mjs",
+    "draw": "node drawing/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test scripts/*.test.mjs",
+    "sheet": "node scripts/contact-sheet.mjs",
+    "naming-test": "node scripts/naming-test.mjs",
+    "build": "npm run build:assets && npm run build:packages && npm run build -w apps/web",
+    "dev": "npm run dev -w apps/web",
+    "build:packages": "npm run build -w packages/react -w packages/react-native && node -e \"fs.mkdirSync('dist/packages',{recursive:true})\" && npm pack --pack-destination dist/packages -w packages/react -w packages/react-native",
+    "test:package": "node scripts/package-check.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "ajv": "^8.21.0",
+    "canvaskit-wasm": "^0.40.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2"
+  }
+}

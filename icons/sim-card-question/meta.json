@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sim-card-question",
+  "component": "SimCardQuestion",
+  "category": "Devices",
+  "aliases": [
+    "sim card help",
+    "unknown",
+    "support",
+    "mobile network"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sim-card-question-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

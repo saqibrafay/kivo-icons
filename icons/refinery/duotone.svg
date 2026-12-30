@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M3 21V13.5A3.25 3.25 0 0 1 9.5 13.5V21Z"/>
+    <path d="M3 21V13.5A3.25 3.25 0 0 1 9.5 13.5V21Z"/>
+  </g>
+  <g id="shape-2">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M12.5 7H14.5a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H12.5a1 1 0 0 1 -1 -1V8a1 1 0 0 1 1 -1Z"/>
+    <path d="M12.5 7H14.5a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H12.5a1 1 0 0 1 -1 -1V8a1 1 0 0 1 1 -1Z"/>
+  </g>
+  <g id="shape-3">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M18.5 10.5H20a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H18.5a1 1 0 0 1 -1 -1V11.5a1 1 0 0 1 1 -1Z"/>
+    <path d="M18.5 10.5H20a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H18.5a1 1 0 0 1 -1 -1V11.5a1 1 0 0 1 1 -1Z"/>
+  </g>
+  <g id="shape-4">
+    <path d="M13.5 7V4.5M9.5 16H11.5M15.5 14H17.5M2.5 21H21.5"/>
+  </g>
+  <g id="shape-5">
+    <path d="M3 16.5H9.5"/>
+  </g>
+</svg>

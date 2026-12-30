@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "tablet-cloud",
+  "component": "TabletCloud",
+  "category": "Devices",
+  "aliases": [
+    "tablet online",
+    "storage",
+    "sync",
+    "cloud tablet"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "tablet-cloud-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "chart-bars-falling",
+  "component": "ChartBarsFalling",
+  "category": "Business",
+  "aliases": [
+    "decreasing bars",
+    "decline",
+    "steps",
+    "chart column decreasing",
+    "chart no axes column decreasing"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "chart-bars-falling-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

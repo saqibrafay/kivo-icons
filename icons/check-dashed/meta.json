@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "check-dashed",
+  "component": "CheckDashed",
+  "category": "Check and validation",
+  "aliases": [
+    "dashed circle done",
+    "approved",
+    "valid",
+    "check dashed circle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "check-dashed-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

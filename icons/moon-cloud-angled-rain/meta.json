@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "moon-cloud-angled-rain",
+  "component": "MoonCloudAngledRain",
+  "category": "Weather",
+  "aliases": [
+    "windy rain at night",
+    "slanted rain",
+    "night forecast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "moon-cloud-angled-rain-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

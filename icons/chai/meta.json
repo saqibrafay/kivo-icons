@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "chai",
+  "component": "Chai",
+  "category": "Food and drink",
+  "aliases": [
+    "tea",
+    "cutting chai",
+    "kulhad",
+    "hot drink",
+    "break"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "chai-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

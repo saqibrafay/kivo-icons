@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="steam">
+    <path d="M10 5.25V3.5M14 5.25V3.5"/>
+  </g>
+  <g id="kulhad">
+    <path d="M4.75 8.5H19.25L17.75 11.5V14.5L15.5 20.5H8.5L6.25 14.5V11.5Z"/>
+  </g>
+  <g id="band">
+    <path d="M7 12.5H17"/>
+  </g>
+</svg>

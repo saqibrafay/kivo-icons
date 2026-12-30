@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "folder-bell",
+  "component": "FolderBell",
+  "category": "Files and folders",
+  "aliases": [
+    "folder notification",
+    "alert",
+    "reminder",
+    "bell folder"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "folder-bell-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

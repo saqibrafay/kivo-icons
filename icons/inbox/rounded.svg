@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="tray">
+    <path d="M5.58 6.39Q6.25 4.5 8.25 4.5L15.75 4.5Q17.75 4.5 18.42 6.39L20.08 11.11Q20.75 13 20.75 15L20.75 17.5Q20.75 19.5 18.75 19.5L5.25 19.5Q3.25 19.5 3.25 17.5L3.25 15Q3.25 13 3.92 11.11Z"/>
+  </g>
+  <g id="shelf">
+    <path d="M3.5 13H7.75L9.25 15.75H14.75L16.25 13H20.5"/>
+  </g>
+</svg>

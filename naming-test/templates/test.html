@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What do these icons mean?</title>
+<style>
+/*FONT*/
+/*TOKENS*/
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100svh; display: grid; justify-items: center; background: var(--kivo-page); color: var(--kivo-ink); font: 400 var(--kivo-body)/1.5 var(--kivo-font); -webkit-font-smoothing: antialiased; }
+main { width: 100%; max-width: 560px; padding: 24px 20px 32px; }
+h1 { margin: 0 0 16px; font-size: var(--kivo-heading-page); line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+h1:focus { outline: 0; }
+p { margin: 0 0 16px; text-wrap: pretty; }
+.muted { color: var(--kivo-muted); }
+button, input, textarea { font: inherit; color: inherit; }
+button { min-height: 52px; padding: 8px 24px; border: 0; border-radius: 12px; background: none; cursor: pointer; font-size: var(--kivo-label); font-weight: 700; }
+.main { background: var(--kivo-action); color: var(--kivo-on-action); }
+.main:hover { background: var(--kivo-hover); }
+.main:disabled { background: var(--kivo-line); color: var(--kivo-muted); cursor: default; }
+.line { box-shadow: inset 0 0 0 1px var(--kivo-control); }
+.line:hover { background: var(--kivo-tint); }
+.plain { padding-inline: 0; color: var(--kivo-action); }
+:focus-visible { outline: 3px solid var(--kivo-action); outline-offset: 3px; }
+label { display: block; font-weight: 700; }
+.text { display: block; width: 100%; min-height: 56px; margin-top: 8px; padding: 8px 16px; border: 1px solid var(--kivo-control); border-radius: 12px; background: var(--kivo-surface); }
+fieldset { margin: 24px 0; padding: 0; border: 0; display: grid; gap: 4px; }
+.tick { display: flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 400; cursor: pointer; }
+.tick input { width: 22px; height: 22px; margin: 0; accent-color: var(--kivo-action); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; }
+.top button { min-height: 44px; }
+progress { display: block; width: 100%; height: 6px; margin-bottom: 20px; border: 0; border-radius: 3px; overflow: hidden; background: var(--kivo-line); }
+progress::-webkit-progress-bar { background: var(--kivo-line); }
+progress::-webkit-progress-value { background: var(--kivo-action); }
+progress::-moz-progress-bar { background: var(--kivo-action); }
+.icon { display: flex; align-items: center; justify-content: center; gap: 40px; height: min(240px, 30svh); margin-bottom: 24px; border-radius: 20px; background: var(--kivo-surface); box-shadow: inset 0 0 0 1px var(--kivo-line); }
+.icon svg:first-child { width: 112px; height: 112px; }
+.icon svg:last-child { width: 24px; height: 24px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.row button { flex: 1 1 auto; }
+textarea { width: 100%; height: 120px; padding: 12px; border: 1px solid var(--kivo-control); border-radius: 12px; background: var(--kivo-surface); font: 14px/1.4 ui-monospace, Consolas, monospace; word-break: break-all; }
+</style>
+</head>
+<body>
+<main>
+  <section id="start">
+    <h1 tabindex="-1">What do these icons mean?</h1>
+    <p>You'll see <span class="count"></span> icons, one at a time. Type what you think each one stands for. It takes about five minutes.</p>
+    <p>They come from apps for banking, shopping, travel and prayer. We are testing the drawings, not you, so go with your first guess. Any language is fine.</p>
+    <form id="begin">
+      <label>Your first name or a nickname<input class="text" id="who" maxlength="40" autocomplete="off" required></label>
+      <fieldset>
+        <label class="tick"><input type="checkbox" id="india">I have lived in India</label>
+        <label class="tick"><input type="checkbox" id="islam">I know Muslim practices well</label>
+      </fieldset>
+      <button class="main">Start</button>
+    </form>
+  </section>
+
+  <section id="ask" hidden>
+    <div class="top"><button type="button" class="plain" id="back">Back</button><span class="muted" id="place"></span></div>
+    <progress id="bar" aria-label="Progress"></progress>
+    <div class="icon" id="icon" role="img" aria-label="Icon to name"></div>
+    <form id="answer">
+      <label>What does this icon mean?<input class="text" id="guess" maxlength="120" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next"></label>
+      <div class="row"><button type="button" class="line" id="skip">I can't tell</button><button class="main" id="next">Next</button></div>
+    </form>
+  </section>
+
+  <section id="end" hidden>
+    <h1 tabindex="-1">Done, thank you</h1>
+    <p>One last step: send your answers back to the person who invited you.</p>
+    <div class="row"><button type="button" class="main" id="share">Send my answers</button><button type="button" class="line" id="copy">Copy my answers</button></div>
+    <p role="status" id="said" style="margin-top:16px;min-height:1.45em"></p>
+    <label>Your answers, packed as text<textarea id="code" readonly></textarea></label>
+    <p class="muted" style="margin-top:16px">This holds your name, the two boxes on the first page, your answers and the time each one took. Nothing is sent until you send it.</p>
+    <button type="button" class="plain" id="review">Change an answer</button>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/;
+const $ = (id) => document.getElementById(id);
+const KEY = 'naming-test-' + DATA.version;
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// Every tester gets their own order, so no icon always comes last.
+let s = read() ?? { id: Math.random().toString(36).slice(2, 10), who: '', f: [0, 0], order: shuffle(Object.keys(DATA.icons)), at: -1, a: {} };
+let shownAt = 0;
+document.querySelectorAll('.count').forEach((e) => { e.textContent = s.order.length; });
+
+function pack() {
+  const bytes = new TextEncoder().encode(JSON.stringify({ v: DATA.version, id: s.id, n: s.who, f: s.f, a: s.a }));
+  return 'ICONS1:' + btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '') + ':END';
+}
+function show(focus = true) {
+  const at = s.at, n = s.order.length;
+  $('start').hidden = at >= 0; $('ask').hidden = at < 0 || at >= n; $('end').hidden = at < n;
+  save();
+  if (at >= n) { $('code').value = pack(); $('share').hidden = !navigator.share; $('copy').className = navigator.share ? 'line' : 'main'; $('said').textContent = ''; }
+  else if (at >= 0) {
+    const svg = DATA.icons[s.order[at]];
+    $('icon').innerHTML = svg + svg;
+    $('place').textContent = `${at + 1} of ${n}`;
+    $('bar').max = n; $('bar').value = at + 1;
+    $('guess').value = s.a[s.order[at]]?.[0] ?? '';
+    $('next').disabled = !$('guess').value.trim();
+    shownAt = Date.now();
+    if (focus) $('guess').focus({ preventScroll: true });
+  } else { $('who').value = s.who; $('india').checked = !!s.f[0]; $('islam').checked = !!s.f[1]; }
+  if (focus && (at < 0 || at >= n)) document.querySelector('section:not([hidden]) h1').focus();
+  scrollTo(0, 0);
+}
+function give(text) {
+  const k = s.order[s.at], before = s.a[k]?.[1] ?? 0;
+  s.a[k] = [text, Math.min(999, before + Math.round((Date.now() - shownAt) / 1000))];
+  s.at++; show();
+}
+$('begin').onsubmit = (e) => { e.preventDefault(); if (!$('who').value.trim()) return $('who').focus(); s.who = $('who').value.trim(); s.f = [+$('india').checked, +$('islam').checked]; s.at = 0; show(); };
+$('guess').oninput = () => { $('next').disabled = !$('guess').value.trim(); };
+$('answer').onsubmit = (e) => { e.preventDefault(); const t = $('guess').value.trim(); if (t) give(t); };
+$('skip').onclick = () => give('');
+$('back').onclick = () => { s.at--; show(); };
+$('review').onclick = () => { s.at = s.order.length - 1; show(); };
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('code').value); }
+  catch { $('code').select(); if (!document.execCommand('copy')) { $('said').textContent = 'Copying is blocked here. Select the text below and copy it.'; return; } }
+  $('said').textContent = 'Copied. Now paste it into a message and send it.';
+};
+$('share').onclick = async () => { try { await navigator.share({ text: $('code').value }); $('said').textContent = 'Thank you. You can close this page.'; } catch (e) { if (e.name !== 'AbortError') $('said').textContent = 'Sending did not open. Use Copy my answers instead.'; } };
+show(false);
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shopping-basket-alert",
+  "component": "ShoppingBasketAlert",
+  "category": "Shopping",
+  "aliases": [
+    "shopping basket warning",
+    "problem",
+    "important",
+    "buy"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shopping-basket-alert-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "sun-cloud-big-snow",
+  "component": "SunCloudBigSnow",
+  "category": "Weather",
+  "aliases": [
+    "heavy snow by day",
+    "blizzard",
+    "sunny spells"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "sun-cloud-big-snow-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

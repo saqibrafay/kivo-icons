@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "minus-octagon",
+  "component": "MinusOctagon",
+  "category": "Alerts",
+  "aliases": [
+    "octagon remove",
+    "subtract"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "minus-octagon-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "label-sim",
+  "component": "LabelSim",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "sim",
+    "mobile card",
+    "text label",
+    "badge"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "label-sim-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

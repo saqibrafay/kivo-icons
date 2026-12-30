@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "smartwatch-clock",
+  "component": "SmartwatchClock",
+  "category": "Devices",
+  "aliases": [
+    "smartwatch pending",
+    "scheduled",
+    "history",
+    "watch"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "smartwatch-clock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

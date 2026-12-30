@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="rings">
+    <path d="M8 3.25V6.5M16 3.25V6.5"/>
+  </g>
+  <g id="page">
+    <path d="M3.75 5H20.25V20.5H3.75Z"/>
+  </g>
+  <g id="header">
+    <path d="M4.5 10H19.5"/>
+  </g>
+  <g id="days">
+    <path fill="currentColor" stroke="none" d="M7.25 12.5h2v2h-2ZM11 12.5h2v2h-2ZM14.75 12.5h2v2h-2ZM7.25 16h2v2h-2ZM11 16h2v2h-2Z"/>
+  </g>
+</svg>

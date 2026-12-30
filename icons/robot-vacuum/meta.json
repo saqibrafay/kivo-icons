@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "robot-vacuum",
+  "component": "RobotVacuum",
+  "category": "Devices",
+  "aliases": [
+    "automatic cleaner",
+    "floor robot",
+    "smart home"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "robot-vacuum-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

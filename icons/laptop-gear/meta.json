@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "laptop-gear",
+  "component": "LaptopGear",
+  "category": "Devices",
+  "aliases": [
+    "laptop settings",
+    "options",
+    "configure",
+    "gear laptop"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "laptop-gear-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

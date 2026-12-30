@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M12 3.25C15.5 3.25 18 9.5 18 14A6 6.75 0 0 1 6 14C6 9.5 8.5 3.25 12 3.25Z"/>
+    <path d="M12 3.25C15.5 3.25 18 9.5 18 14A6 6.75 0 0 1 6 14C6 9.5 8.5 3.25 12 3.25Z"/>
+  </g>
+  <g id="shape-2">
+    <path d="M12 8C13.5 8 14.75 11.25 14.75 14A2.75 3.25 0 0 1 9.25 14C9.25 11.25 10.5 8 12 8Z"/>
+  </g>
+  <g id="shape-3">
+    <path fill="currentColor" stroke="none" d="M12.7 12a0.7 0.7 0 1 1 -1.4 0 0.7 0.7 0 0 1 1.4 0Z"/>
+  </g>
+  <g id="shape-4">
+    <path fill="currentColor" stroke="none" d="M12.7 14.75a0.7 0.7 0 1 1 -1.4 0 0.7 0.7 0 0 1 1.4 0Z"/>
+  </g>
+</svg>

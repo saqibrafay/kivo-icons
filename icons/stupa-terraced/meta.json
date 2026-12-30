@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "stupa-terraced",
+  "component": "StupaTerraced",
+  "category": "Buildings",
+  "aliases": [
+    "borobudur",
+    "indonesia",
+    "ancient temple"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "stupa-terraced-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

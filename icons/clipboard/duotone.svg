@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="board">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M7.5 5H16.5a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H7.5a2.5 2.5 0 0 1 -2.5 -2.5V7.5a2.5 2.5 0 0 1 2.5 -2.5Z"/>
+    <path d="M8.75 5H7.5A2.5 2.5 0 0 0 5 7.5V18A2.5 2.5 0 0 0 7.5 20.5H16.5A2.5 2.5 0 0 0 19 18V7.5A2.5 2.5 0 0 0 16.5 5H15.25"/>
+  </g>
+  <g id="clip">
+    <path d="M10 3.25H14a1.25 1.25 0 0 1 1.25 1.25V5.75a1.25 1.25 0 0 1 -1.25 1.25H10a1.25 1.25 0 0 1 -1.25 -1.25V4.5a1.25 1.25 0 0 1 1.25 -1.25Z"/>
+  </g>
+  <g id="lines">
+    <path d="M9 12H15M9 16H12.5"/>
+  </g>
+</svg>

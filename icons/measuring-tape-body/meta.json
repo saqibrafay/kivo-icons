@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "measuring-tape-body",
+  "component": "MeasuringTapeBody",
+  "category": "Gym and fitness",
+  "aliases": [
+    "waist",
+    "inches",
+    "fitness",
+    "tape measure"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "measuring-tape-body-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

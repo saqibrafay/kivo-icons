@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "falling-blocks",
+  "component": "FallingBlocks",
+  "category": "Games and sports",
+  "aliases": [
+    "block game",
+    "stacking",
+    "retro",
+    "tetris"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "falling-blocks-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

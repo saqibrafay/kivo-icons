@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M7.5 4.25Q7.5 5.6 6.55 6.55Q5.6 7.5 4.25 7.5Q2.9 7.5 1.95 6.55Q1 5.6 1 4.25Q1 2.9 1.95 1.95Q2.9 1 4.25 1Q5.6 1 6.55 1.95Q7.5 2.9 7.5 4.25ZM3 4.25Q3 4.77 3.37 5.13Q3.73 5.5 4.25 5.5Q4.77 5.5 5.13 5.13Q5.5 4.77 5.5 4.25Q5.5 3.73 5.13 3.37Q4.77 3 4.25 3Q3.73 3 3.37 3.37Q3 3.73 3 4.25Z"/>
+    <path fill="currentColor" stroke="none" d="M5.25 4.25a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-2">
+    <path fill="currentColor" stroke="none" d="M13 4.25a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-3">
+    <path fill="currentColor" stroke="none" d="M20.75 4.25a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-4">
+    <path fill="currentColor" stroke="none" d="M5.25 12a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-5">
+    <path fill="currentColor" stroke="none" d="M13 12a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-6">
+    <path fill="currentColor" stroke="none" d="M20.75 12a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-7">
+    <path fill="currentColor" stroke="none" d="M5.25 19.75a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-8">
+    <path fill="currentColor" stroke="none" d="M13 19.75a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-9">
+    <path fill="currentColor" stroke="none" d="M20.75 19.75a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-10">
+    <path fill="currentColor" stroke="none" d="M9.1 4.25a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-11">
+    <path fill="currentColor" stroke="none" d="M16.9 4.25a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-12">
+    <path fill="currentColor" stroke="none" d="M9.1 19.75a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-13">
+    <path fill="currentColor" stroke="none" d="M16.9 19.75a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-14">
+    <path fill="currentColor" stroke="none" d="M5.25 8.1a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-15">
+    <path fill="currentColor" stroke="none" d="M5.25 15.9a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-16">
+    <path fill="currentColor" stroke="none" d="M20.75 8.1a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+  <g id="shape-17">
+    <path fill="currentColor" stroke="none" d="M20.75 15.9a1 1 0 1 1 -2 0 1 1 0 0 1 2 0Z"/>
+  </g>
+</svg>

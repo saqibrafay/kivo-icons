@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "truck-refresh",
+  "component": "TruckRefresh",
+  "category": "Transport and logistics",
+  "aliases": [
+    "truck sync",
+    "reload",
+    "update",
+    "lorry",
+    "truck return"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "truck-refresh-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

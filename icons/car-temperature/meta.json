@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "car-temperature",
+  "component": "CarTemperature",
+  "category": "Transport and logistics",
+  "aliases": [
+    "car heat",
+    "degrees",
+    "warm",
+    "vehicle"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "car-temperature-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

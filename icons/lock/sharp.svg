@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="shackle">
+    <path d="M7.75 10.25V3.75H16.25V10.25"/>
+  </g>
+  <g id="body">
+    <path d="M4.5 10.25H19.5V20.75H4.5Z"/>
+  </g>
+  <g id="keyhole">
+    <path d="M12 14.25V16.75"/>
+  </g>
+</svg>

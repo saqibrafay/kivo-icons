@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "id-card-x",
+  "component": "IdCardX",
+  "category": "Security",
+  "aliases": [
+    "id card cancel",
+    "delete",
+    "failed",
+    "identity",
+    "id not verified"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "id-card-x-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

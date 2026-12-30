@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "money-receive",
+  "component": "MoneyReceive",
+  "category": "Money and payments",
+  "aliases": [
+    "get paid",
+    "transfer in",
+    "incoming",
+    "money receive circle",
+    "money receive flow",
+    "money receive square"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "money-receive-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

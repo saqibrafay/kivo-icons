@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dollar-with-left",
+  "component": "DollarWithLeft",
+  "category": "Money and payments",
+  "aliases": [
+    "dollar back",
+    "previous",
+    "left",
+    "usd"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dollar-with-left-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@kivo-icons/react",
+  "version": "0.1.0",
+  "description": "Kivo Icons for React: static SVG components with an optional motion entry point",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist", "LICENSE"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./motion": { "types": "./dist/motion.d.ts", "default": "./dist/motion.js" },
+    "./icons/*": { "types": "./dist/icon.d.ts", "default": "./dist/generated/icons/*.js" }
+  },
+  "scripts": { "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc -p . && node ../../scripts/flatten-types.mjs" },
+  "peerDependencies": { "react": ">=18" }
+}

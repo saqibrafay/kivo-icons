@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "american-football-helmet",
+  "component": "AmericanFootballHelmet",
+  "category": "Games and sports",
+  "aliases": [
+    "gridiron",
+    "head guard",
+    "sport"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "american-football-helmet-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

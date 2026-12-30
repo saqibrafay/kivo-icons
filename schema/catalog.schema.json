@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kivo catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "version",
+    "license",
+    "styles",
+    "pngSizes",
+    "icons"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "const": "MIT"
+    },
+    "styles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pngSizes": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "icons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "component",
+          "category",
+          "aliases",
+          "rtl",
+          "width",
+          "height",
+          "variants",
+          "motions",
+          "credits"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "component": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "aliases": {
+            "type": "array"
+          },
+          "rtl": {
+            "enum": [
+              "mirror",
+              "none"
+            ]
+          },
+          "width": {
+            "type": "number"
+          },
+          "height": {
+            "type": "number"
+          },
+          "variants": {
+            "type": "object"
+          },
+          "motions": {
+            "type": "array"
+          },
+          "credits": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

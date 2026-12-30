@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "smartphone-pulse",
+  "component": "SmartphonePulse",
+  "category": "Devices",
+  "aliases": [
+    "phone activity",
+    "health",
+    "heartbeat",
+    "pulse phone"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "smartphone-pulse-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

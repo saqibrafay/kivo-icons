@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="shape-1">
+    <path d="M15 5H17.5L19.5 15"/>
+  </g>
+  <g id="shape-2">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M4 14A4 4 0 0 1 8 10H11V13H16.5V16.5H4Z"/>
+    <path d="M4 14A4 4 0 0 1 8 10H11V13H16.5V16.5H4Z"/>
+  </g>
+  <g id="shape-3">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M8.75 17.5a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0Z"/>
+    <path d="M8.75 17.5a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0Z"/>
+  </g>
+  <g id="shape-4">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M21.25 17.5a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0Z"/>
+    <path d="M21.25 17.5a2.25 2.25 0 1 1 -4.5 0 2.25 2.25 0 0 1 4.5 0Z"/>
+  </g>
+  <g id="shape-5">
+    <path fill="currentColor" stroke="none" d="M9.96 2.95Q10 2.75 9.88 2.91L7.37 6.09Q7.25 6.25 7.45 6.25L8.8 6.25Q9 6.25 8.96 6.45L8.54 8.55Q8.5 8.75 8.62 8.59L11.13 5.16Q11.25 5 11.05 5L9.7 5Q9.5 5 9.54 4.8Z"/>
+  </g>
+</svg>

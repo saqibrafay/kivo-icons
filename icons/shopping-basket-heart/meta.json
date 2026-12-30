@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shopping-basket-heart",
+  "component": "ShoppingBasketHeart",
+  "category": "Shopping",
+  "aliases": [
+    "shopping basket favourite",
+    "liked",
+    "love",
+    "buy"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shopping-basket-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

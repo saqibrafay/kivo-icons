@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "label-three-g",
+  "component": "LabelThreeG",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "3g",
+    "mobile network",
+    "text label",
+    "badge"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "label-three-g-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

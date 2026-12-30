@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "panel-bottom-close",
+  "component": "PanelBottomClose",
+  "category": "Layout",
+  "aliases": [
+    "hide bottom panel",
+    "collapse",
+    "tuck"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "panel-bottom-close-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

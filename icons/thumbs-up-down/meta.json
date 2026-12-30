@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "thumbs-up-down",
+  "component": "ThumbsUpDown",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "mixed opinion",
+    "rate this",
+    "like or dislike"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "thumbs-up-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

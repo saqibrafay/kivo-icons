@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "gantt",
+  "component": "Gantt",
+  "category": "Dashboard",
+  "aliases": [
+    "timeline",
+    "schedule",
+    "project plan",
+    "chart gantt",
+    "gantt chart",
+    "chart no axes gantt"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "gantt-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

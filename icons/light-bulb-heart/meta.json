@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "light-bulb-heart",
+  "component": "LightBulbHeart",
+  "category": "Home",
+  "aliases": [
+    "light bulb favourite",
+    "liked",
+    "love",
+    "idea"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "light-bulb-heart-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

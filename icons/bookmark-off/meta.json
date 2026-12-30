@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bookmark-off",
+  "component": "BookmarkOff",
+  "category": "Bookmarks and favourites",
+  "aliases": [
+    "bookmark disabled",
+    "hidden",
+    "none",
+    "save"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bookmark-off-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

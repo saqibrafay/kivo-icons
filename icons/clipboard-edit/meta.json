@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "clipboard-edit",
+  "component": "ClipboardEdit",
+  "category": "Files and folders",
+  "aliases": [
+    "clipboard change",
+    "write",
+    "rename",
+    "paste",
+    "clipboard pen"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "clipboard-edit-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

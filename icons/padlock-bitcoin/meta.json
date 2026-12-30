@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "padlock-bitcoin",
+  "component": "PadlockBitcoin",
+  "category": "Security",
+  "aliases": [
+    "padlock btc",
+    "crypto",
+    "coin",
+    "bitcoin padlock"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "padlock-bitcoin-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

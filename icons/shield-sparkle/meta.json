@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shield-sparkle",
+  "component": "ShieldSparkle",
+  "category": "Security",
+  "aliases": [
+    "shield ai",
+    "smart",
+    "magic",
+    "sparkle shield"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shield-sparkle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

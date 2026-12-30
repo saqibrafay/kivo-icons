@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "text-size-down",
+  "component": "TextSizeDown",
+  "category": "Editing",
+  "aliases": [
+    "smaller text",
+    "decrease font",
+    "reduce",
+    "smaller letters",
+    "decrease font size"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "text-size-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

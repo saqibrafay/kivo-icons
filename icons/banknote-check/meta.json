@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "banknote-check",
+  "component": "BanknoteCheck",
+  "category": "Money and payments",
+  "aliases": [
+    "banknote done",
+    "approved",
+    "verified",
+    "cash",
+    "payment success",
+    "paid"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "banknote-check-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

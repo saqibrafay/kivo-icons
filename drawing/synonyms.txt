@@ -1,0 +1,303 @@
+# Other names people search for. id : name, name. They are added to the icon's own search words.
+dishwasher : dish washer
+fingerprint : finger print, finger access, biometric, fingerprint pattern
+fingerprint-scan : biometric device, biometric access
+hand-saw : handsaw
+airplane : airplane mode, flight mode
+earbuds : airpod, airpods
+potted-plant : flower pot, houseplant
+chandelier : candelier
+handbag : hand bag
+earrings : ear rings
+turtleneck : turtle neck
+measuring-tape-body : tape measure
+barcode : bar code
+sim-card : simcard
+memory-card : usb memory, sd card
+drill : power drill
+sneaker : running shoes
+cheesecake : cheese cake
+hot-dog : hotdog
+fries : fry, french fries
+hot-tub : hot tube, jacuzzi
+boombox : boom box
+stopwatch : stop watch, lap timer
+face-sleepy : sleeping face
+face-dizzy : smile dizzy
+face-love : in love
+face-ill : vomiting, sick
+face-whistling : sing, singing
+face-silenced : silence, quiet
+face-worried : worry
+clap : clapping, hands clapping, applause
+hand-heart-fingers : korean finger heart
+hand-ok : ok finger
+fist : hand fist
+hand-wave : waving hand
+hand-shaka : rock hand
+swipe-left : drag left
+swipe-right : drag right
+serving-tray : hand platter, serve food
+service-bell : concierge bell
+steering-wheel : streering wheel, drive control
+flask : flask conical, erlenmeyer
+test-tube : diagonal test tube
+processor : microchip, cpu, computer chip
+desktop-tower : pc case, computer case
+devices-sync : laptop phone sync, tablet and smartphone, monitor and smartphone
+screen-rotate : screen rotation, auto rotate
+screen-cast : mirroring screen, cast
+handheld-console : gameboy, switch console
+video-console : gamepad console
+falling-blocks : tetris
+cube-puzzle : rubiks cube, speed cube
+flying-disc : frisbee
+games-torch : olympic torch
+body-armor : bulletproof vest
+spartan-helm : greek helmet, spartan helmet
+knight-helmet : knight shield, armor
+theatre-masks : theater mask
+vr-headset : vr glasses
+swim-cap-goggles : swimming cap
+steam-train : railway engine
+nuclear-plant : atomic power
+transmission-tower : electric tower, pylon
+biomass : bio energy
+eco-house : electric home
+power-plug-off : unplug, plug pulled out
+wind-turbine : wind power
+solar-panel : solar power
+hydro-dam : water energy
+battery-eco : eco charging
+car-battery : automotive battery
+campfire-logs : flame kindling
+tent : tent and tree, camping
+power-button : shut down
+puzzle : jigsaw
+wave : waves
+ampoule : vaccine vial
+blood-bag : give blood, blood bottle
+heartbeat : cardiogram, pulse line
+no-smoking : cigarette off
+elderly-care : elder, caring
+hierarchy-vertical : scheme, structure
+workflow : flow connection
+chart-pyramid : pyramid structure
+gender-male : mars
+gender-female : venus
+gender-both : venus and mars
+couple : man and woman
+user-id-card : user id verification
+user-switch : user sharing, user arrow left right
+id-card : identification, license card, id card lanyard
+magic-wand-stars : wand sparkles, ai magic
+text-to-speech : text to speach, read aloud
+speech-to-text : speach to text, transcribe audio
+ai-tokens : token
+eraser-clean : ai wiper, magic eraser
+trend-down : trending down, trade down
+trend-up : trending up, trade up, trending up down
+unfold-more : chevrons left right, chevron up and down
+loop-animation : infinite loop
+chart-bar : chart column, histogram, chart column big, chart no axes column
+chart-bars-rising : chart column increasing, growth columns, chart no axes column increasing
+chart-bars-falling : chart column decreasing, chart no axes column decreasing
+chart-stacked : chart column stacked, chart bar stacked
+gantt : chart gantt, gantt chart, chart no axes gantt
+chart-scatter : chart relationship, covariate, chart column dots
+chart-waterfall : waterfall up, waterfall down
+advertisement : advertisiment, ads
+department : departement
+customer-support : customer service
+tax-calculator : taxes, calculate tax
+calculator : calculate, sums
+money-growth : save money, investment
+exchange-currency : money exchange, exchange dollar
+life-buoy : lifebuoy, lifesaver
+light-bulb : lightbulb, bulb
+light-bulb-off : lightbulb off
+suitcase : travel bag, luggage
+user-round-shoulders : user round
+hand-give : hand helping, helping hand
+spy : anonymous, hidden identity
+bank-transfer : self transfer
+contract : legal document, terms
+gavel : legal hammer
+trademark-sign : trade mark
+detective : investigation
+heart-broken : heart crack, heartbreak
+laurel-wreath : honor, laurel
+warning : triangle alert, caution
+verified : checkmark badge, new releases, authorized
+password-field : password validation
+text-size-up : larger letters, increase font size
+text-size-down : smaller letters, decrease font size
+text-case : case sensitive, a large small
+list-check : list todo, to do
+indent-increase : list indent increase
+indent-decrease : list indent decrease
+paint-brush : paintbrush
+color-wheel : colour circle
+dropdown-field : dropdown field type
+text-input : input cursor text
+number-field : input number
+scale-object : scaling, resize object
+stroke-weight : line thickness
+template : wireframe
+ruler : ruler dimension
+geometry-compass : drafting compass
+aspect-ratio : resize field
+fit-to-width : fit to screen
+text-field-lines : input long text
+image-rotate : image rotation, rotate photo
+image-flip : image flip horizontal
+crop : image crop
+camera-front : camera rotated, switch camera
+video-list : play list, playlists
+rewind-10 : go backward 10 seconds
+forward-10 : go forward 10 seconds
+rewind-5 : go backward 5 seconds
+forward-5 : go forward 5 seconds
+rewind-30 : go backward 30 seconds
+forward-30 : go forward 30 seconds
+skip-previous : step back
+skip-next : step forward
+vinyl : vynil, record
+cell-tower : radio tower, cellular network
+wifi : full signal, internet
+wifi-off : wifi disconnected
+signal-bars : cellular signal
+bluetooth-pair : bluetooth connected
+server-crash : server error
+source-control : version control
+property-list : properties
+label-js : java script, javascript
+translate : translation, language skill
+software-box : software license
+gears : customize, system settings
+toggle-on : toggle right
+toggle-off : toggle left
+software-update : system update, installing updates
+sliders : preference horizontal
+sliders-vertical : preference vertical
+clipboard-edit : clipboard pen
+checklist : task list, daily tasks
+presentation-person : co present
+podium-speech : presentation podium
+drawer : cabinet drawer
+bucket : cleaning bucket
+kitchen-knife : knives
+moon-set : moonset
+eclipse : moon eclipse
+sailboat : sailing
+soil-moisture : soil moisture field
+hurricane : tropical storm
+map-marker-area : map pinpoint
+navigation-arrow : navigator, mobile navigator
+map-route : maps editing, journey
+rocket : spaceship
+parking : square parking, parking area
+fork-knife : utensils, spoon and fork
+menu-book : meal list
+storefront-stall : market stall, store management
+package-loading : product loading
+package-out : package sent, shipping
+warehouse : shipping center
+forklift : lift truck
+car-crash : traffic incident
+gear-stick : car transmission
+earth : globe world
+galaxy : milky way
+arrow-down-to-line : download to bottom
+login-door : door enter
+external-window : pop out window
+key-usb : key generator fob
+two-step-login : two factor access, 2fa
+encryption : encrypt
+wedding-canopy : wedding arch
+hub : centralized network, star network, affiliate network
+drag-handle : grip vertical, drag dots
+router : modem, internet box
+shape-oval : ellipse
+shape-rectangle : rectangle horizontal, landscape shape
+square-rounded : squircle
+donut : bagel, ring bread
+droplet : teardrop
+ballot-box : suggestion box
+coffee-cup-off : caffeine free, decaf
+shield-phone : trusted device, mobile protection
+user-refresh : account recovery, recover account
+mail-refresh : recovery mail, recovery email
+sms-hash : sms code, one time code
+passport-x : passport expired
+passport-check : passport valid
+book-user : contact book, address book
+truck-refresh : truck return
+gold-bars : gold ingots, bullion stack
+loyalty-stamps : loyalty card
+house-search : property search, property view
+coin-question : money not found
+wallet-question : wallet not found
+banknote-check : payment success, paid
+safe : safe box, money safe
+coins-lock : stake, staking, locked savings
+dollar-up : dollar send
+dollar-down : dollar receive
+euro-up : euro send
+euro-down : euro receive
+pound-up : pound send
+pound-down : pound receive
+yen-up : yen send
+yen-down : yen receive
+bitcoin-up : bitcoin send
+bitcoin-down : bitcoin receive
+atm-bitcoin : bitcoin withdraw
+goal-bitcoin : bitcoin target
+goal-dollar : target dollar
+label-sar : riyal, riyal rectangle
+call-option : options call
+merchant-qr : shop qr
+cost-estimate : estimate
+spending-limit : limitation
+card-unfreeze : credit card defrost
+label-qar : riyal
+label-omr : rial
+banknote-down : banknote arrow down
+banknote-up : banknote arrow up
+coin-plus : add money circle
+money-receive : money receive circle, money receive flow, money receive square
+money-send : money send circle, money send flow, money send square
+coin-clock : money bag time
+wallet : wallet minimal
+credit-card-x : credit card not accept
+credit-card-question : credit card not found
+card-reader : credit card pos
+dollar-badge : badge dollar sign
+dollar-circle : circle dollar sign
+dollar : dollar sign
+lari : georgian lari
+peso : philippine peso
+receipt-rupee : receipt indian rupee
+receipt-yen : receipt japanese yen
+receipt-ruble : receipt russian ruble
+receipt-lira : receipt turkish lira
+piggy-bank : save money dollar, save money euro, save money pound, save money yen
+umbrella-money : umbrella dollar
+chart-breakout : chart breakout circle, chart breakout square
+chart-combo : chart no axes combined
+file-chart : file chart column
+report-chart : market analysis
+bitcoin : bitcoin circle
+bitcoin-square : bitcoin rectangle
+lock-plus : circle lock add, square lock add
+lock-check : circle lock check, square lock check
+lock-minus : circle lock minus, square lock minus
+lock-x : circle lock remove, square lock remove
+lock-dots : square lock password
+id-card-x : id not verified
+shield-question : shield question mark
+shield-gear : shield cog
+return-box : return request
+info : information circle
+cart-with-right : shopping cart check out
+nfc-waves : smartphone nfc

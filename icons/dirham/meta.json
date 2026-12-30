@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dirham",
+  "component": "Dirham",
+  "category": "Money and payments",
+  "aliases": [
+    "aed",
+    "uae",
+    "uae dirham",
+    "emirates currency",
+    "gulf currency"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dirham-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

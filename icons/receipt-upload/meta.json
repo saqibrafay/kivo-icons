@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "receipt-upload",
+  "component": "ReceiptUpload",
+  "category": "Money and payments",
+  "aliases": [
+    "receipt send",
+    "publish",
+    "put",
+    "upload receipt"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "receipt-upload-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "exhaust-pipe",
+  "component": "ExhaustPipe",
+  "category": "Transport and logistics",
+  "aliases": [
+    "muffler",
+    "emissions",
+    "smoke"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "exhaust-pipe-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

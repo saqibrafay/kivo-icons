@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "stopwatch",
+  "component": "Stopwatch",
+  "category": "Date and time",
+  "aliases": [
+    "timer",
+    "race",
+    "seconds",
+    "stop watch",
+    "lap timer"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "stopwatch-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

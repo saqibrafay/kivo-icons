@@ -1,0 +1,47 @@
+/* The two Kivo themes: Merlot is light and the default, Fig is dark. */
+:root,
+[data-theme="merlot"] {
+  color-scheme: light;
+  --kivo-brand: #881C3B;
+  --kivo-page: #FAF7F1;
+  --kivo-surface: #FFFFFF;
+  --kivo-ink: #251D20;
+  --kivo-muted: #706064;
+  --kivo-action: #881C3B;
+  --kivo-on-action: #FFFFFF;
+  --kivo-hover: #68132E;
+  --kivo-tint: #F9E6EB;
+  --kivo-accent: #F3DFB1;
+  --kivo-on-accent: #63430D;
+  --kivo-line: #E7DED8;
+  --kivo-control: #887879;
+}
+
+[data-theme="fig"] {
+  color-scheme: dark;
+  --kivo-brand: #881C3B;
+  --kivo-page: #171318;
+  --kivo-surface: #241F26;
+  --kivo-ink: #FBF5F7;
+  --kivo-muted: #C6B8C1;
+  --kivo-action: #FFA9BF;
+  --kivo-on-action: #381424;
+  --kivo-hover: #FFC2D3;
+  --kivo-tint: #482436;
+  --kivo-accent: #483A57;
+  --kivo-on-accent: #E3CDFF;
+  --kivo-line: #423741;
+  --kivo-control: #988997;
+}
+
+/* Type: DM Sans for everything people read, DM Mono for code. Regular 400 and Bold 700 only. */
+:root {
+  --kivo-font: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+  --kivo-font-code: 'DM Mono', ui-monospace, monospace;
+  --kivo-hero: 64px;
+  --kivo-heading-page: 36px;
+  --kivo-heading-section: 28px;
+  --kivo-body: 16px;
+  --kivo-label: 15px; /* navigation and buttons, bold */
+  --kivo-small: 14px; /* icon names and code */
+}

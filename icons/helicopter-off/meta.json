@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "helicopter-off",
+  "component": "HelicopterOff",
+  "category": "Transport and logistics",
+  "aliases": [
+    "helicopter disabled",
+    "hidden",
+    "none",
+    "chopper"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "helicopter-off-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

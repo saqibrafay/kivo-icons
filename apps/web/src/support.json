@@ -1,0 +1,58 @@
+[
+  {
+    "platform": "React on web",
+    "uses": "Component",
+    "motion": "15 motions",
+    "status": "Tested from a packed install",
+    "ok": true
+  },
+  {
+    "platform": "Plain HTML",
+    "uses": "SVG",
+    "motion": "Static",
+    "status": "Tested",
+    "ok": true
+  },
+  {
+    "platform": "Python",
+    "uses": "PNG with Pillow",
+    "motion": "Static",
+    "status": "Tested offline",
+    "ok": true
+  },
+  {
+    "platform": "Java",
+    "uses": "PNG with ImageIO",
+    "motion": "Static",
+    "status": "Tested offline",
+    "ok": true
+  },
+  {
+    "platform": "Expo on web",
+    "uses": "Component",
+    "motion": "Wallet, Bell, Heart",
+    "status": "Tested with Wallet, Bell and Heart",
+    "ok": true
+  },
+  {
+    "platform": "Expo on Android and iOS",
+    "uses": "Component",
+    "motion": "15 motions",
+    "status": "Bundles, not run on a device yet",
+    "ok": false
+  },
+  {
+    "platform": "Kotlin on Android",
+    "uses": "VectorDrawable",
+    "motion": "Static",
+    "status": "Drawables compile, Compose sample not run",
+    "ok": false
+  },
+  {
+    "platform": "Rust",
+    "uses": "Embedded PNG",
+    "motion": "Static",
+    "status": "Written, not compiled yet",
+    "ok": false
+  }
+]

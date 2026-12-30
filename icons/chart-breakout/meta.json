@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "chart-breakout",
+  "component": "ChartBreakout",
+  "category": "Business",
+  "aliases": [
+    "resistance",
+    "price breaks out",
+    "technical analysis",
+    "chart breakout circle",
+    "chart breakout square"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "chart-breakout-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

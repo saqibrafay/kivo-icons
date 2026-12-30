@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "advertisement",
+  "component": "Advertisement",
+  "category": "Business",
+  "aliases": [
+    "ad",
+    "sponsored",
+    "promotion",
+    "advertisiment",
+    "ads"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "advertisement-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

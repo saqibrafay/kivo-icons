@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "earbuds",
+  "component": "Earbuds",
+  "category": "Devices",
+  "aliases": [
+    "wireless earphones",
+    "tws",
+    "audio",
+    "airpod",
+    "airpods"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "earbuds-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

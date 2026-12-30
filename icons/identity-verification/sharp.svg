@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="card">
+    <path d="M3.25 5H20.75V19H3.25Z"/>
+  </g>
+  <g id="person">
+    <path d="M7.65 7.75H9.15L10.15 8.75V10.25L9.15 11.25H7.65L6.65 10.25V8.75Z"/>
+    <path d="M5.75 15.5 7.25 14H9.55L11.05 15.5"/>
+  </g>
+  <g id="check">
+    <path d="M13.75 12.25 15.25 13.75 18 10.75"/>
+  </g>
+</svg>

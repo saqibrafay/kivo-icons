@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "gear-stick",
+  "component": "GearStick",
+  "category": "Transport and logistics",
+  "aliases": [
+    "manual transmission",
+    "shift",
+    "gearbox",
+    "car transmission"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "gear-stick-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

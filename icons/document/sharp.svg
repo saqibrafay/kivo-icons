@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="page">
+    <path d="M5 3.25H12.75L19 9.5V20.75H5Z"/>
+  </g>
+  <g id="fold">
+    <path d="M12.75 4V9.5H18.25"/>
+  </g>
+  <g id="lines">
+    <path d="M8.75 13.25H15.25M8.75 16.75H12.75"/>
+  </g>
+</svg>

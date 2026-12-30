@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "moon-cloud-slow-wind",
+  "component": "MoonCloudSlowWind",
+  "category": "Weather",
+  "aliases": [
+    "breeze at night",
+    "light wind",
+    "night forecast"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "moon-cloud-slow-wind-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

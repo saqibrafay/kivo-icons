@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "layout-sidebar-left",
+  "component": "LayoutSidebarLeft",
+  "category": "Layout",
+  "aliases": [
+    "left panel",
+    "navigation",
+    "two part"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "layout-sidebar-left-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

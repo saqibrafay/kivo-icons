@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "ethereum-circle",
+  "component": "EthereumCircle",
+  "category": "Money and payments",
+  "aliases": [
+    "coin eth",
+    "crypto",
+    "coin",
+    "ethereum coin"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "ethereum-circle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

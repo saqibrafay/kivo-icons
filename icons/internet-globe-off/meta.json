@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "internet-globe-off",
+  "component": "InternetGlobeOff",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "no internet",
+    "offline",
+    "web down"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "internet-globe-off-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

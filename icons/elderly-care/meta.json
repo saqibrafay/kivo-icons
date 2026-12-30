@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "elderly-care",
+  "component": "ElderlyCare",
+  "category": "People and users",
+  "aliases": [
+    "helping seniors",
+    "support",
+    "walking stick",
+    "elder",
+    "caring"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "elderly-care-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "coffee-cup-up",
+  "component": "CoffeeCupUp",
+  "category": "Food and drink",
+  "aliases": [
+    "coffee cup upload",
+    "increase",
+    "send",
+    "coffee"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "coffee-cup-up-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bluetooth-waves",
+  "component": "BluetoothWaves",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "wireless signal",
+    "connected",
+    "near"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bluetooth-waves-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

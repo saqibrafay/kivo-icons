@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="holdings">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M10.75 5.75A7.5 7.5 0 1 0 18.25 13.25H12A1.25 1.25 0 0 1 10.75 12Z"/>
+    <path d="M10.75 5.75A7.5 7.5 0 1 0 18.25 13.25H12A1.25 1.25 0 0 1 10.75 12Z"/>
+  </g>
+  <g id="division">
+    <path d="M11.1 12.9 5.45 18.55"/>
+  </g>
+  <g id="slice">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M14.25 4.25A1 1 0 0 1 15.4 3.3 6.5 6.5 0 0 1 20.7 8.6 1 1 0 0 1 19.75 9.75H15.25A1 1 0 0 1 14.25 8.75Z"/>
+    <path d="M14.25 4.25A1 1 0 0 1 15.4 3.3 6.5 6.5 0 0 1 20.7 8.6 1 1 0 0 1 19.75 9.75H15.25A1 1 0 0 1 14.25 8.75Z"/>
+  </g>
+</svg>

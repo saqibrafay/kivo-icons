@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "dollar-circle",
+  "component": "DollarCircle",
+  "category": "Money and payments",
+  "aliases": [
+    "coin usd",
+    "money",
+    "currency",
+    "dollar coin",
+    "circle dollar sign"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "dollar-circle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

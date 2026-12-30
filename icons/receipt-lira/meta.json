@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "receipt-lira",
+  "component": "ReceiptLira",
+  "category": "Money and payments",
+  "aliases": [
+    "receipt try",
+    "money",
+    "currency",
+    "lira receipt",
+    "receipt turkish lira"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "receipt-lira-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

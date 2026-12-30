@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "house-search",
+  "component": "HouseSearch",
+  "category": "Home",
+  "aliases": [
+    "house find",
+    "look up",
+    "inspect",
+    "search house",
+    "property search",
+    "property view"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "house-search-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

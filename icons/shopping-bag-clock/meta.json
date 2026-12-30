@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shopping-bag-clock",
+  "component": "ShoppingBagClock",
+  "category": "Shopping",
+  "aliases": [
+    "shopping bag pending",
+    "scheduled",
+    "history",
+    "bag"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shopping-bag-clock-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

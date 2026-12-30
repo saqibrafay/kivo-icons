@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "credit-card-x",
+  "component": "CreditCardX",
+  "category": "Money and payments",
+  "aliases": [
+    "credit card cancel",
+    "delete",
+    "failed",
+    "debit card",
+    "credit card not accept"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "credit-card-x-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

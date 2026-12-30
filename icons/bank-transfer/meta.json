@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "bank-transfer",
+  "component": "BankTransfer",
+  "category": "Money and payments",
+  "aliases": [
+    "neft",
+    "imps",
+    "send money",
+    "wire",
+    "self transfer"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "bank-transfer-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "v1-expansion"
+    }
+  ]
+}

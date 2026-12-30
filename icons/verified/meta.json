@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "verified",
+  "component": "Verified",
+  "category": "Check and validation",
+  "aliases": [
+    "trusted",
+    "badge",
+    "authentic",
+    "checkmark badge",
+    "new releases",
+    "authorized"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "verified-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

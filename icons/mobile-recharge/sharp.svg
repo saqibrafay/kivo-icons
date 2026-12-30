@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="phone">
+    <path d="M6 3H18V21H6Z"/>
+  </g>
+  <g id="bolt">
+    <path fill="currentColor" stroke="none" d="M12.9 6.25L9.25 11.5L11.6 11.5L11 15.5L14.75 10L12.3 10Z"/>
+  </g>
+  <g id="button">
+    <path d="M10.75 18H13.25"/>
+  </g>
+</svg>

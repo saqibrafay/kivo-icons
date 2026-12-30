@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "padlock-sparkle",
+  "component": "PadlockSparkle",
+  "category": "Security",
+  "aliases": [
+    "padlock ai",
+    "smart",
+    "magic",
+    "sparkle padlock"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "padlock-sparkle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

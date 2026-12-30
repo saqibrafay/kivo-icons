@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "anchor-point-square",
+  "component": "AnchorPointSquare",
+  "category": "Editing",
+  "aliases": [
+    "box node",
+    "vector",
+    "handle",
+    "anchor point box"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "anchor-point-square-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

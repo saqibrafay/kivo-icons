@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "security-camera-dome",
+  "component": "SecurityCameraDome",
+  "category": "Image and camera",
+  "aliases": [
+    "ceiling camera",
+    "surveillance",
+    "watch"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "security-camera-dome-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

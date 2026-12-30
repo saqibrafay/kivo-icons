@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "laptop-pulse",
+  "component": "LaptopPulse",
+  "category": "Devices",
+  "aliases": [
+    "laptop activity",
+    "health",
+    "heartbeat",
+    "pulse laptop"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "laptop-pulse-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

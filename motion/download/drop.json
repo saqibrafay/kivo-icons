@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "download",
+  "id": "drop",
+  "name": "Drop",
+  "description": "The arrow lifts, falls into the tray and settles.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "arrow",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": -1.5
+        },
+        {
+          "at": 0.6,
+          "value": 1.75
+        },
+        {
+          "at": 0.8,
+          "value": -0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

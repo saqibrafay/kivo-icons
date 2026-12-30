@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "satellite-dish-alert",
+  "component": "SatelliteDishAlert",
+  "category": "Wi-Fi and signal",
+  "aliases": [
+    "satellite dish warning",
+    "problem",
+    "important",
+    "dth"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "satellite-dish-alert-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

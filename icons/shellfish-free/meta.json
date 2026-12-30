@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shellfish-free",
+  "component": "ShellfishFree",
+  "category": "Food and drink",
+  "aliases": [
+    "shellfish disabled",
+    "hidden",
+    "none",
+    "prawn"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shellfish-free-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

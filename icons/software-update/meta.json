@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "software-update",
+  "component": "SoftwareUpdate",
+  "category": "Programming",
+  "aliases": [
+    "new version",
+    "install",
+    "upgrade",
+    "system update",
+    "installing updates"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "software-update-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

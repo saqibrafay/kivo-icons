@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "send-to-mobile",
+  "component": "SendToMobile",
+  "category": "Money and payments",
+  "aliases": [
+    "pay by phone number",
+    "mobile transfer",
+    "send to contact"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "send-to-mobile-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

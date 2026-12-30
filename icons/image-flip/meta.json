@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "image-flip",
+  "component": "ImageFlip",
+  "category": "Image and camera",
+  "aliases": [
+    "mirror photo",
+    "reverse picture",
+    "edit",
+    "image flip horizontal"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "image-flip-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "garbage-truck",
+  "component": "GarbageTruck",
+  "category": "Transport and logistics",
+  "aliases": [
+    "waste collection",
+    "bin lorry",
+    "rubbish"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "garbage-truck-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

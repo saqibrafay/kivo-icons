@@ -1,0 +1,67 @@
+# Where an icon belongs. "Old name > New name" moves a whole group; below that, a category and the ids that go there instead.
+# An action version (cart-plus) follows the icon it is based on (cart). A * stands for any run of letters.
+Interface > Editing
+Navigation > Arrows
+Work and office > Business
+Money and shopping > Money and payments
+Development > Programming
+People > People and users
+Health > Medical
+Home and buildings > Home
+Sports and games > Games and sports
+Weather and nature > Nature
+Travel and transport > Transport and logistics
+
+Add and remove : plus minus close trash
+AI : sparkles machine-learning prompt wand brain-idea
+Alerts : bell info question warning sos megaphone ambulance-siren
+Animation : loader
+Arrows : refresh collapse expand undo redo roundabout turn-* u-turn route-fork arrows-* swap*
+Awards : medal podium ribbon-award trophy crown certificate
+Bookmarks and favourites : bookmark heart star
+Buildings : apartment building castle hospital school hut igloo library-building windmill barn hotel lighthouse bridge taj-mahal eiffel-tower pyramids statue-of-liberty colosseum stadium factory storefront-stall store bank garage
+Business : price-tag-off growth goal briefcase
+Check and validation : check verified checklist
+Crypto : bitcoin crypto
+Dashboard : layout-dashboard grid gantt kanban
+Date and time : calendar clock alarm-clock hourglass stopwatch wall-clock punch-clock clock-*
+Download and upload : download upload
+Editing : edit pen fountain-pen marker pencil-ruler ruler eraser scissors palette paint-brush
+Education : alphabet translate
+Emojis : face-smile face-sad face-neutral face-laugh face-wink face-surprise face-angry face-love face-sleepy face-cry face-cool skull ghost
+Energy : solar-panel wind-turbine recycle ev-charger fuel-pump battery battery-charging battery-low fuse lightning plug power-socket gas-cylinder power-button flame
+Files and folders : document folder folder-open archive file-cabinet copy cloud notebook clipboard paperclip newspaper
+Filter and sort : filter sort-*
+Furniture : armchair bookshelf chair chandelier crib drawer floor-lamp lamp mirror picture-frame sofa table wardrobe bathtub shower sink toilet bed desk
+Games and sports : game-controller joystick puzzle building-blocks playground-slide dice-* cube
+Git : git-branch git-merge git-commit git-pull-request
+Gym and fitness : barbell gym kettlebell treadmill skipping-rope yoga running walking stretch*
+Hands and gestures : thumbs-up thumbs-down hand-wave handshake fist peace-sign point-up pointer-tap clap raised-hand hand-money
+Hierarchy : sitemap network organization-chart flowchart
+Home : home
+Image and camera : image camera aperture camera-video crop flash focus tripod film film-reel gallery webcam
+Kitchen : blender kettle microwave oven refrigerator stove toaster fork-knife spoon fork chopsticks plate frying-pan pressure-cooker cooking-pot oil-bottle kitchen-scale rolling-pin whisk grill chef-hat food-cover bottle-opener tiffin-carrier lunch-box picnic-basket
+Layout : columns rows sidebar spreadsheet layers
+Legal : contract stamp balance-scale handcuffs
+Letters and numbers : letter-* number-*
+Links : link external-link share
+Login and logout : logout door-open
+Maps : map map-pin compass-tool globe-stand signpost milestone road globe
+Mathematics : infinity asterisk percent calculator abacus geometry-compass set-square
+Menu : menu more-horizontal more-vertical list list-numbered
+Mouse and cursor : cursor mouse touchpad move drag-handle
+Nature : beach island campfire
+Notes and tasks : sticky-note pushpin
+People and users : user
+Presentation : presentation whiteboard projector blackboard
+Science : atom telescope microscope test-tube flask petri-dish dna virus bacteria magnet biohazard radiation
+Search : search search-zoom-in search-zoom-out
+Settings : settings sliders toggle-switch gears
+Shapes and symbols : flag circle-* square-* triangle-* hexagon* pentagon* octagon* diamond-shape*
+Shopping : cart shopping-basket shopping-bag coupon gift gift-card open-sign return-box discount delivery package tag
+Space : comet planet earth galaxy eclipse stars-night moon-* rocket satellite astronaut
+Transport and logistics : forklift pallet conveyor-belt fragile
+Weather : cloud-moon cloud-sun drizzle fog hail humidity rain rainbow snow snowflake sun sunrise sunset moon thermometer thunderstorm tornado umbrella-rain wind flood
+Wi-Fi and signal : wifi signal-bars hotspot antenna satellite-dish router
+Security : id-card identity-verification
+Devices : printer scanner

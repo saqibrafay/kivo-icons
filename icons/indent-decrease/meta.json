@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "indent-decrease",
+  "component": "IndentDecrease",
+  "category": "Editing",
+  "aliases": [
+    "move left",
+    "outdent",
+    "paragraph",
+    "list indent decrease"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "indent-decrease-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

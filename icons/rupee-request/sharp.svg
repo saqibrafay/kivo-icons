@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="bubble">
+    <path d="M3.5 4.25H20.5V16.75H12L7.5 20.5V16.75H3.5Z"/>
+  </g>
+  <g id="rupee">
+    <path d="M9.4 6.9h5.16M9.4 8.88h5.16M9.4 6.9h1.63a1.98 1.98 0 0 1 0 3.96h-1.63l3.87 3.61"/>
+  </g>
+</svg>

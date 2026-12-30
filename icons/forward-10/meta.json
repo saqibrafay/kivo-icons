@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "forward-10",
+  "component": "Forward10",
+  "category": "Media",
+  "aliases": [
+    "ten seconds ahead",
+    "skip",
+    "jump",
+    "go forward 10 seconds"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "forward-10-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

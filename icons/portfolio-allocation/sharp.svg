@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="holdings">
+    <path d="M10.75 5.75A7.5 7.5 0 1 0 18.25 13.25H10.75Z"/>
+  </g>
+  <g id="division">
+    <path d="M10.75 13.25 6 18"/>
+  </g>
+  <g id="slice">
+    <path d="M14.25 3.25A6.5 6.5 0 0 1 20.75 9.75H14.25Z"/>
+  </g>
+</svg>

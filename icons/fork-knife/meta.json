@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "fork-knife",
+  "component": "ForkKnife",
+  "category": "Kitchen",
+  "aliases": [
+    "restaurant",
+    "dining",
+    "cutlery",
+    "eat",
+    "utensils",
+    "spoon and fork"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "fork-knife-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

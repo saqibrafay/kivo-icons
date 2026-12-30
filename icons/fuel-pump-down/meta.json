@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "fuel-pump-down",
+  "component": "FuelPumpDown",
+  "category": "Energy",
+  "aliases": [
+    "fuel pump download",
+    "decrease",
+    "receive",
+    "petrol"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "fuel-pump-down-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

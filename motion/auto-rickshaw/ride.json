@@ -1,0 +1,91 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "auto-rickshaw",
+  "id": "ride",
+  "name": "Ride",
+  "description": "The cabin bounces on its wheels as if the road were rough.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "canopy",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.15,
+          "value": -0.9
+        },
+        {
+          "at": 0.32,
+          "value": 0
+        },
+        {
+          "at": 0.48,
+          "value": -0.6
+        },
+        {
+          "at": 0.64,
+          "value": 0
+        },
+        {
+          "at": 0.78,
+          "value": -0.3
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "body",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.15,
+          "value": -0.9
+        },
+        {
+          "at": 0.32,
+          "value": 0
+        },
+        {
+          "at": 0.48,
+          "value": -0.6
+        },
+        {
+          "at": 0.64,
+          "value": 0
+        },
+        {
+          "at": 0.78,
+          "value": -0.3
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

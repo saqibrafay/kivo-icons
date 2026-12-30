@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "desktop-tower",
+  "component": "DesktopTower",
+  "category": "Devices",
+  "aliases": [
+    "pc",
+    "cpu",
+    "cabinet",
+    "pc case",
+    "computer case"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "desktop-tower-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

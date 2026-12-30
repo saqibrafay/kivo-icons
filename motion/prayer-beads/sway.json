@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "prayer-beads",
+  "id": "sway",
+  "name": "Sway",
+  "description": "The strand sways from the top and the tassel follows.",
+  "duration": 1100,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "beads",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.18,
+          "value": -9
+        },
+        {
+          "at": 0.42,
+          "value": 7
+        },
+        {
+          "at": 0.64,
+          "value": -4
+        },
+        {
+          "at": 0.83,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "tassel",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.21,
+          "value": -11
+        },
+        {
+          "at": 0.45,
+          "value": 8.5
+        },
+        {
+          "at": 0.67,
+          "value": -5
+        },
+        {
+          "at": 0.86,
+          "value": 2.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "smartphone-bag",
+  "component": "SmartphoneBag",
+  "category": "Devices",
+  "aliases": [
+    "phone shop",
+    "buy",
+    "purchase",
+    "bag phone"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "smartphone-bag-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

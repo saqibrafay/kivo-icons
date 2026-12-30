@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <g id="tin-1">
+    <path d="M6 8H18L19 9V11.25L18 12.25H6L5 11.25V9Z"/>
+  </g>
+  <g id="tin-2">
+    <path d="M6 12.25H18L19 13.25V15.5L18 16.5H6L5 15.5V13.25Z"/>
+  </g>
+  <g id="tin-3">
+    <path d="M6 16.5H18L19 17.5V19.75L18 20.75H6L5 19.75V17.5Z"/>
+  </g>
+  <g id="handle">
+    <path d="M7.25 8V3.25H16.75V8"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "shape-rectangle",
+  "component": "ShapeRectangle",
+  "category": "Shapes and symbols",
+  "aliases": [
+    "rectangle",
+    "geometry",
+    "outline",
+    "rectangle horizontal",
+    "landscape shape"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "shape-rectangle-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "action-variant"
+    }
+  ]
+}

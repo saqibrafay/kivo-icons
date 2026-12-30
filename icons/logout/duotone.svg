@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="door">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M7 4H11a2.5 2.5 0 0 1 2.5 2.5V17.5a2.5 2.5 0 0 1 -2.5 2.5H7a2.5 2.5 0 0 1 -2.5 -2.5V6.5a2.5 2.5 0 0 1 2.5 -2.5Z"/>
+    <path d="M13.5 4H7A2.5 2.5 0 0 0 4.5 6.5V17.5A2.5 2.5 0 0 0 7 20H13.5"/>
+  </g>
+  <g id="arrow">
+    <path d="M10 12H20.5M17 8.5 20.5 12 17 15.5"/>
+  </g>
+</svg>

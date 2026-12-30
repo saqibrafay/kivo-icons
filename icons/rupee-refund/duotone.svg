@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="arrow">
+    <path data-tone="secondary" fill="currentColor" fill-opacity="0.24" stroke="none" d="M20.5 12a8.5 8.5 0 1 1 -17 0 8.5 8.5 0 0 1 17 0Z"/>
+    <path d="M4.4 8.25A8.5 8.5 0 1 1 3.5 12.9M4.25 4.5V8.25H8"/>
+  </g>
+  <g id="rupee">
+    <path d="M10.1 9.1h4.68M10.1 10.89h4.68M10.1 9.1h1.48a1.79 1.79 0 0 1 0 3.59h-1.48l3.51 3.28"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "exercise-ball",
+  "component": "ExerciseBall",
+  "category": "Gym and fitness",
+  "aliases": [
+    "yoga ball",
+    "swiss ball",
+    "balance"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "exercise-ball-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

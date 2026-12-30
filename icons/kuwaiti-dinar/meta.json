@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "kuwaiti-dinar",
+  "component": "KuwaitiDinar",
+  "category": "Money and payments",
+  "aliases": [
+    "kwd",
+    "kuwait currency",
+    "kd"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "kuwaiti-dinar-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

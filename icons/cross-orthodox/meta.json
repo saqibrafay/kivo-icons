@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "cross-orthodox",
+  "component": "CrossOrthodox",
+  "category": "Faith and worship",
+  "aliases": [
+    "eastern orthodox",
+    "russian cross",
+    "christianity"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "cross-orthodox-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

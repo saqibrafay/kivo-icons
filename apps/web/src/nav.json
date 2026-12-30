@@ -1,0 +1,9 @@
+{
+  "Interface": { "Add and remove": "circle-plus", "Alerts": "bell", "Arrows": "arrow-right", "Bookmarks and favourites": "bookmark", "Check and validation": "circle-check", "Dashboard": "layout-dashboard", "Download and upload": "download", "Filter and sort": "filter", "Layout": "layout-two-columns", "Links": "link", "Login and logout": "login", "Menu": "menu", "Mouse and cursor": "cursor", "Search": "search", "Settings": "settings" },
+  "Work and money": { "Business": "briefcase", "Crypto": "bitcoin", "Date and time": "calendar", "Education": "graduation-cap", "Files and folders": "folder", "Legal": "balance-scale", "Money and payments": "wallet", "Notes and tasks": "sticky-note", "Presentation": "presentation", "Shopping": "shopping-bag" },
+  "Design and code": { "AI": "sparkles", "Animation": "keyframe", "Editing": "pencil", "Git": "git-branch", "Hierarchy": "organization-chart", "Letters and numbers": "letter-a-square", "Mathematics": "calculator", "Programming": "code", "Shapes and symbols": "shape-triangle" },
+  "Devices and media": { "Communication": "message", "Devices": "laptop", "Image and camera": "camera", "Media": "play", "Security": "lock", "Wi-Fi and signal": "wifi" },
+  "People and life": { "Awards": "trophy", "Clothing and beauty": "shirt", "Emojis": "face-smile", "Faith and worship": "interfaith", "Games and sports": "football", "Gym and fitness": "dumbbell", "Hands and gestures": "hand-open", "Medical": "stethoscope", "People and users": "user" },
+  "Home and food": { "Food and drink": "apple", "Furniture": "sofa", "Home": "home", "Kitchen": "cooking-pot", "Tools": "hammer" },
+  "World": { "Animals": "cat", "Buildings": "building", "Energy": "lightning", "Maps": "map-pin", "Nature": "tree", "Science": "flask", "Space": "planet", "Transport and logistics": "car", "Weather": "sun" }
+}

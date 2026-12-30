@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "clipboard-right",
+  "component": "ClipboardRight",
+  "category": "Notes and tasks",
+  "aliases": [
+    "clipboard right arrow",
+    "direction",
+    "move",
+    "right clipboard"
+  ],
+  "rtl": "mirror",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "clipboard-right-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}

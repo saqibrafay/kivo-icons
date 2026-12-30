@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "prayer-schedule",
+  "component": "PrayerSchedule",
+  "category": "Faith and worship",
+  "aliases": [
+    "salah times",
+    "daily prayer",
+    "timetable"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "prayer-schedule-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "magic-lamp",
+  "component": "MagicLamp",
+  "category": "Games and sports",
+  "aliases": [
+    "genie",
+    "wish",
+    "oil lamp",
+    "aladdin"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "magic-lamp-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "large-set"
+    }
+  ]
+}

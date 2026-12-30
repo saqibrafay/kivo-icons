@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/icon.schema.json",
+  "id": "book-user",
+  "component": "BookUser",
+  "category": "Education",
+  "aliases": [
+    "book person",
+    "account",
+    "profile",
+    "user book",
+    "contact book",
+    "address book"
+  ],
+  "rtl": "none",
+  "credits": [
+    {
+      "creatorId": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "workId": "book-user-v1",
+      "role": "artwork",
+      "source": "original",
+      "license": "MIT",
+      "change": "family"
+    }
+  ]
+}
