@@ -2,3 +2,5 @@
 *.png binary
 *.woff2 binary
 *.tgz binary
+# Pages written by scripts/naming-test.mjs, not counted in the language label
+naming-test/*.html linguist-generated
