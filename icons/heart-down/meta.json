@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "heart-down",
   "component": "HeartDown",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "heart download",
     "decrease",

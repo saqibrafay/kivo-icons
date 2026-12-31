@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "pin-square",
   "component": "PinSquare",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "box location",
     "place",

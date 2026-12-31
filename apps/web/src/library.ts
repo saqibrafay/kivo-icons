@@ -10,6 +10,8 @@ interface Zip { url: string; bytes: number }
 /** What every page needs: counts, downloads and the icons the landing page shows. The full list loads with the library page. */
 export const library = site as unknown as { version: string; scope: string; assetPrefix: string; zips: Record<'svg' | 'svg-fixed-color' | 'png' | 'android', Zip>; total: number; categories: { name: string; count: number }[]; wall: string[]; icons: Icon[] };
 export const STYLES: Variant[] = ['rounded', 'sharp', 'solid', 'duotone'];
+/** The npm page of one package. */
+export const npm = (id: string) => `https://www.npmjs.com/package/${library.scope}/${id}`;
 export const mb = (z: Zip) => `${(z.bytes / 1048576).toFixed(0)} MB`;
 
 /** Other words people type for the same thing. Tried only when the word itself finds nothing in an icon. */

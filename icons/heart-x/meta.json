@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "heart-x",
   "component": "HeartX",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "heart cancel",
     "delete",

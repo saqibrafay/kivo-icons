@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "stars-three",
   "component": "StarsThree",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "rating",
     "favourites",

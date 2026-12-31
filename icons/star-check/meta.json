@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "star-check",
   "component": "StarCheck",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "star done",
     "approved",

@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "heart-square",
   "component": "HeartSquare",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "box favourite",
     "love",

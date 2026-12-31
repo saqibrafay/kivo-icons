@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "heart-alert",
   "component": "HeartAlert",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "heart warning",
     "problem",

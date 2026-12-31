@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "bookmark-clock",
   "component": "BookmarkClock",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "bookmark pending",
     "scheduled",

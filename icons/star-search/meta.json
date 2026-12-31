@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "star-search",
   "component": "StarSearch",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "star find",
     "look up",

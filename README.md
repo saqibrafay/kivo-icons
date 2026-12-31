@@ -1,6 +1,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg"><img src="brand/logo.svg" alt="Kivo Icons" width="320"></picture>
 
-Original MIT-licensed icons with moving parts. 7,331 icons in four styles, 15 of them animated. Version 0.1.0 is not published yet.
+Original MIT-licensed icons with moving parts. 7,331 icons in four styles, 15 of them animated.
+
+[Website](https://saqibrafay.github.io/kivo-icons/) · [React package](https://www.npmjs.com/package/@kivo-icons/react) · [React Native package](https://www.npmjs.com/package/@kivo-icons/react-native)
+
+```sh
+npm install @kivo-icons/react                                 # React
+npx expo install @kivo-icons/react-native react-native-svg    # Expo and React Native
+```
+
+To work on the icons:
 
 ```sh
 npm install
@@ -43,7 +52,7 @@ In Expo and React Native, import still icons one by one: `import Home from '@kiv
 
 Categories follow the subject, never one country or religion. `drawing/categories.txt` decides where each icon goes. Brand logos are left out because they are other companies' trademarks.
 
-Before publishing:
+Still to check:
 
 - Run the Expo app on an Android and an iOS device, with all 15 motions
 - Compile the Rust example and run the Kotlin Compose one

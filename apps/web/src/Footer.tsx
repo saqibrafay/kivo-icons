@@ -1,5 +1,5 @@
 import mark from '../../../brand/mark.svg?raw';
-import { library, mb } from './library';
+import { library, mb, npm } from './library';
 import { Logo } from './Logo';
 import { ArrowRight, Download } from './ui';
 
@@ -21,7 +21,7 @@ export const Footer = () => (
       <p>{library.total.toLocaleString('en')} icons, four styles, MIT license. Use them in anything you make.</p>
       <div className="actions">
         <a className="solid-button" href="icons">Browse all icons<ArrowRight size={20} /></a>
-        <a className="line-button" href={library.zips.svg.url} download><Download size={20} />Download SVG files</a>
+        <a className="line-button" href={library.zips.svg.url} download><Download size={20} />All SVG files, {mb(library.zips.svg)}</a>
       </div>
     </div>
     <div className="foot-links">
@@ -34,9 +34,9 @@ export const Footer = () => (
     </div>
     <div className="foot-end">
       <a className="foot-logo" href="#top"><Logo /><span className="sr-only">, back to top</span></a>
-      <p>Version {library.version}, not on npm yet</p>
+      <p>Version {library.version}</p>
       <p>Made by Claude Opus 5.6</p>
-      <nav aria-label="Project"><a href="changelog.txt">What changed</a><a href="license.txt">MIT license</a><a href="font-licenses.txt">Font licenses</a></nav>
+      <nav aria-label="Project"><a href="https://github.com/saqibrafay/kivo-icons">GitHub</a><a href={npm('react')}>npm</a><a href="changelog.txt">What changed</a><a href="license.txt">MIT license</a><a href="font-licenses.txt">Font licenses</a></nav>
     </div>
   </footer>
 );

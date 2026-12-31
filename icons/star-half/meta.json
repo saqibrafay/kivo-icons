@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "star-half",
   "component": "StarHalf",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "half rating",
     "partial",

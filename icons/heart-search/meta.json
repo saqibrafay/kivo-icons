@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "heart-search",
   "component": "HeartSearch",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "heart find",
     "look up",

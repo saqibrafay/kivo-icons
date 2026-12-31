@@ -1,7 +1,7 @@
 import { library, type Icon } from './library';
 import type { Look } from './Browser';
 
-export function snippets(icon: Icon, look: Look, inlineSvg: string): { id: string; name: string; note: string; code: string }[] {
+export function snippets(icon: Icon, look: Look, inlineSvg: string): { id: string; name: string; note: string; code: string; install?: string }[] {
   const moving = look.moving;
   const C = icon.component;
   const props = (extra: string[] = []) => [
@@ -18,8 +18,8 @@ export function snippets(icon: Icon, look: Look, inlineSvg: string): { id: strin
   const png = `png/${look.variant}/24/${icon.id}.png`;
   const entry = moving ? '/motion' : '';
   return [
-    { id: 'react', name: 'React', note: 'Not on npm yet. Install the packed file from dist/packages for now.', code: `import { ${C} } from "${library.scope}/react${entry}"\n\n<${C} ${props(motion(look.trigger))} />` },
-    { id: 'expo', name: 'Expo', note: 'Uses react-native-svg, plus Reanimated for motion. Not on npm yet.', code: `${entry ? `import { ${C} } from "${library.scope}/react-native${entry}"` : `import ${C} from "${library.scope}/react-native/icons/${C}"`}\n\n<${C} ${props(motion(look.trigger === 'manual' ? 'manual' : 'press'))} />` },
+    { id: 'react', name: 'React', note: 'Works with React 18 and later.', install: `npm install ${library.scope}/react`, code: `import { ${C} } from "${library.scope}/react${entry}"\n\n<${C} ${props(motion(look.trigger))} />` },
+    { id: 'expo', name: 'Expo', note: 'Uses react-native-svg, plus Reanimated for motion.', install: `npx expo install ${library.scope}/react-native react-native-svg${moving ? ' react-native-reanimated react-native-worklets' : ''}`, code: `${entry ? `import { ${C} } from "${library.scope}/react-native${entry}"` : `import ${C} from "${library.scope}/react-native/icons/${C}"`}\n\n<${C} ${props(motion(look.trigger === 'manual' ? 'manual' : 'press'))} />` },
     { id: 'html', name: 'HTML', note: 'Inherits the text color of whatever surrounds it.', code: inlineSvg },
     { id: 'kotlin', name: 'Kotlin', note: `From the Android files. Copy android/drawable/${drawable}.xml into res/drawable.`, code: `Icon(\n    painter = painterResource(R.drawable.${drawable}),\n    contentDescription = "${title(icon)}",\n    modifier = Modifier.size(${look.size}.dp)\n)` },
     { id: 'python', name: 'Python', note: 'Run from the unpacked PNG files. Their color is fixed.', code: `from PIL import Image\n\nicon = Image.open("${png}").convert("RGBA")\npage.paste(icon, (24, 24), icon)` },

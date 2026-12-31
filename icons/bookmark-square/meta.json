@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "bookmark-square",
   "component": "BookmarkSquare",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "box save",
     "saved",

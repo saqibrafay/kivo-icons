@@ -5,6 +5,7 @@ import type { MotionHandle, Trigger } from '@kivo-icons/react/motion';
 import { ChevronLeft, ChevronRight, Close, Download, Heart } from './ui';
 import { Art, loadIcon, useReady } from './Art';
 import { STYLES, title, type Icon } from './library';
+import { Install } from './Install';
 import { snippets } from './snippets';
 import { Stage } from './Stage';
 
@@ -159,6 +160,7 @@ function Workshop({ icon, shapes, variant, ready, onShape, onPick, say }: Pick<P
             {moving && <label><span>Duration</span><i><input type="range" min="300" max="1600" step="50" value={duration} onChange={(e) => setDuration(+e.target.value)} /><output>{duration}</output></i></label>}
             {moving && <label><span>Plays on</span><select value={trigger} onChange={(e) => setTrigger(e.target.value as Trigger)}><option value="hover">Hover and focus</option><option value="press">Press</option><option value="manual">Button only</option></select></label>}
             {icon.rtl === 'mirror' && <label><span>Right-to-left</span><i><input type="checkbox" checked={rtl} onChange={(e) => setRtl(e.target.checked)} /></i></label>}
+            {!color && <p>SVG and PNG files download in near-black until you pick a color.</p>}
           </fieldset>
           {motion && !moving && <p className="hint">{motion.name} works in the rounded style. <button type="button" onClick={() => onPick('rounded')}>Switch to rounded</button></p>}
           <div className="code">
@@ -171,7 +173,7 @@ function Workshop({ icon, shapes, variant, ready, onShape, onPick, say }: Pick<P
             }}>
               {code.map((c) => <button key={c.id} id={`tab-${c.id}`} type="button" role="tab" aria-selected={c.id === tab} aria-controls="code-panel" tabIndex={c.id === tab ? 0 : -1} onClick={() => setTab(c.id)}>{c.name}</button>)}
             </div>
-            <div id="code-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}><pre tabIndex={0}><code>{active.code}</code></pre><p>{active.note}</p></div>
+            <div id="code-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>{active.install && <Install command={active.install} say={say} />}<pre tabIndex={0}><code>{active.code}</code></pre>{!active.install && <p>{active.note}</p>}</div>
           </div>
         </div>
       </div>

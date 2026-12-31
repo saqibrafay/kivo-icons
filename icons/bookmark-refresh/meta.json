@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "bookmark-refresh",
   "component": "BookmarkRefresh",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "bookmark sync",
     "reload",

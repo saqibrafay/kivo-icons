@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (not published yet)
+## 0.1.0 (31 December 2026)
 
 - 7,331 concepts in four styles, in 63 categories: 2,741 with their own drawing and 4,590 put together from those parts.
 - One Faith and worship category for many religions.

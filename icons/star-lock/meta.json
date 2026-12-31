@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "star-lock",
   "component": "StarLock",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "star private",
     "secure",

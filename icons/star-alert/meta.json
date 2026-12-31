@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "star-alert",
   "component": "StarAlert",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "star warning",
     "problem",

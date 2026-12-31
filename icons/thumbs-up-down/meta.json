@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "thumbs-up-down",
   "component": "ThumbsUpDown",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "mixed opinion",
     "rate this",

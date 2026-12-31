@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "pin-circle",
   "component": "PinCircle",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "round location",
     "place",

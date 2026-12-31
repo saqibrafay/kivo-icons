@@ -43,15 +43,22 @@
 }
 
 
+@media (prefers-contrast: more) {
+  :root,
+  [data-theme="merlot"] { --kivo-muted: #3F3337; --kivo-line: #706064; --kivo-control: #251D20; }
+  [data-theme="fig"] { --kivo-muted: #F0E6EC; --kivo-line: #A898A6; --kivo-control: #FBF5F7; }
+}
+
+
 :root {
   --kivo-font: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
   --kivo-font-code: 'DM Mono', ui-monospace, monospace;
-  --kivo-hero: 64px;
-  --kivo-heading-page: 36px;
-  --kivo-heading-section: 28px;
-  --kivo-body: 16px;
-  --kivo-label: 15px; 
-  --kivo-small: 14px; 
+  --kivo-hero: 4rem;
+  --kivo-heading-page: 2.25rem;
+  --kivo-heading-section: 1.75rem;
+  --kivo-body: 1rem;
+  --kivo-label: 0.9375rem; 
+  --kivo-small: 0.875rem; 
 }
 
 * { box-sizing: border-box; }

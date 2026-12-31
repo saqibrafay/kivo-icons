@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "bookmarks-two",
   "component": "BookmarksTwo",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "saved list",
     "collection",

@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "bookmark-x",
   "component": "BookmarkX",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "bookmark cancel",
     "delete",

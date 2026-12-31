@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "hearts-two",
   "component": "HeartsTwo",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "love",
     "likes",

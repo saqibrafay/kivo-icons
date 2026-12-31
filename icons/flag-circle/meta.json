@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "flag-circle",
   "component": "FlagCircle",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "round report",
     "mark",

@@ -34,14 +34,22 @@
   --kivo-control: #988997;
 }
 
-/* Type: DM Sans for everything people read, DM Mono for code. Regular 400 and Bold 700 only. */
+/* For people who ask their device for more contrast: darker lines and quieter text that is not so quiet. */
+@media (prefers-contrast: more) {
+  :root,
+  [data-theme="merlot"] { --kivo-muted: #3F3337; --kivo-line: #706064; --kivo-control: #251D20; }
+  [data-theme="fig"] { --kivo-muted: #F0E6EC; --kivo-line: #A898A6; --kivo-control: #FBF5F7; }
+}
+
+/* Sizes are in rem, so they follow the text size set in the browser.
+   Type: DM Sans for everything people read, DM Mono for code. Regular 400 and Bold 700 only. */
 :root {
   --kivo-font: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
   --kivo-font-code: 'DM Mono', ui-monospace, monospace;
-  --kivo-hero: 64px;
-  --kivo-heading-page: 36px;
-  --kivo-heading-section: 28px;
-  --kivo-body: 16px;
-  --kivo-label: 15px; /* navigation and buttons, bold */
-  --kivo-small: 14px; /* icon names and code */
+  --kivo-hero: 4rem;
+  --kivo-heading-page: 2.25rem;
+  --kivo-heading-section: 1.75rem;
+  --kivo-body: 1rem;
+  --kivo-label: 0.9375rem; /* navigation and buttons, bold */
+  --kivo-small: 0.875rem; /* icon names and code */
 }

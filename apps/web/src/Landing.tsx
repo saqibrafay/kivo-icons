@@ -8,6 +8,7 @@ import { Art } from './Art';
 import front from './front.json';
 import { library, mb, STYLES, title, type Icon } from './library';
 import { snippets } from './snippets';
+import { Install } from './Install';
 import { Ghosts, Stage } from './Stage';
 import support from './support.json';
 
@@ -45,10 +46,10 @@ function Hero({ say }: { say(m: string): void }) {
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-text">
         <h1 id="hero-title">Icons in <em>motion.</em></h1>
-        <p>Choose an icon, adjust its stroke and preview the animation. {library.total.toLocaleString('en')} original icons for work, travel, food, faith and more, each in four styles.</p>
+        <p>Choose an icon, adjust its stroke and preview the animation. {library.total.toLocaleString('en')} original icons for work, travel, food, faith and more, each in four styles. {moving.length} of them move so far.</p>
         <div className="actions">
           <a className="solid-button" href="icons">Browse all icons<ArrowRight size={20} /></a>
-          <a className="line-button" href={library.zips.svg.url} download>Download SVG files</a>
+          <a className="line-button" href={library.zips.svg.url} download>All SVG files, {mb(library.zips.svg)}</a>
         </div>
         <p className="fact">Free under the MIT license</p>
       </div>
@@ -70,7 +71,7 @@ function Hero({ say }: { say(m: string): void }) {
         <button type="button" className="ghost-button" onClick={copy} aria-label="Copy code"><Copy size={20} /></button>
         <label><span>Stroke</span><input type="range" min="1" max="2" step="0.25" value={stroke} onChange={(e) => setStroke(+e.target.value)} /><output>{stroke}</output></label>
         <span hidden><Art icon={icon} ref={still} strokeWidth={stroke} /></span>
-        <button type="button" className="solid-button" onClick={() => { saveFile(new Blob([clean(still.current!, '#251d20')], { type: 'image/svg+xml' }), `${icon.id}.svg`); say('SVG downloaded'); }}>Download SVG</button>
+        <button type="button" className="solid-button" onClick={() => { saveFile(new Blob([clean(still.current!, '#251d20')], { type: 'image/svg+xml' }), `${icon.id}.svg`); say(`${title(icon.id)} SVG downloaded in near-black`); }}>Download this icon</button>
       </div>
     </section>
   );
@@ -175,6 +176,7 @@ function Platforms({ say }: { say(m: string): void }) {
           ); })}
         </div>
         <div className="use-panel" id="use-panel" role="tabpanel" aria-labelledby={`use-${tab}`}>
+          {active.install && <Install command={active.install} say={say} />}
           <pre tabIndex={0}><code>{active.code}</code></pre>
           <div><p>{active.note}</p><button type="button" className="solid-button" onClick={copy}>Copy {active.name} code</button></div>
         </div>
@@ -197,7 +199,7 @@ const Wall = () => (
     <div className="wall" aria-hidden="true">
       {wall.map((i) => <a key={i.id} href={page(i.id)} tabIndex={-1} title={title(i.id)}><Art icon={i} size={32} /></a>)}
     </div>
-    <div className="actions"><a className="solid-button" href="icons">Open the library<ArrowRight size={20} /></a><a className="line-button" href={library.zips.svg.url} download><Download size={20} />Download SVG files, {mb(library.zips.svg)}</a></div>
+    <div className="actions"><a className="solid-button" href="icons">Open the library<ArrowRight size={20} /></a><a className="line-button" href={library.zips.svg.url} download><Download size={20} />All SVG files, {mb(library.zips.svg)}</a></div>
   </section>
 );
 

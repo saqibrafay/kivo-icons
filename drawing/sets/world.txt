@@ -239,7 +239,7 @@ award-plaque = shield award, recognition, wall : b r 4 3 16 18 1.5 ; k st 12 9 4
 honour-stars = rank, three stars, decoration : b st 12 7.5 4.75 2.2 5 ; b st 6 17 3.75 1.75 5 ; b st 18 17 3.75 1.75 5
 winner-ribbon = rosette, first prize, best : b st 12 9 7 5.5 10 ; k c 12 9 2 ; b p 0.4 8.25 14.5 11.5 16 10.5 21.5 8.5 19.75 6 20.5 ; b p 0.4 15.75 14.5 12.5 16 13.5 21.5 15.5 19.75 18 20.5
 trophy-star = cup, champion, star award : b M7 3.5H17V9.5A5 5 0 0 1 7 9.5Z ; l M7 5.5H3.5C3.5 9 5 10.5 7.25 10.5M17 5.5H20.5C20.5 9 19 10.5 16.75 10.5M12 14.5V18 ; b r 8 18 8 2.75 0.6 ; k st 12 8 2.75 1.3 5
-# Bookmarks and favourites
+# Bookmarks and favorites
 heart-broken = breakup, sad love, split : b M12 20.5C7 16.75 3 13.5 3 9A4.75 4.75 0 0 1 12 6.5 4.75 4.75 0 0 1 21 9C21 13.5 17 16.75 12 20.5Z ; k M12 6.75 9.75 10.5 13.5 12.5 11.5 16.5
 hearts-two = love, likes, couple hearts : b M9 19.5C5 16.5 2.75 14 2.75 11A3.4 3.4 0 0 1 9 9.25 3.4 3.4 0 0 1 15.25 11C15.25 14 13 16.5 9 19.5Z ; l M11 5.5A2.75 2.75 0 0 1 16 5.25 2.75 2.75 0 0 1 21.25 6.5C21.25 9 19.75 10.75 17.75 12.5
 star-half = half rating, partial, review : l st 12 12.75 9.5 4.4 5 ; f M12 4V17.25L7.25 19.75 8.25 14.5 4.25 10.75 9.75 10Z

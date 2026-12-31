@@ -11,7 +11,7 @@
     <script>
       // Links to an icon or a search used to live on this page.
       if (/[?&](icon|q|style|category|motion|saved)=/.test(location.search)) location.replace('icons' + location.search)
-      try { let t = localStorage.getItem('kivo-theme'); if (!['merlot', 'fig'].includes(t)) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'fig' : 'merlot'; document.documentElement.dataset.theme = t } catch { document.documentElement.dataset.theme = 'merlot' }
+      try { let t = localStorage.getItem('kivo-theme'); if (!['merlot', 'fig'].includes(t)) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'fig' : 'merlot'; document.documentElement.dataset.theme = t; if (t === 'fig') document.querySelector('meta[name=theme-color]').content = '#171318' } catch { document.documentElement.dataset.theme = 'merlot' }
     </script>
   </head>
   <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>

@@ -19,7 +19,7 @@ arrow-wave-right< = winding way, flexible path, flow : l M3 14.5C5 8.5 8 8.5 10 
 iteration-loop = run again, repeat cycle, agile sprint : l M3 17.5H9.5M21 17.5H15.5A6.5 6.5 0 1 1 18.4 11.5M14.25 14.75 17 17.5 14.25 20.25
 # Awards
 laurel-branch = victory leaf, olive branch, honour : l M18.5 20.5C11 20 6.5 15 6.5 4 ; b M6.75 9C3.75 8.5 3 6.5 3.25 4.5 5.75 5 7 6.5 6.75 9Z ; b M8 13.5C5 13.75 3.25 12.25 2.75 10.25 5.25 9.75 7.25 11 8 13.5Z ; b M11 17.5C8.5 19 6 18.25 4.75 16.5 6.75 15 9.25 15.25 11 17.5Z ; b M8.25 10.5C7.75 7.75 9 5.75 11 4.75 12 7 11 9.5 8.25 10.5Z ; b M10.75 15C10.5 12 12.25 10.25 14.5 9.75 15 12.25 13.5 14.5 10.75 15Z
-# Bookmarks and favourites
+# Bookmarks and favorites
 thumbs-up-down = mixed opinion, rate this, like or dislike : b M5.5 6.5 7.75 2.75A1.4 1.4 0 0 1 9.15 4.15V5.75H10.25A1.5 1.5 0 0 1 11.7 7.6L11.1 10.1A1.5 1.5 0 0 1 9.65 11.25H5.5Z ; l M2.75 6.5V11.25 ; b M18.5 17.5 16.25 21.25A1.4 1.4 0 0 1 14.85 19.85V18.25H13.75A1.5 1.5 0 0 1 12.3 16.4L12.9 13.9A1.5 1.5 0 0 1 14.35 12.75H18.5Z ; l M21.25 17.5V12.75
 # Buildings
 pavilion = gazebo, garden shelter, bandstand : b M2.75 9.75C6.75 9 10.5 7.25 12 3.25 13.5 7.25 17.25 9 21.25 9.75Z ; l M5.25 9.75V20.5M18.75 9.75V20.5M2.75 20.5H21.25 ; l M5.25 16H9.5V20.5M18.75 16H14.5V20.5

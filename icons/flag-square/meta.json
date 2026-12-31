@@ -2,7 +2,7 @@
   "$schema": "../../schema/icon.schema.json",
   "id": "flag-square",
   "component": "FlagSquare",
-  "category": "Bookmarks and favourites",
+  "category": "Bookmarks and favorites",
   "aliases": [
     "box report",
     "mark",

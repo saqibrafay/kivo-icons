@@ -18,7 +18,7 @@ Alerts : bell info question warning sos megaphone ambulance-siren
 Animation : loader
 Arrows : refresh collapse expand undo redo roundabout turn-* u-turn route-fork arrows-* swap*
 Awards : medal podium ribbon-award trophy crown certificate
-Bookmarks and favourites : bookmark heart star
+Bookmarks and favorites : bookmark heart star
 Buildings : apartment building castle hospital school hut igloo library-building windmill barn hotel lighthouse bridge taj-mahal eiffel-tower pyramids statue-of-liberty colosseum stadium factory storefront-stall store bank garage
 Business : price-tag-off growth goal briefcase
 Check and validation : check verified checklist

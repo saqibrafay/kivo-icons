@@ -145,7 +145,7 @@ export function Library({ say, message }: { say(m: string): void; message: strin
           <button type="button" className="line-button small browse" onClick={() => setDrawer(true)}><Menu size={20} />Browse categories</button>
           <div className="looks" role="group" aria-label="Style">{STYLES.map((s) => <button key={s} type="button" aria-pressed={f.style === s} onPointerEnter={() => { loadStyle(s, drawn).catch(() => {}); }} onClick={() => patch({ style: s })}><Heart size={20} variant={s} />{title(s)}</button>)}</div>
         </div>
-        <div>
+        <div id="icons" tabIndex={-1}>
           {shown.length ? (
             groups.map(({ name, list }) => { const end = upTo(name, list), left = list.length - end; return (
               <section className="group" key={name} aria-label={name}>
