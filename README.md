@@ -92,6 +92,10 @@ No npm needed. Each ZIP holds every icon in all four styles.
 | [PNG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-png.zip) | Documents, slides and desktop apps |
 | [Android](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-android.zip) | Kotlin and Java apps, as vector drawables |
 
+## Company logos
+
+Kivo has no company logos, such as GitHub or WhatsApp. They belong to their companies, so an MIT license can't cover them. Find them on [Simple Icons](https://simpleicons.org/) or the company's own brand page.
+
 ## Help and license
 
 Found a wrong or missing icon? [Open an issue](https://github.com/saqibrafay/kivo-icons/issues). To change the icons yourself, read [CONTRIBUTING.md](CONTRIBUTING.md), which also lists what has been tested.

@@ -49,7 +49,7 @@ How the 7,331 are made up: 2,741 have their own drawing. The other 4,590 are put
 
 In Expo and React Native, import still icons one by one: `import Home from '@kivo-icons/react-native/icons/Home'`. Metro keeps all 7,331 icons (about 28 MB) when they come from the package root.
 
-Categories follow the subject, never one country or religion. `drawing/categories.txt` decides where each icon goes. Brand logos are left out because they are other companies' trademarks.
+Categories follow the subject, never one country or religion. `drawing/categories.txt` decides where each icon goes. Company logos are left out because they are other companies' trademarks, so please don't send any. The site and README point to [Simple Icons](https://simpleicons.org/) instead.
 
 ## Still to check
 

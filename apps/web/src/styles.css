@@ -309,6 +309,8 @@ html:has(.work[open]) #root > .toast { visibility: hidden; }
 pre { margin: 0; color: var(--kivo-action); padding: 20px 24px; height: 168px; overflow: auto; font: 400 var(--kivo-small)/1.65 var(--kivo-font-code); white-space: pre-wrap; overflow-wrap: anywhere; }
 pre:focus-visible { outline-offset: -3px; }
 .code p { color: var(--kivo-muted); padding: 0 20px 14px; font-size: var(--kivo-small); }
+.logo-note { max-width: 44rem; margin: 0 0 24px; padding: 14px 18px; border: 1px solid var(--kivo-line); border-radius: 12px; line-height: 1.5; }
+.logo-note a { color: inherit; font-weight: 700; text-underline-offset: 4px; }
 .empty { display: grid; justify-items: start; gap: 24px; padding: 40px 0 96px; font-size: var(--kivo-heading-section); font-weight: 700; line-height: 1.2; }
 .empty button { font-size: var(--kivo-label); }
 
@@ -335,6 +337,7 @@ footer li span { flex: none; color: #f0b6c5; font-variant-numeric: tabular-nums;
 .foot-logo .logo svg { height: 32px; }
 .foot-end nav { display: flex; flex-wrap: wrap; gap: 0 24px; margin-left: auto; }
 .foot-end nav a { display: flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; }
+.foot-end p a { display: inline-block; padding: 11px 0; color: #fff; text-underline-offset: 5px; }
 .foot-end nav svg { display: block; width: 1.25rem; height: 1.25rem; }
 .foot-end nav a:nth-child(-n + 2) svg { width: 1.125rem; height: 1.125rem; }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 4; background: #251d20; color: #fff; padding: 12px 24px; border-radius: 24px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.3); }

@@ -11,6 +11,10 @@ interface Zip { url: string; bytes: number }
 export const library = site as unknown as { version: string; scope: string; assetPrefix: string; zips: Record<'svg' | 'svg-fixed-color' | 'png' | 'android', Zip>; total: number; categories: { name: string; count: number }[]; wall: string[]; icons: Icon[] };
 export const STYLES: Variant[] = ['rounded', 'sharp', 'solid', 'duotone'];
 /** The npm page of one package. */
+// Company logos belong to their owners, so the library has none. A search for one says where to look instead.
+export const LOGOS = 'https://simpleicons.org/';
+const COMPANIES = new Set('logo logos brand brands github gitlab google gmail chrome android whatsapp facebook meta instagram messenger threads twitter youtube tiktok snapchat telegram discord slack linkedin pinterest reddit chatgpt openai claude anthropic gemini copilot microsoft windows amazon aws netflix spotify figma adobe photoshop dribbble behance notion zoom paypal stripe visa mastercard uber airbnb shopify wordpress vercel netlify docker react nodejs npm python javascript typescript linux ubuntu firefox samsung nike tesla'.split(' '));
+export const asksForLogo = (query: string) => query.toLowerCase().split(/\s+/).some((w) => COMPANIES.has(w));
 export const npm = (id: string) => `https://www.npmjs.com/package/${library.scope}/${id}`;
 export const mb = (z: Zip) => `${(z.bytes / 1048576).toFixed(0)} MB`;
 

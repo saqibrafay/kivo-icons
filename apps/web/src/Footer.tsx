@@ -2,7 +2,7 @@ import mark from '../../../brand/mark.svg?raw';
 import changes from '../../../icons/list-check/rounded.svg?raw';
 import license from '../../../icons/certificate/rounded.svg?raw';
 import letters from '../../../icons/text/rounded.svg?raw';
-import { library, mb, npm } from './library';
+import { library, LOGOS, mb, npm } from './library';
 import { Logo } from './Logo';
 import { ArrowRight, Download } from './ui';
 
@@ -49,6 +49,7 @@ export const Footer = () => (
     <div className="foot-end">
       <a className="foot-logo" href="#top"><Logo /><span className="sr-only">, back to top</span></a>
       <p>Version {library.version}</p>
+      <p>Company logos? Try <a href={LOGOS}>Simple Icons</a></p>
       <nav aria-label="Project">{project.map(([text, href, icon]) => <a key={text} href={href}><span aria-hidden="true" dangerouslySetInnerHTML={{ __html: icon }} />{text}</a>)}</nav>
     </div>
   </footer>

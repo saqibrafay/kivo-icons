@@ -6,7 +6,7 @@ import { Panel, Tile } from './Browser';
 import { loadStyle } from './Art';
 import list from './generated/index.json';
 import nav from './generated/nav.json';
-import { closest, rank, STYLES, title, type Icon } from './library';
+import { asksForLogo, LOGOS, closest, rank, STYLES, title, type Icon } from './library';
 import { categories, Drawer, Sidebar, type View } from './Sidebar';
 import { store } from './store';
 
@@ -145,6 +145,7 @@ export function Library({ say, message }: { say(m: string): void; message: strin
           <button type="button" className="line-button small browse" onClick={() => setDrawer(true)}><Menu size={20} />Browse categories</button>
           <div className="looks" role="group" aria-label="Style">{STYLES.map((s) => <button key={s} type="button" aria-pressed={f.style === s} onPointerEnter={() => { loadStyle(s, drawn).catch(() => {}); }} onClick={() => patch({ style: s })}><Heart size={20} variant={s} />{title(s)}</button>)}</div>
         </div>
+        {q && !f.saved && asksForLogo(q) && <p className="logo-note">Kivo has no company logos, because they belong to their companies. Find them on <a href={LOGOS}>Simple Icons</a> or the company’s own brand page.</p>}
         <div id="icons" tabIndex={-1}>
           {shown.length ? (
             groups.map(({ name, list }) => { const end = upTo(name, list), left = list.length - end; return (
@@ -159,7 +160,7 @@ export function Library({ say, message }: { say(m: string): void; message: strin
               </section>
             ); })
           ) : (
-            <div className="empty"><p>{f.saved && !saved.length ? 'Nothing saved yet. Use the heart on any icon.' : 'No icon matches. Try a simpler word.'}</p><button type="button" className="line-button" onClick={() => patch(clear)}>Clear filters</button></div>
+            <div className="empty"><p>{f.saved && !saved.length ? 'Nothing saved yet. Use the heart on any icon.' : asksForLogo(q) ? 'No icon matches.' : 'No icon matches. Try a simpler word.'}</p><button type="button" className="line-button" onClick={() => patch(clear)}>Clear filters</button></div>
           )}
         </div>
       </div>
