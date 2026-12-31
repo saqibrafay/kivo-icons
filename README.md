@@ -96,4 +96,4 @@ No npm needed. Each ZIP holds every icon in all four styles.
 
 Found a wrong or missing icon? [Open an issue](https://github.com/saqibrafay/kivo-icons/issues). To change the icons yourself, read [CONTRIBUTING.md](CONTRIBUTING.md), which also lists what has been tested.
 
-Free for personal and commercial work under the [MIT license](LICENSE). Drawn by Claude Opus 5.6.
+Free for personal and commercial work under the [MIT license](LICENSE).
