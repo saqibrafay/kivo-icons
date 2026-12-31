@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-page="icons">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>All icons, Kivo Icons</title>
+    <meta name="description" content="Original, MIT-licensed icons with moving parts, for React, Expo, Android and any language that reads SVG or PNG." />
+    <meta name="theme-color" content="#faf7f1" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./app-icon.png" />
+    <script>
+      // Old links end in .html; the page is now called /icons.
+      if (location.protocol !== 'file:' && location.pathname.endsWith('/icons.html')) history.replaceState(history.state, '', 'icons' + location.search + location.hash)
+      try { let t = localStorage.getItem('kivo-theme'); if (!['merlot', 'fig'].includes(t)) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'fig' : 'merlot'; document.documentElement.dataset.theme = t; if (t === 'fig') document.querySelector('meta[name=theme-color]').content = '#171318' } catch { document.documentElement.dataset.theme = 'merlot' }
+    </script>
+    <script type="module" crossorigin src="./assets/main-DjND1S85.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-yUnAyMNS.css">
+  </head>
+  <body><div id="root"></div></body>
+</html>
