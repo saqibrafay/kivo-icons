@@ -11,6 +11,7 @@
     "draw": "node drawing/build.mjs",
     "check": "node scripts/build.mjs --check",
     "test": "node --test scripts/*.test.mjs",
+    "readme-art": "node scripts/readme-art.mjs",
     "sheet": "node scripts/contact-sheet.mjs",
     "naming-test": "node scripts/naming-test.mjs",
     "build": "npm run build:assets && npm run build:packages && npm run build -w apps/web",

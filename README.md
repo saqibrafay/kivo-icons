@@ -1,62 +1,86 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg"><img src="brand/logo.svg" alt="Kivo Icons" width="320"></picture>
+<a href="https://saqibrafay.github.io/kivo-icons/"><img src="brand/readme/banner.svg" alt="Kivo Icons, with fifteen moving icons" width="100%"></a>
 
-Original MIT-licensed icons with moving parts. 7,331 icons in four styles, 15 of them animated.
+<h3 align="center">7,331 free icons in four styles, for web, iOS and Android</h3>
 
-[Website](https://saqibrafay.github.io/kivo-icons/) · [React package](https://www.npmjs.com/package/@kivo-icons/react) · [React Native package](https://www.npmjs.com/package/@kivo-icons/react-native)
+<p align="center">
+  <a href="https://saqibrafay.github.io/kivo-icons/icons"><b>Browse the icons</b></a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#make-them-move">Motion</a> &nbsp;·&nbsp;
+  <a href="#download-the-files">Downloads</a>
+</p>
+
+## Install
+
+**React**
 
 ```sh
-npm install @kivo-icons/react                                 # React
-npx expo install @kivo-icons/react-native react-native-svg    # Expo and React Native
+npm install @kivo-icons/react
 ```
 
-To work on the icons:
+**Expo and React Native**
 
 ```sh
-npm install
-npm run draw             # icons/: redraw everything in drawing/, or only the ids you add
-npm run build:assets     # dist/: one ZIP each for SVG, fixed-color SVG, PNG and Android, plus checksums
-npm run build:packages   # React and React Native packages (the second needs examples/expo-app installed)
-npm run dev              # website at http://localhost:5199
-npm test                 # source, motion, canvas, component and reproducibility tests
-npm run test:package     # packed React install in an empty project
-npm run sheet            # review/: contact sheets of the drawn icons at 16, 20, 24 and 32 px
+npx expo install @kivo-icons/react-native react-native-svg
 ```
 
-| Folder | What it holds |
+## Use an icon
+
+```jsx
+import { Wallet } from '@kivo-icons/react';
+
+<Wallet size={32} variant="duotone" color="#881C3B" />
+```
+
+Leave out `color` and the icon takes the color of the text around it. In React Native, import still icons one at a time so your app stays small:
+
+```jsx
+import Wallet from '@kivo-icons/react-native/icons/Wallet';
+```
+
+## Four styles
+
+Every icon comes in all four. Change one with `variant`.
+
+<table>
+<tr>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/readme/rounded-dark.svg"><img src="brand/readme/rounded-light.svg" alt="Six icons in the rounded style" width="200"></picture><br><b>Rounded</b></td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/readme/sharp-dark.svg"><img src="brand/readme/sharp-light.svg" alt="Six icons in the sharp style" width="200"></picture><br><b>Sharp</b></td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/readme/solid-dark.svg"><img src="brand/readme/solid-light.svg" alt="Six icons in the solid style" width="200"></picture><br><b>Solid</b></td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/readme/duotone-dark.svg"><img src="brand/readme/duotone-light.svg" alt="Six icons in the duotone style" width="200"></picture><br><b>Duotone</b></td>
+</tr>
+</table>
+
+## Make them move
+
+The banner above is made of real Kivo motions. The bell swings, the lid lifts and the card slides into the wallet, because each part moves on its own.
+
+```jsx
+import { Bell } from '@kivo-icons/react/motion';
+
+<Bell size={32} animation="ring" trigger="hover" />
+```
+
+15 icons move so far, all in the rounded style. They stay still for people who turn on reduced motion. In React Native, motion also needs `react-native-reanimated` and `react-native-worklets`.
+
+## Something for every screen
+
+<a href="https://saqibrafay.github.io/kivo-icons/icons"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/readme/wall-dark.svg"><img src="brand/readme/wall-light.svg" alt="Sixty-four Kivo icons, from alerts and money to animals and weather" width="100%"></picture></a>
+
+<p align="center"><a href="https://saqibrafay.github.io/kivo-icons/icons"><b>Search all 7,331 icons</b></a></p>
+
+## Download the files
+
+No npm needed. Each ZIP holds every icon in all four styles.
+
+| File | Best for |
 | --- | --- |
-| `icons/` | Four SVGs and metadata per concept. Edit the first 100 here |
-| `drawing/` | Shape descriptions and the generator for every icon after the first 100. Edit those here |
-| `motion/` | Named timelines, pivots and keyframes. Edit motion here |
-| `schema/` | JSON schemas for icons, motions and the catalog |
-| `scripts/` | Validator, generator and tests |
-| `runtime/` | Motion maths shared with React Native |
-| `packages/` | Optional React and React Native components |
-| `apps/web/` | The website: landing page (`index.html`) and library (`icons.html`, opened as `/icons`). The host has to answer `/icons` with `icons.html`: Netlify, Cloudflare Pages and GitHub Pages do, Vercel needs `cleanUrls` |
-| `brand/` | Logo, colors, type sizes and the identity table (`identity.md`) |
-| `naming-test/` | Page that asks people to name unlabeled icons, and a results page |
-| `examples/` | HTML, Python, Java, Rust, Kotlin and Expo |
+| [SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-svg.zip) | Websites. Takes the color of your text |
+| [Fixed-color SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-svg-fixed-color.zip) | Figma and other design tools |
+| [PNG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-png.zip) | Documents, slides and desktop apps |
+| [Android](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-android.zip) | Kotlin and Java apps, as vector drawables |
 
-SVG sources allow only `svg > g[id] > path`. Anything else fails the build.
+## Help and license
 
-## Status
+Found a wrong or missing icon? [Open an issue](https://github.com/saqibrafay/kivo-icons/issues). To change the icons yourself, read [CONTRIBUTING.md](CONTRIBUTING.md), which also lists what has been tested.
 
-Done: 7,331 concepts, 29,324 drawings, 15 motions, generator, website, React and React Native packages.
-
-Tested: every drawing in the React and React Native components renders like its source SVG (React Native through web stand-ins, not on a device), no drawing or motion leaves the canvas, all 29,324 Android drawables compile, and the Expo app bundles for Android and iOS.
-
-`saudi-riyal` and `dirham` are our own drawings of the official currency signs, following the Saudi Central Bank's guide for font designers and the Central Bank of the UAE's guideline (version 1.0). `dirham` has no second tone in duotone, because the UAE rules out decorative changes. Those guides do not mention icon sets or a license: get written confirmation before a public release. The Omani rial is only a letter label (`label-omr`).
-
-How the 7,331 are made up: 2,741 have their own drawing. The other 4,590 are put together from our own parts: 2,500 are an icon with an action sign (plus, check, off line and so on), letters, numbers, arrows and shapes, and 2,090 are a frame with a small sign inside, an object with a badge, a face, a sky or a file label. Only the first 100 have been reviewed one by one at every size.
-
-In Expo and React Native, import still icons one by one: `import Home from '@kivo-icons/react-native/icons/Home'`. Metro keeps all 7,331 icons (about 28 MB) when they come from the package root.
-
-Categories follow the subject, never one country or religion. `drawing/categories.txt` decides where each icon goes. Brand logos are left out because they are other companies' trademarks.
-
-Still to check:
-
-- Run the Expo app on an Android and an iOS device, with all 15 motions
-- Compile the Rust example and run the Kotlin Compose one
-- Ask five people to name the specialist icons without labels: send them `naming-test/icon-naming-test.html`, then paste their replies into `naming-test/results.html`. Run `npm run naming-test` after changing a drawing
-- Ask knowledgeable people from each religion to review the Faith and worship icons
-- Compare one Lottie export and one sprite sheet for Wallet
-- Search trademark registries (see `docs/name-check.md`)
+Free for personal and commercial work under the [MIT license](LICENSE). Drawn by Claude Opus 5.6.
