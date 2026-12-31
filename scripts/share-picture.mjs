@@ -24,7 +24,7 @@ h1{position:absolute;left:68px;top:200px;font-size:112px;line-height:1.02;letter
 p{position:absolute;left:72px;bottom:72px;font-size:36px;line-height:1.35;color:#FFD9E3}
 .art{position:absolute;left:620px;top:0;width:580px;height:630px}
 </style><div class="logo">${read('brand/logo-white.svg').replace('width="641" height="144"', 'width="100%"')}</div>
-<h1>Icons in<br>motion.</h1><p>${total} free icons in four styles<br>for React, Expo and Android</p>
+<h1>Icons in<br>motion.</h1><p>${total} free icons in four styles<br>for every programming language</p>
 <svg class="art" viewBox="0 0 580 630"><defs><pattern id="g" width="24.17" height="24.17" patternUnits="userSpaceOnUse" x="0" y="25"><path d="M24.17 0H0V24.17" fill="none" stroke="#fff" stroke-opacity=".1"/></pattern><linearGradient id="f"><stop offset="0" stop-color="#000"/><stop offset=".28" stop-color="#fff"/></linearGradient><mask id="m"><rect width="580" height="630" fill="url(#f)"/></mask></defs>
 <rect width="580" height="630" fill="url(#g)" mask="url(#m)"/>
 <svg x="10" y="40" width="540" height="540" viewBox="0 0 24 24" overflow="visible" fill="none" stroke="#FFC2D3" stroke-linecap="round" stroke-linejoin="round">${trails}<g stroke="#fff">${pose(0.12, 1.5, 1)}</g></svg></svg>`;

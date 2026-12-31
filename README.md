@@ -1,6 +1,6 @@
 <a href="https://saqibrafay.github.io/kivo-icons/"><img src="brand/readme/banner.svg" alt="Kivo Icons, with fifteen moving icons" width="100%"></a>
 
-<h3 align="center">7,331 free icons in four styles, for web, iOS and Android</h3>
+<h3 align="center">7,331 free icons in four styles, for every programming language</h3>
 
 <p align="center">
   <a href="https://saqibrafay.github.io/kivo-icons/icons"><b>Browse the icons</b></a> &nbsp;·&nbsp;
@@ -36,6 +36,19 @@ Leave out `color` and the icon takes the color of the text around it. In React N
 ```jsx
 import Wallet from '@kivo-icons/react-native/icons/Wallet';
 ```
+
+## Any other language
+
+If your language can open an SVG or PNG file, it can use Kivo. [Download the files](#download-the-files), then:
+
+| Language | Use |
+| --- | --- |
+| HTML and CSS | Paste the SVG into the page. It takes the color of your text |
+| Vue, Svelte, Angular and others | The same SVG, inside your own component |
+| Kotlin and Java on Android | The Android drawables, in `res/drawable` |
+| Python, Java, Rust, C#, Go, PHP and others | The PNG files, or SVG if your toolkit reads it |
+
+Ready-made examples for HTML, Python, Java, Rust, Kotlin and Expo are in [examples](examples). Every icon on the [website](https://saqibrafay.github.io/kivo-icons/icons) also has code to copy.
 
 ## Four styles
 
