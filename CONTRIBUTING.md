@@ -13,6 +13,7 @@ npm run dev              # website at http://localhost:5199
 npm test                 # source, motion, canvas, component and reproducibility tests
 npm run test:package     # packed React install in an empty project
 npm run readme-art       # brand/readme/: the pictures in README.md
+npm run share-picture    # apps/web/public/share.png: the picture shown when a link is shared (needs Chrome)
 npm run sheet            # review/: contact sheets of the drawn icons at 16, 20, 24 and 32 px
 ```
 
