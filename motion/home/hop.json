@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "home",
+  "id": "hop",
+  "name": "Hop",
+  "description": "The house hops and lands with a tiny second bounce.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "house",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.32,
+          "value": -2
+        },
+        {
+          "at": 0.62,
+          "value": 0
+        },
+        {
+          "at": 0.8,
+          "value": -0.6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "door",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.32,
+          "value": -2
+        },
+        {
+          "at": 0.62,
+          "value": 0
+        },
+        {
+          "at": 0.8,
+          "value": -0.6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

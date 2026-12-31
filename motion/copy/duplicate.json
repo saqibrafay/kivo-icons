@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "copy",
+  "id": "duplicate",
+  "name": "Duplicate",
+  "description": "The front sheet slides back over the other and out again.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "front",
+      "property": "rotate",
+      "pivot": [
+        212,
+        -188
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.45,
+          "value": 0.45
+        },
+        {
+          "at": 0.8,
+          "value": -0.14
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

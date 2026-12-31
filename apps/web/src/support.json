@@ -2,7 +2,7 @@
   {
     "platform": "React on web",
     "uses": "Component",
-    "motion": "15 motions",
+    "motion": "65 motions",
     "status": "Tested from a packed install",
     "ok": true
   },
@@ -37,7 +37,7 @@
   {
     "platform": "Expo on Android and iOS",
     "uses": "Component",
-    "motion": "15 motions",
+    "motion": "65 motions",
     "status": "Bundles, not run on a device yet",
     "ok": false
   },

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "credit-card",
+  "id": "swipe",
+  "name": "Swipe",
+  "description": "The card slides back and forth as if through a reader.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "card",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.75
+        },
+        {
+          "at": 0.7,
+          "value": 1.75
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "stripe",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.75
+        },
+        {
+          "at": 0.7,
+          "value": 1.75
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "number",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.75
+        },
+        {
+          "at": 0.7,
+          "value": 1.75
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

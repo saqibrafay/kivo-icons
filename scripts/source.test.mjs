@@ -17,16 +17,23 @@ const sandbox = (edit) => {
 };
 
 const { icons, errors } = loadSource();
-test('at least 6,000 concepts in four styles, 15 motions, and no empty category', () => {
+test('at least 6,000 concepts in four styles, 65 motions, and no empty category', () => {
   assert.deepEqual(errors, []);
   assert.ok(icons.length >= 6000, `${icons.length} concepts`);
-  assert.equal(icons.flatMap((i) => i.motions).length, 15);
+  assert.equal(icons.flatMap((i) => i.motions).length, 65);
   const { enum: categories } = JSON.parse(fs.readFileSync('schema/icon.schema.json', 'utf8')).properties.category;
   for (const c of categories) assert.ok(icons.some((i) => i.category === c), `${c} is empty`);
   for (const i of icons) assert.deepEqual(Object.keys(i.variants), STYLES);
 });
 // Component files are named PineCone.ts and Pinecone.ts: Windows and macOS cannot keep both.
 const clashes = (ids) => { const seen = new Map(); return ids.filter((id) => { const k = id.replaceAll('-', ''), old = seen.has(k); seen.set(k, id); return old; }); };
+test('both npm pages list every motion', () => {
+  const rows = fs.readdirSync('motion').map((id) => `${JSON.parse(fs.readFileSync(`icons/${id}/meta.json`, 'utf8')).component} | \`${fs.readdirSync(`motion/${id}`)[0].replace('.json', '')}\``);
+  for (const p of ['react', 'react-native']) {
+    const page = fs.readFileSync(`packages/${p}/README.md`, 'utf8');
+    assert.deepEqual(rows.filter((r) => !page.includes(`| ${r} |`)), [], p);
+  }
+});
 test('no two names differ only by a hyphen', () => {
   assert.deepEqual(clashes(['pine-cone', 'home', 'pinecone']), ['pinecone']);
   assert.deepEqual(clashes(icons.map((i) => i.id)), []);

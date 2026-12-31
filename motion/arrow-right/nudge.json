@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "arrow-right",
+  "id": "nudge",
+  "name": "Nudge",
+  "description": "The arrow steps back and points the way.",
+  "duration": 600,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shaft",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.5
+        },
+        {
+          "at": 0.65,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.5
+        },
+        {
+          "at": 0.65,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "check",
+  "id": "pop",
+  "name": "Pop",
+  "description": "The tick shrinks, pops and settles.",
+  "duration": 500,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "check",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.3,
+          "value": 0.72
+        },
+        {
+          "at": 0.68,
+          "value": 1.12
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "upload",
+  "id": "lift",
+  "name": "Lift",
+  "description": "The arrow dips into the tray, shoots up and settles.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "arrow",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.28,
+          "value": 1.5
+        },
+        {
+          "at": 0.62,
+          "value": -2
+        },
+        {
+          "at": 0.82,
+          "value": 0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

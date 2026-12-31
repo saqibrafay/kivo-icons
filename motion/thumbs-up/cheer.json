@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "thumbs-up",
+  "id": "cheer",
+  "name": "Cheer",
+  "description": "The thumb swings up twice.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "rotate",
+      "pivot": [
+        5,
+        20
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.28,
+          "value": -12
+        },
+        {
+          "at": 0.5,
+          "value": 3
+        },
+        {
+          "at": 0.72,
+          "value": -6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-2",
+      "property": "rotate",
+      "pivot": [
+        5,
+        20
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.28,
+          "value": -12
+        },
+        {
+          "at": 0.5,
+          "value": 3
+        },
+        {
+          "at": 0.72,
+          "value": -6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

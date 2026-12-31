@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "sun",
+  "id": "shine",
+  "name": "Shine",
+  "description": "The rays draw in and burst out.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-2",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.87
+        },
+        {
+          "at": 0.7,
+          "value": 1.13
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "part": "shape-1",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.92
+        },
+        {
+          "at": 0.7,
+          "value": 1.03
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

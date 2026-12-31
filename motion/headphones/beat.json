@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "headphones",
+  "id": "beat",
+  "name": "Beat",
+  "description": "The two cups pulse one after the other.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-2",
+      "property": "scale",
+      "pivot": [
+        5.25,
+        17
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.2,
+          "value": 1.2
+        },
+        {
+          "at": 0.4,
+          "value": 1
+        },
+        {
+          "at": 0.6,
+          "value": 1.2
+        },
+        {
+          "at": 0.8,
+          "value": 1
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "part": "shape-3",
+      "property": "scale",
+      "pivot": [
+        18.75,
+        17
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.2,
+          "value": 1
+        },
+        {
+          "at": 0.4,
+          "value": 1.2
+        },
+        {
+          "at": 0.6,
+          "value": 1
+        },
+        {
+          "at": 0.8,
+          "value": 1.2
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

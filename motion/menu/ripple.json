@@ -1,0 +1,98 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "menu",
+  "id": "ripple",
+  "name": "Ripple",
+  "description": "The three lines slide across one after another.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "top",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": 2
+        },
+        {
+          "at": 0.62,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "middle",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.14,
+          "value": 0
+        },
+        {
+          "at": 0.44,
+          "value": 2
+        },
+        {
+          "at": 0.76,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "bottom",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.28,
+          "value": 0
+        },
+        {
+          "at": 0.6,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

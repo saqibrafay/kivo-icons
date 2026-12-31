@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "cloud",
+  "id": "drift",
+  "name": "Drift",
+  "description": "The cloud drifts one way and back.",
+  "duration": 1200,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "cloud",
+      "property": "translateX",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.5
+        },
+        {
+          "at": 0.7,
+          "value": 1.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

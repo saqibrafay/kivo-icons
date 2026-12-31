@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "chart-bar",
+  "id": "grow",
+  "name": "Grow",
+  "description": "The bars sink behind the baseline and rise again one after another.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-2",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": 6
+        },
+        {
+          "at": 0.75,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-3",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.1,
+          "value": 0
+        },
+        {
+          "at": 0.42,
+          "value": 9
+        },
+        {
+          "at": 0.88,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-4",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.22,
+          "value": 0
+        },
+        {
+          "at": 0.54,
+          "value": 7
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "rounded": {
+      "shape-2": {
+        "paths": [
+          "M5.5 11H8a0.5 0.5 0 0 1 0.5 0.5V20a0.5 0.5 0 0 1 -0.5 0.5H5.5a0.5 0.5 0 0 1 -0.5 -0.5V11.5a0.5 0.5 0 0 1 0.5 -0.5Z"
+        ],
+        "clip": "M0 0H24V21.35H0Z"
+      },
+      "shape-3": {
+        "paths": [
+          "M10.75 4H13.25a0.5 0.5 0 0 1 0.5 0.5V20a0.5 0.5 0 0 1 -0.5 0.5H10.75a0.5 0.5 0 0 1 -0.5 -0.5V4.5a0.5 0.5 0 0 1 0.5 -0.5Z"
+        ],
+        "clip": "M0 0H24V21.35H0Z"
+      },
+      "shape-4": {
+        "paths": [
+          "M16 8H18.5a0.5 0.5 0 0 1 0.5 0.5V20a0.5 0.5 0 0 1 -0.5 0.5H16a0.5 0.5 0 0 1 -0.5 -0.5V8.5a0.5 0.5 0 0 1 0.5 -0.5Z"
+        ],
+        "clip": "M0 0H24V21.35H0Z"
+      }
+    }
+  }
+}

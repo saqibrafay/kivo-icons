@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "camera",
+  "id": "shutter",
+  "name": "Shutter",
+  "description": "The lens closes for a moment and the body gives a small press.",
+  "duration": 600,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "lens",
+      "property": "scale",
+      "pivot": [
+        12,
+        13
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.45
+        },
+        {
+          "at": 0.7,
+          "value": 1.12
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "part": "body",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.96
+        },
+        {
+          "at": 0.7,
+          "value": 1.01
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

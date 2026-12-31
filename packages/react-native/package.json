@@ -1,6 +1,6 @@
 {
   "name": "@kivo-icons/react-native",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Kivo Icons for React Native and Expo: static components with an optional Reanimated entry point",
   "license": "MIT",
   "homepage": "https://saqibrafay.github.io/kivo-icons/",

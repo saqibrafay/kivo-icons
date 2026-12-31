@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "moon",
+  "id": "rock",
+  "name": "Rock",
+  "description": "The moon rocks like a cradle.",
+  "duration": 1100,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -16
+        },
+        {
+          "at": 0.65,
+          "value": 10
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

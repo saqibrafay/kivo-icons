@@ -6,6 +6,6 @@
   ],
   "samples": ["auto-rickshaw", "chai", "owl", "guitar", "camera", "shield"],
   "shows": ["wallet", "trash", "qibla-compass", "lock", "market-order"],
-  "lead": ["bell", "wallet", "auto-rickshaw", "qibla-compass", "prayer-beads", "market-order", "bank-transfer", "portfolio-allocation"],
+  "lead": ["bell", "wallet", "gift", "auto-rickshaw", "settings", "qibla-compass", "camera", "prayer-beads", "market-order", "rocket", "bank-transfer", "hourglass", "portfolio-allocation", "chart-bar", "sun"],
   "wall": 160
 }

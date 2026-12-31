@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "candle",
+  "id": "flicker",
+  "name": "Flicker",
+  "description": "The flame leans and flickers.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-2",
+      "property": "rotate",
+      "pivot": [
+        12,
+        8.5
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.18,
+          "value": -12
+        },
+        {
+          "at": 0.36,
+          "value": 9
+        },
+        {
+          "at": 0.54,
+          "value": -8
+        },
+        {
+          "at": 0.74,
+          "value": 6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

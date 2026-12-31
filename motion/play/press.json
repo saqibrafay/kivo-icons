@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "play",
+  "id": "press",
+  "name": "Press",
+  "description": "The play button is pressed and springs back.",
+  "duration": 500,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "scale",
+      "pivot": [
+        11.5,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.78
+        },
+        {
+          "at": 0.72,
+          "value": 1.1
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

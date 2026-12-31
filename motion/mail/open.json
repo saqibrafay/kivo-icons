@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "mail",
+  "id": "open",
+  "name": "Open",
+  "description": "The flap dips into the envelope and springs back.",
+  "duration": 650,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "flap",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.4,
+          "value": 3
+        },
+        {
+          "at": 0.75,
+          "value": -0.6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

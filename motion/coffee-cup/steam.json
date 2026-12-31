@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "coffee-cup",
+  "id": "steam",
+  "name": "Steam",
+  "description": "The steam rises from the cup.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-3",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": 0.6
+        },
+        {
+          "at": 0.7,
+          "value": -1.75
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

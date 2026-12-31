@@ -37,7 +37,7 @@ SVG sources allow only `svg > g[id] > path`. Anything else fails the build.
 
 ## Status
 
-Done: 7,331 concepts, 29,324 drawings, 15 motions, generator, website, React and React Native packages.
+Done: 7,331 concepts, 29,324 drawings, 65 motions, generator, website, React and React Native packages.
 
 Tested: every drawing in the React and React Native components renders like its source SVG (React Native through web stand-ins, not on a device), no drawing or motion leaves the canvas, all 29,324 Android drawables compile, and the Expo app bundles for Android and iOS.
 
@@ -53,7 +53,7 @@ Categories follow the subject, never one country or religion. `drawing/categorie
 
 ## Still to check
 
-- Run the Expo app on an Android and an iOS device, with all 15 motions
+- Run the Expo app on an Android and an iOS device, with all 65 motions
 - Compile the Rust example and run the Kotlin Compose one
 - Ask five people to name the specialist icons without labels: send them `naming-test/icon-naming-test.html`, then paste their replies into `naming-test/results.html`. Run `npm run naming-test` after changing a drawing
 - Ask knowledgeable people from each religion to review the Faith and worship icons

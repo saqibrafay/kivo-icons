@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "bookmark",
+  "id": "save",
+  "name": "Save",
+  "description": "The ribbon lifts and tucks itself in.",
+  "duration": 600,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "ribbon",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": -2
+        },
+        {
+          "at": 0.7,
+          "value": 1
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

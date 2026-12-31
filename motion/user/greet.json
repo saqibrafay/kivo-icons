@@ -1,0 +1,71 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "user",
+  "id": "greet",
+  "name": "Greet",
+  "description": "The head lifts and dips, and the shoulders follow a moment later.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "head",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.3,
+          "value": -1.5
+        },
+        {
+          "at": 0.62,
+          "value": 0.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shoulders",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.15,
+          "value": 0
+        },
+        {
+          "at": 0.45,
+          "value": -0.75
+        },
+        {
+          "at": 0.75,
+          "value": 0.25
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

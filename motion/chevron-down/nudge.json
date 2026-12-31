@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "chevron-down",
+  "id": "nudge",
+  "name": "Nudge",
+  "description": "The chevron dips down twice.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "chevron",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": 2.25
+        },
+        {
+          "at": 0.5,
+          "value": 0
+        },
+        {
+          "at": 0.72,
+          "value": 1.25
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

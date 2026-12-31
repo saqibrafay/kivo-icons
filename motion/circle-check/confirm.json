@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "circle-check",
+  "id": "confirm",
+  "name": "Confirm",
+  "description": "The tick pops in while the ring gives a small push.",
+  "duration": 650,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.3,
+          "value": 0.94
+        },
+        {
+          "at": 0.65,
+          "value": 1.04
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "part": "shape-2",
+      "property": "scale",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.3,
+          "value": 0.4
+        },
+        {
+          "at": 0.7,
+          "value": 1.18
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

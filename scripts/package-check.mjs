@@ -15,6 +15,11 @@ try {
   const [pack] = JSON.parse(sh(`npm pack --json --pack-destination "${dir}"`, 'packages/react'));
   assert.ok(pack.files.some((f) => f.path === 'LICENSE'), 'license is packed');
   assert.ok(pack.files.every((f) => !f.path.startsWith('src/')), 'sources are not packed');
+  // Packages built before `npm run build:assets` finished would carry the old motions.
+  for (const p of ['packages/react', 'packages/react-native']) {
+    const packed = fs.readdirSync(`${p}/dist/generated/motion`).filter((f) => f.endsWith('.js')).length;
+    assert.equal(packed, fs.readdirSync('motion').length, `${p} holds every animated icon`);
+  }
   fs.writeFileSync(path.join(dir, 'package.json'), '{"private":true,"type":"module"}');
   sh(`npm install --no-audit --no-fund ./${pack.filename} react@19 react-dom@19 typescript @types/react@19`, dir);
 

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "settings",
+  "id": "turn",
+  "name": "Turn",
+  "description": "The gear makes one full turn around its hub.",
+  "duration": 1100,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "gear",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    }
+  ]
+}

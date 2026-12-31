@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "stopwatch",
+  "id": "run",
+  "name": "Run",
+  "description": "The hand sweeps once around.",
+  "duration": 1100,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-3",
+      "property": "rotate",
+      "pivot": [
+        12,
+        13.5
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "edit",
+  "id": "write",
+  "name": "Write",
+  "description": "The pencil scribbles from its tip.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "pencil",
+      "property": "rotate",
+      "pivot": [
+        4.1,
+        19.9
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.18,
+          "value": -6
+        },
+        {
+          "at": 0.38,
+          "value": 4.5
+        },
+        {
+          "at": 0.58,
+          "value": -5
+        },
+        {
+          "at": 0.78,
+          "value": 3
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "band",
+      "property": "rotate",
+      "pivot": [
+        4.1,
+        19.9
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.18,
+          "value": -6
+        },
+        {
+          "at": 0.38,
+          "value": 4.5
+        },
+        {
+          "at": 0.58,
+          "value": -5
+        },
+        {
+          "at": 0.78,
+          "value": 3
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

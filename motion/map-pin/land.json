@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "map-pin",
+  "id": "land",
+  "name": "Land",
+  "description": "The pin jumps up and lands on its spot.",
+  "duration": 700,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "pin",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": -2
+        },
+        {
+          "at": 0.65,
+          "value": 0.6
+        },
+        {
+          "at": 0.82,
+          "value": -0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "dot",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": -2
+        },
+        {
+          "at": 0.65,
+          "value": 0.6
+        },
+        {
+          "at": 0.82,
+          "value": -0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "shopping-bag",
+  "id": "swing",
+  "name": "Swing",
+  "description": "The bag swings from its handle.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "bag",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3.5
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.2,
+          "value": -7
+        },
+        {
+          "at": 0.45,
+          "value": 5.5
+        },
+        {
+          "at": 0.68,
+          "value": -3
+        },
+        {
+          "at": 0.86,
+          "value": 1.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "handle",
+      "property": "rotate",
+      "pivot": [
+        12,
+        3.5
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.2,
+          "value": -7
+        },
+        {
+          "at": 0.45,
+          "value": 5.5
+        },
+        {
+          "at": 0.68,
+          "value": -3
+        },
+        {
+          "at": 0.86,
+          "value": 1.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

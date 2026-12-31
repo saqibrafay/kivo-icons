@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "wifi",
+  "id": "signal",
+  "name": "Signal",
+  "description": "The waves shrink to the dot and spread out again.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "scale",
+      "pivot": [
+        12,
+        19.25
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.35,
+          "value": 0.7
+        },
+        {
+          "at": 0.75,
+          "value": 1.05
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

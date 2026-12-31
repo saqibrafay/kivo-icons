@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "microphone",
+  "id": "speak",
+  "name": "Speak",
+  "description": "The microphone bobs in its cradle.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "capsule",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.2,
+          "value": -1.25
+        },
+        {
+          "at": 0.4,
+          "value": 0.75
+        },
+        {
+          "at": 0.6,
+          "value": -0.9
+        },
+        {
+          "at": 0.8,
+          "value": 0.4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

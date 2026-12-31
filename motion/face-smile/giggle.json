@@ -1,0 +1,106 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "face-smile",
+  "id": "giggle",
+  "name": "Giggle",
+  "description": "The face tilts from side to side.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-2",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.22,
+          "value": -14
+        },
+        {
+          "at": 0.48,
+          "value": 12
+        },
+        {
+          "at": 0.74,
+          "value": -6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-3",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.22,
+          "value": -14
+        },
+        {
+          "at": 0.48,
+          "value": 12
+        },
+        {
+          "at": 0.74,
+          "value": -6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-4",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.22,
+          "value": -14
+        },
+        {
+          "at": 0.48,
+          "value": 12
+        },
+        {
+          "at": 0.74,
+          "value": -6
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

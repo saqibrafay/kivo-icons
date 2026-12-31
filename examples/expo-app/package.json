@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
-    "@kivo-icons/react-native": "file:../../dist/packages/kivo-icons-react-native-0.1.0.tgz",
+    "@kivo-icons/react-native": "file:../../dist/packages/kivo-icons-react-native-0.2.0.tgz",
     "expo": "~58.1.5",
     "expo-status-bar": "~58.0.6",
     "react": "19.3.0",

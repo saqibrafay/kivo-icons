@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "key",
+  "id": "jiggle",
+  "name": "Jiggle",
+  "description": "The key turns one way and the other, as if in a lock.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "bow",
+      "property": "rotate",
+      "pivot": [
+        8.25,
+        15.75
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": -10
+        },
+        {
+          "at": 0.55,
+          "value": 10
+        },
+        {
+          "at": 0.8,
+          "value": -4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "blade",
+      "property": "rotate",
+      "pivot": [
+        8.25,
+        15.75
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": -10
+        },
+        {
+          "at": 0.55,
+          "value": 10
+        },
+        {
+          "at": 0.8,
+          "value": -4
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

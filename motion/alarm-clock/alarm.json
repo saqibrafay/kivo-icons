@@ -1,0 +1,142 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "alarm-clock",
+  "id": "alarm",
+  "name": "Alarm",
+  "description": "The whole clock rattles on its feet.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "shape-1",
+      "property": "rotate",
+      "pivot": [
+        12,
+        13
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.1,
+          "value": -9
+        },
+        {
+          "at": 0.24,
+          "value": 9
+        },
+        {
+          "at": 0.38,
+          "value": -8
+        },
+        {
+          "at": 0.52,
+          "value": 7
+        },
+        {
+          "at": 0.68,
+          "value": -4
+        },
+        {
+          "at": 0.84,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-2",
+      "property": "rotate",
+      "pivot": [
+        12,
+        13
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.1,
+          "value": -9
+        },
+        {
+          "at": 0.24,
+          "value": 9
+        },
+        {
+          "at": 0.38,
+          "value": -8
+        },
+        {
+          "at": 0.52,
+          "value": 7
+        },
+        {
+          "at": 0.68,
+          "value": -4
+        },
+        {
+          "at": 0.84,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "shape-3",
+      "property": "rotate",
+      "pivot": [
+        12,
+        13
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.1,
+          "value": -9
+        },
+        {
+          "at": 0.24,
+          "value": 9
+        },
+        {
+          "at": 0.38,
+          "value": -8
+        },
+        {
+          "at": 0.52,
+          "value": 7
+        },
+        {
+          "at": 0.68,
+          "value": -4
+        },
+        {
+          "at": 0.84,
+          "value": 2
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

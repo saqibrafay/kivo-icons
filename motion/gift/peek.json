@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "gift",
+  "id": "peek",
+  "name": "Peek",
+  "description": "The lid tips up for a look inside and drops shut.",
+  "duration": 800,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "lid",
+      "property": "rotate",
+      "pivot": [
+        20,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": 8
+        },
+        {
+          "at": 0.55,
+          "value": 8
+        },
+        {
+          "at": 0.8,
+          "value": 0
+        },
+        {
+          "at": 0.89,
+          "value": 1.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "bow",
+      "property": "rotate",
+      "pivot": [
+        20,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.35,
+          "value": 8
+        },
+        {
+          "at": 0.55,
+          "value": 8
+        },
+        {
+          "at": 0.8,
+          "value": 0
+        },
+        {
+          "at": 0.89,
+          "value": 1.5
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "rounded": {
+      "lid": {
+        "paths": [
+          "M4.75 8H19.25a1.25 1.25 0 0 1 1.25 1.25V10.75a1.25 1.25 0 0 1 -1.25 1.25H4.75a1.25 1.25 0 0 1 -1.25 -1.25V9.25a1.25 1.25 0 0 1 1.25 -1.25Z",
+          "M5.5 12H18.5",
+          "M12 8.5V12"
+        ]
+      },
+      "ribbon": {
+        "paths": [
+          "M12 12V20"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "calendar",
+  "id": "turn-page",
+  "name": "Turn page",
+  "description": "The rings lift and the days pop back in.",
+  "duration": 750,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "rings",
+      "property": "translateY",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.25,
+          "value": -1.25
+        },
+        {
+          "at": 0.6,
+          "value": 0.25
+        },
+        {
+          "at": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "part": "days",
+      "property": "scale",
+      "pivot": [
+        12,
+        15.25
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 1
+        },
+        {
+          "at": 0.3,
+          "value": 0.55
+        },
+        {
+          "at": 0.7,
+          "value": 1.1
+        },
+        {
+          "at": 1,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

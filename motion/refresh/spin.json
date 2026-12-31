@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "refresh",
+  "id": "spin",
+  "name": "Spin",
+  "description": "Both arrows chase each other once around.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "top",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    },
+    {
+      "part": "bottom",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    }
+  ]
+}

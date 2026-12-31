@@ -73,7 +73,7 @@ import { Bell } from '@kivo-icons/react/motion';
 <Bell size={32} animation="ring" trigger="hover" />
 ```
 
-15 icons move so far, all in the rounded style. They stay still for people who turn on reduced motion. In React Native, motion also needs `react-native-reanimated` and `react-native-worklets`.
+65 icons move so far, all in the rounded style. They stay still for people who turn on reduced motion. In React Native, motion also needs `react-native-reanimated` and `react-native-worklets`.
 
 ## Something for every screen
 
@@ -87,10 +87,10 @@ No npm needed. Each ZIP holds every icon in all four styles.
 
 | File | Best for |
 | --- | --- |
-| [SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-svg.zip) | Websites. Takes the color of your text |
-| [Fixed-color SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-svg-fixed-color.zip) | Figma and other design tools |
-| [PNG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-png.zip) | Documents, slides and desktop apps |
-| [Android](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.1.0-android.zip) | Kotlin and Java apps, as vector drawables |
+| [SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.2.0-svg.zip) | Websites. Takes the color of your text |
+| [Fixed-color SVG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.2.0-svg-fixed-color.zip) | Figma and other design tools |
+| [PNG](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.2.0-png.zip) | Documents, slides and desktop apps |
+| [Android](https://saqibrafay.github.io/kivo-icons/downloads/kivo-icons-0.2.0-android.zip) | Kotlin and Java apps, as vector drawables |
 
 ## Company logos
 

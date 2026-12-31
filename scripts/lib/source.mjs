@@ -110,7 +110,9 @@ export function loadSource(root = '.') {
       const k = t.keyframes, rest = t.property === 'scale' ? 1 : 0;
       if (k[0].at !== 0 || k.at(-1).at !== 1) fail(`${t.part}: keyframes must span 0 to 1`);
       if (k.some((x, i) => i && x.at <= k[i - 1].at)) fail(`${t.part}: keyframes must be in order`);
-      if (k[0].value !== rest || k.at(-1).value !== rest) fail(`${t.part}: must start and end at rest`);
+      // A whole turn ends where it began.
+      const end = t.property === 'rotate' ? k.at(-1).value % 360 : k.at(-1).value;
+      if (k[0].value !== rest || end !== rest) fail(`${t.part}: must start and end at rest`);
       t.curve = EASINGS[t.ease];
     }
     for (const [s, o] of Object.entries(m.overrides ?? {})) for (const [p, v] of Object.entries(o)) {

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "clock",
+  "id": "tick",
+  "name": "Tick",
+  "description": "The hands run once around the face.",
+  "duration": 1100,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "hands",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    }
+  ]
+}

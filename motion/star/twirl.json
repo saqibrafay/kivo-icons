@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/motion.schema.json",
+  "icon": "star",
+  "id": "twirl",
+  "name": "Twirl",
+  "description": "The star winds back, spins once and settles.",
+  "duration": 900,
+  "styles": [
+    "rounded"
+  ],
+  "parts": [
+    {
+      "part": "star",
+      "property": "rotate",
+      "pivot": [
+        12,
+        12.4
+      ],
+      "ease": "in-out",
+      "keyframes": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 0.18,
+          "value": -18
+        },
+        {
+          "at": 0.82,
+          "value": 370
+        },
+        {
+          "at": 1,
+          "value": 360
+        }
+      ]
+    }
+  ]
+}

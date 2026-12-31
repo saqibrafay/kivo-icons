@@ -88,8 +88,8 @@ export function Library({ say, message }: { say(m: string): void; message: strin
   const here = picked && (shown.find((i) => i.id === picked.id) ?? shown.find((i) => i.base && i.base === picked.base));
   // A link to one icon lands on that icon.
   useEffect(() => { if (here) document.getElementById(`icon-${here.id}`)?.scrollIntoView({ block: 'start', behavior: 'instant' }); }, []);
-  // A search is one list with the best match first. Otherwise icons sit in their categories.
-  const groups = q ? [{ name: 'Results', list: shown }] : categories.map((name) => ({ name, list: shown.filter((i) => i.category === name) })).filter((g) => g.list.length);
+  // A search is one list with the best match first, and the animated icons are too few to split up. Otherwise icons sit in their categories.
+  const groups = q || f.motion ? [{ name: q ? 'Results' : 'Animated icons', list: shown }] : categories.map((name) => ({ name, list: shown.filter((i) => i.category === name) })).filter((g) => g.list.length);
   const start = groups.length > 1 ? FIRST : STEP;
   // The picked icon is always drawn, even when it sits below the fold of its group.
   const upTo = (name: string, list: Icon[]) => Math.max(open[name] ?? start, list.findIndex((i) => i === here) + 1);

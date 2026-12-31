@@ -16,9 +16,9 @@ type Moving = ComponentType<Record<string, unknown> & RefAttributes<MotionHandle
 const Movers = MotionIcons as unknown as Record<string, Moving>;
 const get = (id: string) => library.icons.find((i) => i.id === id)!;
 const page = (id: string) => `icons?icon=${id}`;
-// Reading order of the rail: the icons that say the most about the set come first.
-const lead = front.lead;
-const moving = [...lead.map(get), ...library.icons.filter((i) => i.motions.length && !lead.includes(i.id))];
+// The rail shows a hand-picked few. The library has them all.
+const lead = front.lead.map(get);
+const moving = library.icons.filter((i) => i.motions.length).length;
 
 const clean = (el: SVGSVGElement, color?: string) => {
   const c = el.cloneNode(true) as SVGSVGElement;
@@ -27,7 +27,7 @@ const clean = (el: SVGSVGElement, color?: string) => {
 };
 
 function Hero({ say }: { say(m: string): void }) {
-  const [icon, setIcon] = useState(moving[0]);
+  const [icon, setIcon] = useState(lead[0]);
   const [stroke, setStroke] = useState(1.5);
   const subject = useRef<MotionHandle>(null);
   const still = useRef<SVGSVGElement>(null);
@@ -46,7 +46,7 @@ function Hero({ say }: { say(m: string): void }) {
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-text">
         <h1 id="hero-title">Icons in <em>motion.</em></h1>
-        <p>Choose an icon, adjust its stroke and preview the animation. {library.total.toLocaleString('en')} original icons for work, travel, food, faith and more, each in four styles. {moving.length} of them move so far.</p>
+        <p>Choose an icon, adjust its stroke and preview the animation. {library.total.toLocaleString('en')} original icons for work, travel, food, faith and more, each in four styles. {moving} of them move so far.</p>
         <div className="actions">
           <a className="solid-button" href="icons">Browse all icons<ArrowRight size={20} /></a>
           <a className="line-button" href={library.zips.svg.url} download>All SVG files, {mb(library.zips.svg)}</a>
@@ -60,7 +60,7 @@ function Hero({ say }: { say(m: string): void }) {
         </button>
         <p className="booth-name"><b>{title(icon.id)}</b> {motion.description}</p>
         <div className="rail" role="group" aria-label="Choose an icon">
-          {moving.map((i) => {
+          {lead.map((i) => {
             return <button key={i.id} type="button" aria-pressed={i === icon} aria-label={title(i.id)} title={title(i.id)} onClick={() => (i === icon ? subject.current?.play() : setIcon(i))}><Art icon={i} size={28} /></button>;
           })}
         </div>
@@ -133,7 +133,7 @@ function Motion() {
         <div className="shows" role="group" aria-label="Choose a motion">
           {shows.map((s) => <button key={s.id} type="button" aria-pressed={s === icon} onClick={() => setIcon(s)}><Art icon={s} size={32} /><span><b>{s.motions[0].name}</b>{s.motions[0].description}</span></button>)}
         </div>
-        <a className="text-link" href="icons?motion=1">See all {moving.length} animated icons<ArrowRight size={20} /></a>
+        <a className="text-link" href="icons?motion=1">See all {moving} animated icons<ArrowRight size={20} /></a>
       </div>
     </section>
   );
